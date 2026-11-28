@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Spiritz",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMkFpcTdULWw1dXVUVzNfS05EVS13cERxcXQ3RXJtWjRIV25hT1hUX0ZhbGM2YlBKbXl5SWVLSXdkTlc4VjFyblZaWTBUb1l4cVFVY2M3bW5aMnpBQnlCdDR3ZXZnNGFwZVdUZzB6QTA4cm9YM1dTQ1N6SVFndGFRWlUyeWFJaU1KNWZRTkpKTTVrWXg5SXJHMVhxSG1JLWhrMnRVUzZJQzJfTW8?oc=5",
+    "urlSlug": null,
+    "title": "DS Group’s Renaissance Bengaluru secures LEED Platinum Certification",
+    "summary": "",
+    "publishedAt": "2026-11-28T08:57:23.000Z",
+    "categories": [],
+    "guid": "CBMiqwFBVV95cUxOMkFpcTdULWw1dXVUVzNfS05EVS13cERxcXQ3RXJtWjRIV25hT1hUX0ZhbGM2YlBKbXl5SWVLSXdkTlc4VjFyblZaWTBUb1l4cVFVY2M3bW5aMnpBQnlCdDR3ZXZnNGFwZVdUZzB6QTA4cm9YM1dTQ1N6SVFndGFRWlUyeWFJaU1KNWZRTkpKTTVrWXg5SXJHMVhxSG1JLWhrMnRVUzZJQzJfTW8",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "UzDaily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOThxWDZ2UEx3YlFxN01idVJmRHRFbTRoN0pZRmhIdjJlQWJzQnNxdXZhSEZUZTZiUXRMZF9OYWZVdGdNS0l5UDVpMlBLUmFqeFZXaGNWZHRwc1M3MkJiaXZvYjI3alZYYUxFVVN1RmFJaFY0dTJLZm83REdyWjZHSkRKR0dlWkZrWk8tdjNMUmxWUXM?oc=5",
+    "urlSlug": null,
+    "title": "Uzbekistan and Better Cotton discuss cotton sector development",
+    "summary": "",
+    "publishedAt": "2026-11-28T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMikwFBVV95cUxQOThxWDZ2UEx3YlFxN01idVJmRHRFbTRoN0pZRmhIdjJlQWJzQnNxdXZhSEZUZTZiUXRMZF9OYWZVdGdNS0l5UDVpMlBLUmFqeFZXaGNWZHRwc1M3MkJiaXZvYjI3alZYYUxFVVN1RmFJaFY0dTJLZm83REdyWjZHSkRKR0dlWkZrWk8tdjNMUmxWUXM",
+    "searchedLabel": "better-cotton",
+    "matches": [
+      {
+        "labelId": "better-cotton",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Better Cotton"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Aruba",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWNCbHJhMDJMUjlKdnd3TkVxV0Y0ZXNtSW0zSkVTNkxUWk9IUTBWb0RIcXdQT1VNY3d6VVNzZGJrdkZUZHRwNzlndEwzSEJkLUJmQ1RRYkNFNEhCNWNMV3lrTUhMamRhOUhUd1ZCbnRKNzRmREFrRDh3ekxNTk1lYWNsbGp3Rzlyd2lhZ0xtdEpwZjNTX1BhU25SY0VKMFNsVzllLWFwUzc?oc=5",
+    "urlSlug": null,
+    "title": "Boardwalk Boutique Hotel Aruba Recognized by MICHELIN Guide and Green Globe",
+    "summary": "",
+    "publishedAt": "2026-11-27T21:58:15.000Z",
+    "categories": [],
+    "guid": "CBMiqAFBVV95cUxPLWNCbHJhMDJMUjlKdnd3TkVxV0Y0ZXNtSW0zSkVTNkxUWk9IUTBWb0RIcXdQT1VNY3d6VVNzZGJrdkZUZHRwNzlndEwzSEJkLUJmQ1RRYkNFNEhCNWNMV3lrTUhMamRhOUhUd1ZCbnRKNzRmREFrRDh3ekxNTk1lYWNsbGp3Rzlyd2lhZ0xtdEpwZjNTX1BhU25SY0VKMFNsVzllLWFwUzc",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Data Portuaria",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGRnLXQ1NzUwWkRFVWVxZkVaNkczMVhKNnFHUUVSUl9Mbklrc1ZXbmpUTjVlMmFDVFN6LWVJX2Y1a1pZc21TWlNmNzFhUW53ck9TSF9KYmdVMXd2X3hIZHhiQlk2MUNKWDZvWUYyY0t6U1hjQTBGbWxNRnZFNENKZGs4V2lhMkh6VWQ1ZlNWN2pJdHVkOHFEbktnVVpJYnk1ZTVXTXF0MmFyd2R0Qzh5Zi10UWlZWG1zTEo4S3Rrdw?oc=5",
+    "urlSlug": null,
+    "title": "Wanchese Certifies Atlantic Express Snow Crab Fishery Under MSC Standard",
+    "summary": "",
+    "publishedAt": "2026-11-27T19:22:59.000Z",
+    "categories": [],
+    "guid": "CBMivwFBVV95cUxOSGRnLXQ1NzUwWkRFVWVxZkVaNkczMVhKNnFHUUVSUl9Mbklrc1ZXbmpUTjVlMmFDVFN6LWVJX2Y1a1pZc21TWlNmNzFhUW53ck9TSF9KYmdVMXd2X3hIZHhiQlk2MUNKWDZvWUYyY0t6U1hjQTBGbWxNRnZFNENKZGs4V2lhMkh6VWQ1ZlNWN2pJdHVkOHFEbktnVVpJYnk1ZTVXTXF0MmFyd2R0Qzh5Zi10UWlZWG1zTEo4S3Rrdw",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Roastbrief US",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzNEFhTUx1SlJBYlZGYlNWZXJKQVcwanNneGRjTWRZcTFVSkpIM1A0d3hoWVNPWEhRdlBvbU55eC0zZVBLUjhLN1ROcGE2aWdXQUstTmtOazYtdnhPQzYxdEZRVFFUWDI5TnNtRGZpeVM2N3M?oc=5",
+    "urlSlug": null,
+    "title": "Hardie Grant achieves B Corp certification",
+    "summary": "",
+    "publishedAt": "2026-11-27T19:03:38.000Z",
+    "categories": [],
+    "guid": "CBMic0FVX3lxTFAzNEFhTUx1SlJBYlZGYlNWZXJKQVcwanNneGRjTWRZcTFVSkpIM1A0d3hoWVNPWEhRdlBvbU55eC0zZVBLUjhLN1ROcGE2aWdXQUstTmtOazYtdnhPQzYxdEZRVFFUWDI5TnNtRGZpeVM2N3M",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp Certification"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Columbus Dispatch",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRGZ3U2ZWcWZiR3dkRmp6dTlhRXZ6T2JESTYxWS02Rk84bExIcjlrbEFlZUVTcnB5TE4xMExTbHo1YzgyMmlCVnBnblBleDVVLWhxbXR1Y0JSUXcySGdGdC0zalJqdE0tMFNoTXFLZXVsMXdmWXVJdlE2NlpYbjU4aWFPTjZwRDE2c2RwbV9aX3NnZkNDa3lpaURkMkhXMmpCS3NmcFBhb1NBUHI1OVNCSnR6c1JFN1RFejFOVml5WnNtYUVPVDRrV19YX0ttZTlhbjdPWFdKOXh6NWoyTEdhTzROcVF3anlleEtXc25rbFJVV2RrY3NBN2ZKeklYM0Yt?oc=5",
+    "urlSlug": null,
+    "title": "Grand Mercure Medan Angkasa Celebrates Inaugural Green Globe Certification with Meaningful Sustainability Achievements",
+    "summary": "",
+    "publishedAt": "2026-11-27T14:58:46.000Z",
+    "categories": [],
+    "guid": "CBMigAJBVV95cUxNRGZ3U2ZWcWZiR3dkRmp6dTlhRXZ6T2JESTYxWS02Rk84bExIcjlrbEFlZUVTcnB5TE4xMExTbHo1YzgyMmlCVnBnblBleDVVLWhxbXR1Y0JSUXcySGdGdC0zalJqdE0tMFNoTXFLZXVsMXdmWXVJdlE2NlpYbjU4aWFPTjZwRDE2c2RwbV9aX3NnZkNDa3lpaURkMkhXMmpCS3NmcFBhb1NBUHI1OVNCSnR6c1JFN1RFejFOVml5WnNtYUVPVDRrV19YX0ttZTlhbjdPWFdKOXh6NWoyTEdhTzROcVF3anlleEtXc25rbFJVV2RrY3NBN2ZKeklYM0Yt",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "The Journal News | lohud.com",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOE1HOC1xTUZFVXVWaGRrNkpWeUpZNVRMSVRBbXhUUEVjMk1MTFJ2ZHUzWTItSkJzUURsZ0pzenZLT1VzRHBLSWhNRExqZHpIUVlpTHZVWjluX2ZxZ2UwaHJrckZkeVY3NjJiNFZubkEyaDBadWo5a1Ztbm9ZbmZPeFRubmF4QWliNFItejhRZWl5VDJBYXJDOHF3ZE9lVU5MX3k3eW9ITW5MaUVBb1RmczZ1T0REVlNPdVA5VkpqMXE4NGVLMll2VGtFVkZvcVA5UHFrQjNrRFE5YmdHajVGQV9OU0pySXJVX2xUdkVLdko1V2ZZajFFaVozZzU?oc=5",
@@ -304,6 +442,36 @@
       }
     ],
     "fetchedAt": "2026-11-26T17:13:51.598Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Mynewsdesk",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNeV9Lb0JfcnZyMHp4UnhhSUM3RjdCSVM0X3liYW41WFBpYVBUM0JBWXVQWEZjRFdBS1hqc3dxT2ZnMGM3VXZ0SGVGWW9WTTZiZVFjbVhCcHY4aFRpZlhzTXhxMk5xRnAxR29VSEtxT3h1NTNVWVU3ZVFkbWN6aXg3RHB5QVF5ZXdwWEk5dlpIdkVKZ1lhVDctc0RxM3JrWHl1am1CajF4ZV9SMU1NVG9FVHV0WVM5bVNtbmRQMFhTTTdtUHM0TzNyVUdBZG9HajRZaV9VMHhIblM4dTI3Tk82Z0JXS3RTbjBPSnFMQzQ1OWFiblVvOF9jaElxTFFsVGswRVd1VHpkZjU2VWx0clhXNVkzdDBxalVvUXFVbElHRUF4UlFlWklrTEpNQ1FHeExtaFZaNHRSTXRXNjdkLTRnVVhvTEpMZ3c3QjZIVWUzT0gzaVZta3A1VGpZWjV5RmthaVJUT2h6YlNyQmVOZkE1MnhiLV90MGcyZlE?oc=5",
+    "urlSlug": null,
+    "title": "HX Expeditions Becomes First Expedition Cruise Company to Achieve Fleet-Wide MSC & ASC Certification for Sustainable Seafood",
+    "summary": "",
+    "publishedAt": "2026-11-26T09:00:00.000Z",
+    "categories": [],
+    "guid": "CBMi-gJBVV95cUxNeV9Lb0JfcnZyMHp4UnhhSUM3RjdCSVM0X3liYW41WFBpYVBUM0JBWXVQWEZjRFdBS1hqc3dxT2ZnMGM3VXZ0SGVGWW9WTTZiZVFjbVhCcHY4aFRpZlhzTXhxMk5xRnAxR29VSEtxT3h1NTNVWVU3ZVFkbWN6aXg3RHB5QVF5ZXdwWEk5dlpIdkVKZ1lhVDctc0RxM3JrWHl1am1CajF4ZV9SMU1NVG9FVHV0WVM5bVNtbmRQMFhTTTdtUHM0TzNyVUdBZG9HajRZaV9VMHhIblM4dTI3Tk82Z0JXS3RTbjBPSnFMQzQ1OWFiblVvOF9jaElxTFFsVGswRVd1VHpkZjU2VWx0clhXNVkzdDBxalVvUXFVbElHRUF4UlFlWklrTEpNQ1FHeExtaFZaNHRSTXRXNjdkLTRnVVhvTEpMZ3c3QjZIVWUzT0gzaVZta3A1VGpZWjV5RmthaVJUT2h6YlNyQmVOZkE1MnhiLV90MGcyZlE",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      },
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
   },
   {
     "outletId": "google-news",
@@ -734,6 +902,29 @@
       }
     ],
     "fetchedAt": "2026-11-25T17:32:18.704Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Apparel Views",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2lQOHlPb3NxMW80c2lxY3dyeldFbHRickUtdzBUZmFpeFBDUVU0MGVjNEpaSG1lelR6OEMyaFAtWVBBTGlaX0d5c3ZIMDkxVG1leGtaYzRCY2tmcTlqY21JSk10Sm9JbnhpNnpYeEJ3MW14MC0yMWRHWGFkLWZicWJTeDFiRVRNZnBmZTJEV0t2aXBSVWFrX25jV1lCYXZVTmJheFVrTkxNVzRCSTQ4Nk5rNFVEYU00WEN6QXlIczEtVnk2b0E?oc=5",
+    "urlSlug": null,
+    "title": "Better Cotton Initiative unveils keynote lineup ahead of first-ever flagship conference in Africa",
+    "summary": "",
+    "publishedAt": "2026-11-25T10:12:41.000Z",
+    "categories": [],
+    "guid": "CBMixgFBVV95cUxON2lQOHlPb3NxMW80c2lxY3dyeldFbHRickUtdzBUZmFpeFBDUVU0MGVjNEpaSG1lelR6OEMyaFAtWVBBTGlaX0d5c3ZIMDkxVG1leGtaYzRCY2tmcTlqY21JSk10Sm9JbnhpNnpYeEJ3MW14MC0yMWRHWGFkLWZicWJTeDFiRVRNZnBmZTJEV0t2aXBSVWFrX25jV1lCYXZVTmJheFVrTkxNVzRCSTQ4Nk5rNFVEYU00WEN6QXlIczEtVnk2b0E",
+    "searchedLabel": "better-cotton",
+    "matches": [
+      {
+        "labelId": "better-cotton",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Better Cotton"
+      }
+    ],
+    "fetchedAt": "2026-11-28T15:46:56.089Z"
   },
   {
     "outletId": "google-news",
@@ -9169,189 +9360,5 @@
       }
     ],
     "fetchedAt": "2026-10-27T12:34:22.554Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Undercurrent News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekJtZmxpZjdVTW5TcW1Ja1dKQmoyWS10bDJfNUtabF9zTjVHNnJZTTlOUDdPTms2ck9zd3hSQV9ZaEh4UVBwS2lNa0lSUzY0Q3E0YndmN3hENUZVWk41MDFtY2JBSzhUcW5KYU1ZOW5lekZTV1hscEUtMnlWWXpvbEVuN3V1ZUNCdnlNUURROWx6eHk4a3c2QjRVTmpvUElmc3BYNHZNcWFhYmhzRHkxNUVR?oc=5",
-    "urlSlug": null,
-    "title": "Friend of the Sea updates certification label amid tougher EU rules",
-    "summary": "",
-    "publishedAt": "2026-10-16T10:35:00.000Z",
-    "categories": [],
-    "guid": "CBMisgFBVV95cUxQekJtZmxpZjdVTW5TcW1Ja1dKQmoyWS10bDJfNUtabF9zTjVHNnJZTTlOUDdPTms2ck9zd3hSQV9ZaEh4UVBwS2lNa0lSUzY0Q3E0YndmN3hENUZVWk41MDFtY2JBSzhUcW5KYU1ZOW5lekZTV1hscEUtMnlWWXpvbEVuN3V1ZUNCdnlNUURROWx6eHk4a3c2QjRVTmpvUElmc3BYNHZNcWFhYmhzRHkxNUVR",
-    "searchedLabel": "friend-of-the-sea",
-    "matches": [
-      {
-        "labelId": "friend-of-the-sea",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Friend of the Sea"
-      }
-    ],
-    "fetchedAt": "2026-10-16T11:47:00.147Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "openPR.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSW5Xc0xMV0Y3d1RXanppeG5lcTRlclkxRXdTYVlTVnVDZ2ttVGQzYTFHZ0syTS1RVGZiOHRUNEFPek5LaVpSTDNnMEw3THV2bHRqZlF6N0laYVpjRkpSeG82b0FQYmE0VXE1N1Fuc3lhS1pmOTNxd1ItcktNaWV1OVJ0MS1NdV81WnRQaUY4NDNEZWR2WkRwMmFXZFdmOWxaZmc?oc=5",
-    "urlSlug": null,
-    "title": "FSC Certified Excellence: How CAIMEI Emerged as a China Best Book Printing Solution Provider",
-    "summary": "",
-    "publishedAt": "2026-10-16T10:22:14.000Z",
-    "categories": [],
-    "guid": "CBMiogFBVV95cUxNSW5Xc0xMV0Y3d1RXanppeG5lcTRlclkxRXdTYVlTVnVDZ2ttVGQzYTFHZ0syTS1RVGZiOHRUNEFPek5LaVpSTDNnMEw3THV2bHRqZlF6N0laYVpjRkpSeG82b0FQYmE0VXE1N1Fuc3lhS1pmOTNxd1ItcktNaWV1OVJ0MS1NdV81WnRQaUY4NDNEZWR2WkRwMmFXZFdmOWxaZmc",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-16T11:47:00.147Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Business Review",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU0ZkNWdUbXBLQ3pjdDEtT2QtajdCRmIzeXBadm5NSHJzMjVpc3czVThFdUdlOG1Ya3VHejRGMUREVEd6V0hlc0hBMFlPUzdCdnhaMWNZUE51VGJSb1lFRVpMZU1rYXhaV3lvSjh5ZGpzR0RLblVtR3ZIT2Zjbll1QU9DT094X3Z0RGJLV3N0STFRd09pQm9WU0g1VmJ1cXZTYW95bkZaUi1kb2ZUTFhwM01kSlBFTHUxSmlqdFlWVm1LUGpKX0dJSkxpZklhUWxPY3ZDOUxuNWQ1ZkdaZG5LcEdfbGNDUVBZ?oc=5",
-    "urlSlug": null,
-    "title": "BuildGreen achieves BREEAM Excellent certification for 12 buildings in Greenfield Băneasa",
-    "summary": "",
-    "publishedAt": "2026-10-16T09:33:45.000Z",
-    "categories": [],
-    "guid": "CBMi6AFBVV95cUxQU0ZkNWdUbXBLQ3pjdDEtT2QtajdCRmIzeXBadm5NSHJzMjVpc3czVThFdUdlOG1Ya3VHejRGMUREVEd6V0hlc0hBMFlPUzdCdnhaMWNZUE51VGJSb1lFRVpMZU1rYXhaV3lvSjh5ZGpzR0RLblVtR3ZIT2Zjbll1QU9DT094X3Z0RGJLV3N0STFRd09pQm9WU0g1VmJ1cXZTYW95bkZaUi1kb2ZUTFhwM01kSlBFTHUxSmlqdFlWVm1LUGpKX0dJSkxpZklhUWxPY3ZDOUxuNWQ1ZkdaZG5LcEdfbGNDUVBZ",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-16T11:47:00.147Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forest Stewardship Council (FSC)",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGxDR3YybDFJMi1sMFlQd2FYR2hldkNQVHJpTm1Sd1pEUmNRVkNnc3JwSGdwSXl6cEN1Mm1HYU9CWTdkYTBIV2stMVFRZVZQblUxVVZQdG1fRHFtS0x1N0V1a01mYWpsdWtUcGNjc3JHR0VHYlVZcUM5SExOUDJuZGQ5MWh4Rzdlcy1PNk9QVDZJazdZV1VsRnN5UGdNenhMdzl5TEo5WEh1X0E2QTRFNkJORkg?oc=5",
-    "urlSlug": null,
-    "title": "Call for experts: help refine additionality assessments in FSC remedy processes",
-    "summary": "",
-    "publishedAt": "2026-10-16T09:22:30.000Z",
-    "categories": [],
-    "guid": "CBMitAFBVV95cUxQRGxDR3YybDFJMi1sMFlQd2FYR2hldkNQVHJpTm1Sd1pEUmNRVkNnc3JwSGdwSXl6cEN1Mm1HYU9CWTdkYTBIV2stMVFRZVZQblUxVVZQdG1fRHFtS0x1N0V1a01mYWpsdWtUcGNjc3JHR0VHYlVZcUM5SExOUDJuZGQ5MWh4Rzdlcy1PNk9QVDZJazdZV1VsRnN5UGdNenhMdzl5TEo5WEh1X0E2QTRFNkJORkg",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-16T11:47:00.147Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Perishable News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmlIRlZVSXpyQndUSWx5eE9nMHNDLXJycDR5NHpYR1ZZdnJfUVVYcnFFbHNMdFlPb0N0WlRsWi13T1VrbHQ1OXNZWW8xQWgtaDV1ak9ZUkxpWm9YNW9RNmphWmozM0JScHZ3UHlSSC14RllMclJqWlJFaHpXVVI3dFN1QzAwMUxxNWF0UDItZjU4Z2ZNZDNCUWtDSnRrNmVjTXc?oc=5",
-    "urlSlug": null,
-    "title": "I’m Shrimp Farm 5 Achieves Certification to New ASC Farm Standard",
-    "summary": "",
-    "publishedAt": "2026-10-16T09:07:07.000Z",
-    "categories": [],
-    "guid": "CBMiogFBVV95cUxPQmlIRlZVSXpyQndUSWx5eE9nMHNDLXJycDR5NHpYR1ZZdnJfUVVYcnFFbHNMdFlPb0N0WlRsWi13T1VrbHQ1OXNZWW8xQWgtaDV1ak9ZUkxpWm9YNW9RNmphWmozM0JScHZ3UHlSSC14RllMclJqWlJFaHpXVVI3dFN1QzAwMUxxNWF0UDItZjU4Z2ZNZDNCUWtDSnRrNmVjTXc",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-10-16T11:47:00.147Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EurobuildCEE",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3MzMTV3X2dsd3AxdVdselU2RGloeUFrcEtLQldkX1FnNFdFTUI3YnlVVUZjS2MwdkU5dkg3VHRlXzBUam94QkJBSEZiaEtveXpQTWZBNWsxYWJSTDI5Z1NHN2lWVGxYRjJ4cjJYeW15MVlzUmE2YlRGV0daMjhTWVV0YThTOG9QcU1XbHdYZWJSX3pxS01Cc2Vn?oc=5",
-    "urlSlug": null,
-    "title": "Greenfield Băneasa Earns BREEAM Excellent Certification",
-    "summary": "",
-    "publishedAt": "2026-10-16T08:54:55.000Z",
-    "categories": [],
-    "guid": "CBMimgFBVV95cUxPU3MzMTV3X2dsd3AxdVdselU2RGloeUFrcEtLQldkX1FnNFdFTUI3YnlVVUZjS2MwdkU5dkg3VHRlXzBUam94QkJBSEZiaEtveXpQTWZBNWsxYWJSTDI5Z1NHN2lWVGxYRjJ4cjJYeW15MVlzUmE2YlRGV0daMjhTWVV0YThTOG9QcU1XbHdYZWJSX3pxS01Cc2Vn",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-16T11:47:00.147Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Yahoo Sports",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVBJSG5jeDBabWUtSnB0OUc2M1FNY2ZYSUVJMTBuM2dzb0N1dEIyVFNSRXQ1dXZkS2drdVNlT3dBQURCTUc1anI1UHV2ZFhjWm50WGdXNllCbVVXTUxpYk9XbUQxSUVQc3NXWGNtZW5YMnZ3VWc5YUo0b3NDSXc5OVpJb29GN1pzV243TlBEWVRaTEE?oc=5",
-    "urlSlug": null,
-    "title": "Estadio AKRON Unveils Plaque Celebrating Its LEED Operations & Maintenance Gold Certification",
-    "summary": "",
-    "publishedAt": "2026-10-16T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMikwFBVV95cUxNVVBJSG5jeDBabWUtSnB0OUc2M1FNY2ZYSUVJMTBuM2dzb0N1dEIyVFNSRXQ1dXZkS2drdVNlT3dBQURCTUc1anI1UHV2ZFhjWm50WGdXNllCbVVXTUxpYk9XbUQxSUVQc3NXWGNtZW5YMnZ3VWc5YUo0b3NDSXc5OVpJb29GN1pzV243TlBEWVRaTEE",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-10-25T11:56:11.153Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Detroit Free Press",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORGNGNVMzb29LYm5jenRLWGdDeDZ1Ump0LWtKN3B4WWxUdDU4ZmNLUXZoQ1JCaUI0OG40OU56eFB4VGotZmFVYi1BUmw2Xy13S1ZCQkVxQWhqZGNWVlhpNkFYbllMOHFId2pZMkhIRG9YS1ctUldUc3pkSlo4VWU4bWRHUjdSR05JcmdDdl8wYjJSOHZiZ0hXZ1Jfb05JaV9LaHNENzNTMng0azl0TW92QXJqYTZ4cW9TTG1wc0p2TmZjT0FGWndIY0R3Zk5SOXNlSWdTeW4zVWw?oc=5",
-    "urlSlug": null,
-    "title": "FSC Certified Excellence: How CAIMEI Emerged as a China Best Book Printing Solution Provider",
-    "summary": "",
-    "publishedAt": "2026-10-16T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMi2AFBVV95cUxORGNGNVMzb29LYm5jenRLWGdDeDZ1Ump0LWtKN3B4WWxUdDU4ZmNLUXZoQ1JCaUI0OG40OU56eFB4VGotZmFVYi1BUmw2Xy13S1ZCQkVxQWhqZGNWVlhpNkFYbllMOHFId2pZMkhIRG9YS1ctUldUc3pkSlo4VWU4bWRHUjdSR05JcmdDdl8wYjJSOHZiZ0hXZ1Jfb05JaV9LaHNENzNTMng0azl0TW92QXJqYTZ4cW9TTG1wc0p2TmZjT0FGWndIY0R3Zk5SOXNlSWdTeW4zVWw",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-29T13:32:23.296Z"
   }
 ]
