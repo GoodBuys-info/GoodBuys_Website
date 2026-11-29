@@ -1,6 +1,75 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Irish Independent",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY3RBRGh6ZGp1dXI0dTJQOU9LdGtNWWRicmFGZVJ5N1V3NElwcVRsMDdWLTBwQUJTblk2X0ZHV3Uwb2ZGemJoMFIwa09lNFFVRTFtVEFTRUM3ZUZISXpFS0puNTZGS2lialo4QWZPaU9xRHFqdHZQQkMyYUw2bWkxR1J2WkZfU3ZlcjZ5aTRCdUxDMlpZU1RTNFNzS19LYXd0anhPeEZOLVl6R0duUEFsX0ZRQ1NJZ1VwbkdYM0syRm5jamttM2poT2s2WVlRMk9hWUFPNEdfUWVWemc2SllwM2xLZw?oc=5",
+    "urlSlug": null,
+    "title": "Five sites identified as potential cause of pollution at Wexford beach that lost Blue Flag",
+    "summary": "",
+    "publishedAt": "2026-11-29T06:40:00.000Z",
+    "categories": [],
+    "guid": "CBMi4wFBVV95cUxNY3RBRGh6ZGp1dXI0dTJQOU9LdGtNWWRicmFGZVJ5N1V3NElwcVRsMDdWLTBwQUJTblk2X0ZHV3Uwb2ZGemJoMFIwa09lNFFVRTFtVEFTRUM3ZUZISXpFS0puNTZGS2lialo4QWZPaU9xRHFqdHZQQkMyYUw2bWkxR1J2WkZfU3ZlcjZ5aTRCdUxDMlpZU1RTNFNzS19LYXd0anhPeEZOLVl6R0duUEFsX0ZRQ1NJZ1VwbkdYM0syRm5jamttM2poT2s2WVlRMk9hWUFPNEdfUWVWemc2SllwM2xLZw",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-11-29T15:48:24.080Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "islands.com",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdVhqai1PaFh4QTFRQ0pFUmhQeGVBcVFNTlVOWkxyNlJZTjZWSmxCRkVhSWxTVW41ZEFOcWxLTUNqc2F2M0FmdDNqM3dpYVozZkRkdXk4YTdGNEF5Ymo3OUhoMGx0c2FHenhzT3JUYzVaY0pTOTg2S19wYlRkbVF3MUlWM2poNVQ3UXdyZW0xQldEdmxIVk9FeDNBUWk2dElfMGRhOGFBZ3E4M3RkVVJzR243NEpORUdXa2daQTk3SWozV2FmMURkWlhVYw?oc=5",
+    "urlSlug": null,
+    "title": "Inside Bournemouth Is A Suburban Shopping Village With Tasty Eats, A Nearby Blue Flag Beach, And Coastal Charm",
+    "summary": "",
+    "publishedAt": "2026-11-29T01:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiywFBVV95cUxQdVhqai1PaFh4QTFRQ0pFUmhQeGVBcVFNTlVOWkxyNlJZTjZWSmxCRkVhSWxTVW41ZEFOcWxLTUNqc2F2M0FmdDNqM3dpYVozZkRkdXk4YTdGNEF5Ymo3OUhoMGx0c2FHenhzT3JUYzVaY0pTOTg2S19wYlRkbVF3MUlWM2poNVQ3UXdyZW0xQldEdmxIVk9FeDNBUWk2dElfMGRhOGFBZ3E4M3RkVVJzR243NEpORUdXa2daQTk3SWozV2FmMURkWlhVYw",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-11-29T15:48:24.080Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Carroll County Mirror-Democrat",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmZiNGp5SjBUdXZ2QlZhUF9EWVA1N3BDdzlNSkdSeG10M04wQTAwVmUtYndpc3AtNHdDZl9CRFFLZWZ6Y0NDc2FKTDFHZkVvd2pFcUdwSFlITVlZZFFQVHR2bl9OZGRFbzVKVjN1bzdCNTVZa3RpaS11N2lvWG8tSExyU0h5VnhKSEZEcEgyODFKZXBXQ2pLU0t3aVRfandKS0J3cmZmeTZVSmZ0c0hVaVhkSFhjRVU?oc=5",
+    "urlSlug": null,
+    "title": "Sustainable Merino Wool Base Layer for Outdoor and Travel Use from WOOLCANO with RWS Certification",
+    "summary": "",
+    "publishedAt": "2026-11-28T15:20:03.000Z",
+    "categories": [],
+    "guid": "CBMitwFBVV95cUxNVmZiNGp5SjBUdXZ2QlZhUF9EWVA1N3BDdzlNSkdSeG10M04wQTAwVmUtYndpc3AtNHdDZl9CRFFLZWZ6Y0NDc2FKTDFHZkVvd2pFcUdwSFlITVlZZFFQVHR2bl9OZGRFbzVKVjN1bzdCNTVZa3RpaS11N2lvWG8tSExyU0h5VnhKSEZEcEgyODFKZXBXQ2pLU0t3aVRfandKS0J3cmZmeTZVSmZ0c0hVaVhkSFhjRVU",
+    "searchedLabel": "rws",
+    "matches": [
+      {
+        "labelId": "rws",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "RWS"
+      }
+    ],
+    "fetchedAt": "2026-11-29T15:48:24.080Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Spiritz",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMkFpcTdULWw1dXVUVzNfS05EVS13cERxcXQ3RXJtWjRIV25hT1hUX0ZhbGM2YlBKbXl5SWVLSXdkTlc4VjFyblZaWTBUb1l4cVFVY2M3bW5aMnpBQnlCdDR3ZXZnNGFwZVdUZzB6QTA4cm9YM1dTQ1N6SVFndGFRWlUyeWFJaU1KNWZRTkpKTTVrWXg5SXJHMVhxSG1JLWhrMnRVUzZJQzJfTW8?oc=5",
@@ -182,6 +251,29 @@
       }
     ],
     "fetchedAt": "2026-11-27T16:55:44.570Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Fishing Daily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZU9DbmJRcFMyN2dwZC12NldOV2N1TjV2Z0VrZm9qODhxRUhtbHczcWREWWRaWG5IbFNaU2JQTFlfd0VsNWEwYThEelhaeTJ6WlM4d0N6RWZSQWFYNEJzbE5rN0RxdU1FZmRnNWVPTXFJY1ZIcmRMaE1YUVZyUnk5WXE1X1JwWmdnb1JqOUZsT1RocHdVMXFkc1RlN0NVLVVDTUE?oc=5",
+    "urlSlug": null,
+    "title": "IFSA Chair Challenges MSC Over Blue Whiting Certification",
+    "summary": "",
+    "publishedAt": "2026-11-27T14:04:40.000Z",
+    "categories": [],
+    "guid": "CBMiogFBVV95cUxQZU9DbmJRcFMyN2dwZC12NldOV2N1TjV2Z0VrZm9qODhxRUhtbHczcWREWWRaWG5IbFNaU2JQTFlfd0VsNWEwYThEelhaeTJ6WlM4d0N6RWZSQWFYNEJzbE5rN0RxdU1FZmRnNWVPTXFJY1ZIcmRMaE1YUVZyUnk5WXE1X1JwWmdnb1JqOUZsT1RocHdVMXFkc1RlN0NVLVVDTUE",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      }
+    ],
+    "fetchedAt": "2026-11-29T15:48:24.080Z"
   },
   {
     "outletId": "google-news",
@@ -1316,6 +1408,29 @@
       }
     ],
     "fetchedAt": "2026-11-21T14:53:32.492Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Yahoo",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnFwdmx2V1ViWEtDbFBlOUFnN1M0V0Y3anR3NUVEMXh1RGYtNnZPZVhESWJISjBnT18xbVlKMklwUmRrVFc2YVlUYlhMQ1J6OTlIQUJ0aVRXUEhQQTFQMGFST2ZVYnY4cEVEem1XbHZqSS1WSUlWRFFGR0xObTdsY1RiemlreHpLZG0xNmE3M2hMODZTSmxXdjNIMDlQOThuUmVlaENXQkJ3UDA?oc=5",
+    "urlSlug": null,
+    "title": "This Destination Has the Cleanest Beaches in the Caribbean—With 24 Blue Flag–certified Spots",
+    "summary": "",
+    "publishedAt": "2026-11-21T11:10:00.000Z",
+    "categories": [],
+    "guid": "CBMiqwFBVV95cUxNZnFwdmx2V1ViWEtDbFBlOUFnN1M0V0Y3anR3NUVEMXh1RGYtNnZPZVhESWJISjBnT18xbVlKMklwUmRrVFc2YVlUYlhMQ1J6OTlIQUJ0aVRXUEhQQTFQMGFST2ZVYnY4cEVEem1XbHZqSS1WSUlWRFFGR0xObTdsY1RiemlreHpLZG0xNmE3M2hMODZTSmxXdjNIMDlQOThuUmVlaENXQkJ3UDA",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-11-29T15:48:24.080Z"
   },
   {
     "outletId": "google-news",
@@ -9245,120 +9360,5 @@
       }
     ],
     "fetchedAt": "2026-10-17T11:04:57.945Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Chivas",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdElxRldPNTI1dnVGdHZ2YkVDQ0ZzRDJoTlVaUS1MRVUzdFp0LWszTDdiTWZVUzZKUUl5UFN3eGZlbmN6dFhmWGQxY0Z0MXlsTkM2T0ZlR3B6eHZoV2FSSUdETGZqNmhuMHg1eW1YSEdUNjBEcjRaM2l1NXRaTElveTJ5bTFoNXhjYkZlNWphWVpvWTB5RWI2S0VlaVAxZU0tUFUxTnFram5ZRnlTYlZXNXNBZjhhWDMycUd3b1A5QkpfMndwY2taWWhBVE5kQmNDc0E?oc=5",
-    "urlSlug": null,
-    "title": "Estadio AKRON Unveils Plaque Celebrating Its LEED Operations & Maintenance Gold Certification",
-    "summary": "",
-    "publishedAt": "2026-10-16T19:55:02.000Z",
-    "categories": [],
-    "guid": "CBMi0gFBVV95cUxPdElxRldPNTI1dnVGdHZ2YkVDQ0ZzRDJoTlVaUS1MRVUzdFp0LWszTDdiTWZVUzZKUUl5UFN3eGZlbmN6dFhmWGQxY0Z0MXlsTkM2T0ZlR3B6eHZoV2FSSUdETGZqNmhuMHg1eW1YSEdUNjBEcjRaM2l1NXRaTElveTJ5bTFoNXhjYkZlNWphWVpvWTB5RWI2S0VlaVAxZU0tUFUxTnFram5ZRnlTYlZXNXNBZjhhWDMycUd3b1A5QkpfMndwY2taWWhBVE5kQmNDc0E",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-10-17T11:04:57.945Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Bizcommunity",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ05yUWV2eXdld25pTzc2M19Pak9zSEtvNUZQV204TnA5UXBHQ1UxUUpHbUNPNlZ2LXBBWTcyQ2Fkc1Y5S0t0MVAxeVJidGlDQkpOaXNUazVBdzNuMENPd3BidEpNWG1FRnY0U0hndm9QOFI3SDRzblhIUVNFVXdDdFZJTEoxWW9iZFpaVWJJaEZVU1EtemstNjE4OXhhcmJx?oc=5",
-    "urlSlug": null,
-    "title": "8 Cape Town beaches secure Blue Flag status for 2026/27",
-    "summary": "",
-    "publishedAt": "2026-10-16T15:15:01.000Z",
-    "categories": [],
-    "guid": "CBMioAFBVV95cUxQZ05yUWV2eXdld25pTzc2M19Pak9zSEtvNUZQV204TnA5UXBHQ1UxUUpHbUNPNlZ2LXBBWTcyQ2Fkc1Y5S0t0MVAxeVJidGlDQkpOaXNUazVBdzNuMENPd3BidEpNWG1FRnY0U0hndm9QOFI3SDRzblhIUVNFVXdDdFZJTEoxWW9iZFpaVWJJaEZVU1EtemstNjE4OXhhcmJx",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-17T11:04:57.945Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Bergen Record",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUkV2Mk92TjkyTWZNejNDNUJpcGZPTmRxdDQ1a1JySzdlUmN1OW9vUmVzci16TkpQMVZzYlNCdk82OHNrVFktUWNwTlJGX3dPY2JSdi1JdHoteE9EZzU0c1doSjRMTVVSbmtqVHJrLS1nZWRkYnJTYXp3clpxcnNadUlDbUNyZkJkS1RwYi01Z05GdmZuSUpTNzJvUFpxVldlSW9QT0xvTVR2Q2NoZkJTZUdjTWNwdlVVc3pWNXQwcm05em0xaHZ0Wks3TW9vZXdTMUtwUXVNdHpGVmk2blIzeQ?oc=5",
-    "urlSlug": null,
-    "title": "FSC Certified Excellence: How CAIMEI Emerged as a China Best Book Printing Solution Provider",
-    "summary": "",
-    "publishedAt": "2026-10-16T13:26:40.000Z",
-    "categories": [],
-    "guid": "CBMi4AFBVV95cUxPUkV2Mk92TjkyTWZNejNDNUJpcGZPTmRxdDQ1a1JySzdlUmN1OW9vUmVzci16TkpQMVZzYlNCdk82OHNrVFktUWNwTlJGX3dPY2JSdi1JdHoteE9EZzU0c1doSjRMTVVSbmtqVHJrLS1nZWRkYnJTYXp3clpxcnNadUlDbUNyZkJkS1RwYi01Z05GdmZuSUpTNzJvUFpxVldlSW9QT0xvTVR2Q2NoZkJTZUdjTWNwdlVVc3pWNXQwcm05em0xaHZ0Wks3TW9vZXdTMUtwUXVNdHpGVmk2blIzeQ",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Textile Today",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdExGTGZpMEJiWEEtYmE4OWdNdUlfcEhRUlJnaE5pc1NmbWsxX1FGdVJfOGZuVnhJMGZrYV9lYTVSZVVKUVRzNnJTWjVqenBXTm9PTU9QdGVBSEJzTnFPYkNFeVNIZXF2MEdiMkFvZEdTakl2d183MGp2aUZiRWFjcHo3SnRhT010b3U3ZDRoTWRqVkRGRy1VVzl0V0ZHQ25IeDJJU3lHSGJ1TmNIbER6aXYzb3pDcmlzb3R3YldiM1RuQQ?oc=5",
-    "urlSlug": null,
-    "title": "HAMS Garments earns global green recognition for highest-scoring LEED Platinum Certification",
-    "summary": "",
-    "publishedAt": "2026-10-16T12:29:01.000Z",
-    "categories": [],
-    "guid": "CBMiwgFBVV95cUxNdExGTGZpMEJiWEEtYmE4OWdNdUlfcEhRUlJnaE5pc1NmbWsxX1FGdVJfOGZuVnhJMGZrYV9lYTVSZVVKUVRzNnJTWjVqenBXTm9PTU9QdGVBSEJzTnFPYkNFeVNIZXF2MEdiMkFvZEdTakl2d183MGp2aUZiRWFjcHo3SnRhT010b3U3ZDRoTWRqVkRGRy1VVzl0V0ZHQ25IeDJJU3lHSGJ1TmNIbER6aXYzb3pDcmlzb3R3YldiM1RuQQ",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-10-17T11:04:57.945Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The National Law Review",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1dIYVVNdkRGZ195ZzZ3MVVMRkVaWnZENjNQS1dCdkU1bFg2Qnh2bWNTQlBmb1VzWWxvT0VpT1B6Um95S2pOYjdUY0tSUXN2OVhjQlktcEdVbzdOM2pMU3NHc3psRDJoTjVmMFNlbFZCemdpeGlSZTBhbjVwemRSb1NZempLY2ZYNzJGZ2tVRFAzR0RtQndST29VV1JHakR3czZ1UHYzUTFVTEdB?oc=5",
-    "urlSlug": null,
-    "title": "FSC Certified Excellence: How CAIMEI Emerged as a China Best Book Printing Solution Provider",
-    "summary": "",
-    "publishedAt": "2026-10-16T11:52:07.000Z",
-    "categories": [],
-    "guid": "CBMirAFBVV95cUxOZ1dIYVVNdkRGZ195ZzZ3MVVMRkVaWnZENjNQS1dCdkU1bFg2Qnh2bWNTQlBmb1VzWWxvT0VpT1B6Um95S2pOYjdUY0tSUXN2OVhjQlktcEdVbzdOM2pMU3NHc3psRDJoTjVmMFNlbFZCemdpeGlSZTBhbjVwemRSb1NZempLY2ZYNzJGZ2tVRFAzR0RtQndST29VV1JHakR3czZ1UHYzUTFVTEdB",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-27T12:34:22.554Z"
   }
 ]
