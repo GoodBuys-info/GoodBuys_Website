@@ -1,6 +1,197 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Pulse 2.0",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpxeGFlYlRDcnl0T0Z6SzhGRDZYM0RTcElZeWdVdHdPeDlDNnEwbVpjUXZyYlQ0b2xTZV9BUDdMdHFtVWlwLTgwXzNUSHVKWmdVbTQ3cW9Da0JKWDJTTWFxS0R3QlpZc2ZTaktNX1UxN1Y0aTVMcmFrdjB1TC1qOHVlbklrUy04cjZPT05XX1o1dTBMTzlPeXplaTFBaERSdC1Cek56ME9OeUU?oc=5",
+    "urlSlug": null,
+    "title": "WaterSense Secures €5.75 Million To Expand Real-Time Water Quality Monitoring In Europe",
+    "summary": "",
+    "publishedAt": "2026-11-30T15:04:08.000Z",
+    "categories": [],
+    "guid": "CBMiqwFBVV95cUxNSEpxeGFlYlRDcnl0T0Z6SzhGRDZYM0RTcElZeWdVdHdPeDlDNnEwbVpjUXZyYlQ0b2xTZV9BUDdMdHFtVWlwLTgwXzNUSHVKWmdVbTQ3cW9Da0JKWDJTTWFxS0R3QlpZc2ZTaktNX1UxN1Y0aTVMcmFrdjB1TC1qOHVlbklrUy04cjZPT05XX1o1dTBMTzlPeXplaTFBaERSdC1Cek56ME9OeUU",
+    "searchedLabel": "watersense",
+    "matches": [
+      {
+        "labelId": "watersense",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "WaterSense"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "IndexBox",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3RsZHlZTFZWM2N5NnQ0NmYyaS1LbVl6aUJLcEF2Q0ZYTTZyYWhNckwyT1NVUnJFY19sVld6dnJkOTRLUUMxaEJOZlY2Y2dOaHN1Z1l3cWtjem5VTFhMZXREM29sYVJsNFNDbGlZSkllZy1KT2FNZnFzSm94bU9TbDVNbWx5ckZpanVNY0MwdHlYY01iUnk0aHpsZFE?oc=5",
+    "urlSlug": null,
+    "title": "USDA Organic Poultry and Eggs Report for Nov. 30, 2026 - News and Statistics",
+    "summary": "",
+    "publishedAt": "2026-11-30T14:10:21.000Z",
+    "categories": [],
+    "guid": "CBMinAFBVV95cUxPd3RsZHlZTFZWM2N5NnQ0NmYyaS1LbVl6aUJLcEF2Q0ZYTTZyYWhNckwyT1NVUnJFY19sVld6dnJkOTRLUUMxaEJOZlY2Y2dOaHN1Z1l3cWtjem5VTFhMZXREM29sYVJsNFNDbGlZSkllZy1KT2FNZnFzSm94bU9TbDVNbWx5ckZpanVNY0MwdHlYY01iUnk0aHpsZFE",
+    "searchedLabel": "usda-organic",
+    "matches": [
+      {
+        "labelId": "usda-organic",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "USDA Organic"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Wisevoter",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzJxRExaakRBNGdqcWVWZU5qbk01U3ExODdvZ045TFZReWhSSVpBd0xVNDhxcjc2U0pXcFFadFZIRmZyX0JKSmdPeGlmZ3BwOU5yLW9JMzFlY1RoUVpPZkRpWGlYb0x4Rm05dFMxOHV0amh0QnhwdGxtN3Nod1NIcjNuSTBOU3Q1YUpRUUt2VVF2NlpfbHFv?oc=5",
+    "urlSlug": null,
+    "title": "HX Expeditions Earns MSC & ASC Chain of Custody Certification",
+    "summary": "",
+    "publishedAt": "2026-11-30T12:59:54.000Z",
+    "categories": [],
+    "guid": "CBMilwFBVV95cUxNbzJxRExaakRBNGdqcWVWZU5qbk01U3ExODdvZ045TFZReWhSSVpBd0xVNDhxcjc2U0pXcFFadFZIRmZyX0JKSmdPeGlmZ3BwOU5yLW9JMzFlY1RoUVpPZkRpWGlYb0x4Rm05dFMxOHV0amh0QnhwdGxtN3Nod1NIcjNuSTBOU3Q1YUpRUUt2VVF2NlpfbHFv",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      },
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "CMO Gujarat",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEhLbm4wOFZCU2lISEVHUkFIVVRRRDJTbHBmaUZ3RXBKNzFyNTNEWEVDMGlRTzlZYklqendfSXNLUTBjZV9uQmQ2NEtDUHZ6cmFmXzc5ck5LeFNCcTVBVnV1cHZhYzdQYlg4aDlVUkZ2TTJ6S2I0Zk40UjBGY0NNdWJ2ZHdYek4tRlc2Q0JBQ3NaTnRleEZwZ2F6RGJfVlgybGN2T25KVXl3UXc2ZDBPSEQteWUwNkZCN3Z4cUVmSFY?oc=5",
+    "urlSlug": null,
+    "title": "Gujarat CM Inaugurates ₹102 Crore Tourist Facility Projects Shivrajpur at Blue Flag Beach in Dwarka",
+    "summary": "",
+    "publishedAt": "2026-11-30T11:42:24.000Z",
+    "categories": [],
+    "guid": "CBMiwAFBVV95cUxOOEhLbm4wOFZCU2lISEVHUkFIVVRRRDJTbHBmaUZ3RXBKNzFyNTNEWEVDMGlRTzlZYklqendfSXNLUTBjZV9uQmQ2NEtDUHZ6cmFmXzc5ck5LeFNCcTVBVnV1cHZhYzdQYlg4aDlVUkZ2TTJ6S2I0Zk40UjBGY0NNdWJ2ZHdYek4tRlc2Q0JBQ3NaTnRleEZwZ2F6RGJfVlgybGN2T25KVXl3UXc2ZDBPSEQteWUwNkZCN3Z4cUVmSFY",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Mynewsdesk",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZ2NxR09MblBXYnRYakM2d05lZlAzTFY0RHpITjdtMGxfWGNWdWJsQy1Xb09RenpQWUd3SzhNWm91bE9RZGVIdE9CVjhWTW5kbEpJcjdfWG5SXy0wQzdheEpJWjJPSHBfWlB4bnh5eWd0WktnbVN6WnNGMGV5cHRuR3JUZ3pjWEdvSUV1Y09PZjU3WUlWRFBYSmhmNWVFcHNVZE5IUE5LbjQyU2pJVGtQUUR3QTB6YlNFR2oweTUtdi1EMURfWUdUbzBRSThtRGVYRWcwY0NoUk1rdllsMFF4SUZwYm1iLWgxTUtWQVlvLVI4eDZfbGdTa29nRDN5OHZGX0RXOGxiOGtIU1g0cll3cHAxM3lDeXRrVW9XeDMzZEMyVTVSdzVoVkpLeWFwTzRlUENaakJNYldiQkJVMDNCMHZnbzNQbWFjWnRMOUZnSQ?oc=5",
+    "urlSlug": null,
+    "title": "Equip achieves its highest score in latest Fair Wear Brand Performance Check",
+    "summary": "",
+    "publishedAt": "2026-11-30T11:00:00.000Z",
+    "categories": [],
+    "guid": "CBMizwJBVV95cUxPZ2NxR09MblBXYnRYakM2d05lZlAzTFY0RHpITjdtMGxfWGNWdWJsQy1Xb09RenpQWUd3SzhNWm91bE9RZGVIdE9CVjhWTW5kbEpJcjdfWG5SXy0wQzdheEpJWjJPSHBfWlB4bnh5eWd0WktnbVN6WnNGMGV5cHRuR3JUZ3pjWEdvSUV1Y09PZjU3WUlWRFBYSmhmNWVFcHNVZE5IUE5LbjQyU2pJVGtQUUR3QTB6YlNFR2oweTUtdi1EMURfWUdUbzBRSThtRGVYRWcwY0NoUk1rdllsMFF4SUZwYm1iLWgxTUtWQVlvLVI4eDZfbGdTa29nRDN5OHZGX0RXOGxiOGtIU1g0cll3cHAxM3lDeXRrVW9XeDMzZEMyVTVSdzVoVkpLeWFwTzRlUENaakJNYldiQkJVMDNCMHZnbzNQbWFjWnRMOUZnSQ",
+    "searchedLabel": "bluesign",
+    "matches": [
+      {
+        "labelId": "fair-wear",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Fair Wear"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Hotelier India",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjJwcjhFNmhmT1k4Z0d4dEhJQmlaY1dabGZyWUYxR3NURXlRMG1ZdVRDdlNwcEpfVzh1aTVKbko0aEkwb1phWmV3TUxxY0FpM1hnX0JnR0JzSVlzRW1sYldscWItQWF6SEtHYkdEZThKQW44UXY4RUdyV0tTN0hrMWx0c2RwU0psY1JubEhVTkdoT3hUSUVrM25uSEVoRkJVQWFCcjJlRFFveVpieHRwQ3ZNTzI?oc=5",
+    "urlSlug": null,
+    "title": "Renaissance Bengaluru Race Course Hotel earns LEED Platinum certification",
+    "summary": "",
+    "publishedAt": "2026-11-30T08:49:21.000Z",
+    "categories": [],
+    "guid": "CBMitAFBVV95cUxOWjJwcjhFNmhmT1k4Z0d4dEhJQmlaY1dabGZyWUYxR3NURXlRMG1ZdVRDdlNwcEpfVzh1aTVKbko0aEkwb1phWmV3TUxxY0FpM1hnX0JnR0JzSVlzRW1sYldscWItQWF6SEtHYkdEZThKQW44UXY4RUdyV0tTN0hrMWx0c2RwU0psY1JubEhVTkdoT3hUSUVrM25uSEVoRkJVQWFCcjJlRFFveVpieHRwQ3ZNTzI",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "ASSETPHYSICS",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTFh2aUZ1Snp4Y0tJdVFSV2xWZHpkYUtNRWhaZm4wS1BBVFRreXAwUUczbmJicnhHLVg3OHVBOTBMSkNPYTJueUxXNnJjYXgzLTl0S1Z5Y2lfOWprV3ZsZGViN0dBMnZtVERfNGQ1X1BrZEVLWmtzVHY4VHVLUXhScDdBUHcyeGc5dnhCT2FzZzQ3WERyQzVvVkZxUmkyMTlhRWF6aXBENElfRDBIMmVLR1Z5b0tKQ3BQdGt5VmIxamo?oc=5",
+    "urlSlug": null,
+    "title": "Goldbeck supports Wander Immobilien in the successful BREEAM certification of the Gallardo Forum 2",
+    "summary": "",
+    "publishedAt": "2026-11-30T07:23:05.000Z",
+    "categories": [],
+    "guid": "CBMiwAFBVV95cUxOTFh2aUZ1Snp4Y0tJdVFSV2xWZHpkYUtNRWhaZm4wS1BBVFRreXAwUUczbmJicnhHLVg3OHVBOTBMSkNPYTJueUxXNnJjYXgzLTl0S1Z5Y2lfOWprV3ZsZGViN0dBMnZtVERfNGQ1X1BrZEVLWmtzVHY4VHVLUXhScDdBUHcyeGc5dnhCT2FzZzQ3WERyQzVvVkZxUmkyMTlhRWF6aXBENElfRDBIMmVLR1Z5b0tKQ3BQdGt5VmIxamo",
+    "searchedLabel": "breeam",
+    "matches": [
+      {
+        "labelId": "breeam",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "BREEAM"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Wood Central",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xOXJpVTdvQmZGNjUwR0lmcUNvWGRhQzdmZHlSMTZFcGFORktJTUpKTU0zaF9Pa29vN1JWWTFoSDM4a3ZSZ3Z6NHVBbHVWSGpGeFpmRXR4aVFmR0hQX2VWSm5LcmR0MGE1UC1WbEFkUQ?oc=5",
+    "urlSlug": null,
+    "title": "Earthsight Calls FSC’s Defence of Papuan Forest ‘Utter Nonsense’",
+    "summary": "",
+    "publishedAt": "2026-11-29T21:49:22.000Z",
+    "categories": [],
+    "guid": "CBMib0FVX3lxTE9xOXJpVTdvQmZGNjUwR0lmcUNvWGRhQzdmZHlSMTZFcGFORktJTUpKTU0zaF9Pa29vN1JWWTFoSDM4a3ZSZ3Z6NHVBbHVWSGpGeFpmRXR4aVFmR0hQX2VWSm5LcmR0MGE1UC1WbEFkUQ",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Irish Independent",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY3RBRGh6ZGp1dXI0dTJQOU9LdGtNWWRicmFGZVJ5N1V3NElwcVRsMDdWLTBwQUJTblk2X0ZHV3Uwb2ZGemJoMFIwa09lNFFVRTFtVEFTRUM3ZUZISXpFS0puNTZGS2lialo4QWZPaU9xRHFqdHZQQkMyYUw2bWkxR1J2WkZfU3ZlcjZ5aTRCdUxDMlpZU1RTNFNzS19LYXd0anhPeEZOLVl6R0duUEFsX0ZRQ1NJZ1VwbkdYM0syRm5jamttM2poT2s2WVlRMk9hWUFPNEdfUWVWemc2SllwM2xLZw?oc=5",
@@ -633,6 +824,29 @@
       }
     ],
     "fetchedAt": "2026-11-26T17:13:51.598Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Analytics Insight",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjNsaU96WlBPWU1DOG0tNDlleU5RYVJHQTZjN2c0bEJkZFl1MmVNdVpGUzhOeWVzXzFhelVIbVJ1M2RBTUl5M2lKNE5VNUdaQ3Y3VWkxaDZfeUlrQklPelFpRUEzUENmUTZaUkx5VlUzSFl0OUVEb2RjRnk2QjZJU2htUDhVakxIQ0ktVFAtMFUtYVl3R1lqSC1ZVUdaby1teVliUHZvbDRFSU1OYkZUckpzaDFBZ2lXdUJzVDJVWHZ3dzBuMGpKMzdsalhMQTd4enfSAd8BQVVfeXFMT0JSN3k3MVUzV0hkVE1vVmhIcHhJUVZ0UGFxcWhVTHZnZFEwVmxFVExaR25XLU5NLW9Ea2FGNkEzVEpwNmdvWndtUTRGUnluUE1faEhwdlBBSnBodjl4YTEzTE40REh2THVYOWlQSjdvZ0NfMWRPSm5Jdmh2MXA5b3JfYm5wdlp2dUlWWld6SkVWQm9xSk9acklPRDFHMUVYWDhtN1hTbnBPVGdXdzROUS1zRzJfYm9RVjJjMzRpbldIUVZNc0FkWU00UjNNMWdHUW1jZHB6YS1tQ2FmbjRDOA?oc=5",
+    "urlSlug": null,
+    "title": "Top News Today: MeitY on Chips, WaterSense Funding, Japan AI Hiring, Bitcoin & Claude Duet in India",
+    "summary": "",
+    "publishedAt": "2026-11-26T08:21:55.000Z",
+    "categories": [],
+    "guid": "CBMi0gFBVV95cUxQdjNsaU96WlBPWU1DOG0tNDlleU5RYVJHQTZjN2c0bEJkZFl1MmVNdVpGUzhOeWVzXzFhelVIbVJ1M2RBTUl5M2lKNE5VNUdaQ3Y3VWkxaDZfeUlrQklPelFpRUEzUENmUTZaUkx5VlUzSFl0OUVEb2RjRnk2QjZJU2htUDhVakxIQ0ktVFAtMFUtYVl3R1lqSC1ZVUdaby1teVliUHZvbDRFSU1OYkZUckpzaDFBZ2lXdUJzVDJVWHZ3dzBuMGpKMzdsalhMQTd4enfSAd8BQVVfeXFMT0JSN3k3MVUzV0hkVE1vVmhIcHhJUVZ0UGFxcWhVTHZnZFEwVmxFVExaR25XLU5NLW9Ea2FGNkEzVEpwNmdvWndtUTRGUnluUE1faEhwdlBBSnBodjl4YTEzTE40REh2THVYOWlQSjdvZ0NfMWRPSm5Jdmh2MXA5b3JfYm5wdlp2dUlWWld6SkVWQm9xSk9acklPRDFHMUVYWDhtN1hTbnBPVGdXdzROUS1zRzJfYm9RVjJjMzRpbldIUVZNc0FkWU00UjNNMWdHUW1jZHB6YS1tQ2FmbjRDOA",
+    "searchedLabel": "watersense",
+    "matches": [
+      {
+        "labelId": "watersense",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "WaterSense"
+      }
+    ],
+    "fetchedAt": "2026-11-30T19:38:57.523Z"
   },
   {
     "outletId": "google-news",
@@ -9153,212 +9367,5 @@
       }
     ],
     "fetchedAt": "2026-10-19T13:49:21.137Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Nation Newspaper",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONk1KZ1VpbDlkS2wtTHU4SXBOVjdnSmtNUzVvaVNNa0ZGRTRBUDlNTU14ZDBSdWpxTWc4ZERDVnpXdWpuQ2JxemxxV0V0dk1vLVB2VFYzM1R2c1diaWpWb21fS2pLOWZVYTNUV3ozS1NYN1gzT2M5OUtfN29IQ0p5NTU4ZzgxdWlta0pSYmFqbUp2TWlRM1E40gGcAUFVX3lxTE4zZE5ZNmZRYzFoNXNFMGVzN0VKdXVzN1IxeDRGU1NuV05mNGtWcmk5c2REYWJ3aUJ2TmxtVmpOOEpiOUJkdXVIYnpSaDYyYlF4MHM3VWUyLWZvc0lDT09DNHlUM1drYUtxVGRySllOclMyZVk1aWZrUHBtWUVPbnQ2TmtjYm9oaUhLRFV0cGUwMlY2a1llM1RpQXRCVg?oc=5",
-    "urlSlug": null,
-    "title": "AMCE earns LEED Silver certification for sustainable building",
-    "summary": "",
-    "publishedAt": "2026-10-19T10:50:11.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxONk1KZ1VpbDlkS2wtTHU4SXBOVjdnSmtNUzVvaVNNa0ZGRTRBUDlNTU14ZDBSdWpxTWc4ZERDVnpXdWpuQ2JxemxxV0V0dk1vLVB2VFYzM1R2c1diaWpWb21fS2pLOWZVYTNUV3ozS1NYN1gzT2M5OUtfN29IQ0p5NTU4ZzgxdWlta0pSYmFqbUp2TWlRM1E40gGcAUFVX3lxTE4zZE5ZNmZRYzFoNXNFMGVzN0VKdXVzN1IxeDRGU1NuV05mNGtWcmk5c2REYWJ3aUJ2TmxtVmpOOEpiOUJkdXVIYnpSaDYyYlF4MHM3VWUyLWZvc0lDT09DNHlUM1drYUtxVGRySllOclMyZVk1aWZrUHBtWUVPbnQ2TmtjYm9oaUhLRFV0cGUwMlY2a1llM1RpQXRCVg",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-10-19T13:49:21.137Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Fish Farmer",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV21EbWg2UG9IRXpoU1lCRVNLSVVKSEtIWnpyWTMwNjIyZnNSUnJKSnhFVldxZmdtX0FnbDZGMVpMeU5naFl2WWdCM3hBa3dzN1lKR1B5VEo2RTJUME1lMkVHcDBaWXpYTDRIOVhVaGx3ZElUUzVqNlNnY2pnNC1jMkxWRVRIakI3M0VnOGFlbXdZc2IwRUdOMVhCajRhZGI4YlNyTWNzNHRUSi1WRzJR?oc=5",
-    "urlSlug": null,
-    "title": "Su Cox honoured with ASC Lifetime Achievement Award",
-    "summary": "",
-    "publishedAt": "2026-10-19T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMirwFBVV95cUxPV21EbWg2UG9IRXpoU1lCRVNLSVVKSEtIWnpyWTMwNjIyZnNSUnJKSnhFVldxZmdtX0FnbDZGMVpMeU5naFl2WWdCM3hBa3dzN1lKR1B5VEo2RTJUME1lMkVHcDBaWXpYTDRIOVhVaGx3ZElUUzVqNlNnY2pnNC1jMkxWRVRIakI3M0VnOGFlbXdZc2IwRUdOMVhCajRhZGI4YlNyTWNzNHRUSi1WRzJR",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-10-31T12:57:44.671Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "South Wales Argus",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPODVJT1JxbVBKNFFCOUIzSWE2d0JicmRjWnVPci0xdGk3VUNUZTBDRXRWck5IWmZ3XzJxU043bWpjUlJwVFNVTHVoQVhSR19VV05yU1NXcTQ4YWd1cXFJTUhSZGc2UEZUVzNjaXczUFNPWVNRcE1Td3ZELUVLY2ZELTdDbnlpWEZnY3J2eFZMNWFjZmw4VnJ4ZU96Q1AwZXVYbmFxZTM4SQ?oc=5",
-    "urlSlug": null,
-    "title": "Luxury 11-bedroom estate close to 'Blue Flag' beach on sale for £800,000",
-    "summary": "",
-    "publishedAt": "2026-10-18T10:00:00.000Z",
-    "categories": [],
-    "guid": "CBMipwFBVV95cUxPODVJT1JxbVBKNFFCOUIzSWE2d0JicmRjWnVPci0xdGk3VUNUZTBDRXRWck5IWmZ3XzJxU043bWpjUlJwVFNVTHVoQVhSR19VV05yU1NXcTQ4YWd1cXFJTUhSZGc2UEZUVzNjaXczUFNPWVNRcE1Td3ZELUVLY2ZELTdDbnlpWEZnY3J2eFZMNWFjZmw4VnJ4ZU96Q1AwZXVYbmFxZTM4SQ",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "hrtoday.in",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanIwVkRBUi1VTDBNaHVHVF9XVEUzalp2am5OSFg4cXpNcGJXNktxUTRFNVJFNkNQVDVJNkMzV29Kd0ktZ2doTmJoUXF5VHZodGJsQnR0eGJKd0Q2RDRONnhWc0NMWXhDV0hKbXkwV0FtTVlQTkRpUzB0S3dCZExGU0NFSFM5eE94cEt5Qmh1TklJQXRkOUtF?oc=5",
-    "urlSlug": null,
-    "title": "Narendra Mohan Elevated to Country Director – India at Rainforest Alliance",
-    "summary": "",
-    "publishedAt": "2026-10-18T05:51:03.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxOanIwVkRBUi1VTDBNaHVHVF9XVEUzalp2am5OSFg4cXpNcGJXNktxUTRFNVJFNkNQVDVJNkMzV29Kd0ktZ2doTmJoUXF5VHZodGJsQnR0eGJKd0Q2RDRONnhWc0NMWXhDV0hKbXkwV0FtTVlQTkRpUzB0S3dCZExGU0NFSFM5eE94cEt5Qmh1TklJQXRkOUtF",
-    "searchedLabel": "rainforest-alliance",
-    "matches": [
-      {
-        "labelId": "rainforest-alliance",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Rainforest Alliance"
-      }
-    ],
-    "fetchedAt": "2026-10-18T11:35:27.602Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Western Telegraph",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGlnMlJVMlQxeDVsRmFIUHhsRUFPdEhjYWFiS0pkakdoY0lBNlNMOUlVOVJvWVRSajFjbndRTnl0N2Q3aXozbTBsakxCNWFkeENnNndXdEtUODZmS2RMejY4RmZIMDc2MTItZkkteTA5TjgtMWtzcktLQkRZMlg4cVRsMk1ZSTFYSTN6R1hsMkNXZGc0b090SHgxdVY0TnVicmprUWN1bnI?oc=5",
-    "urlSlug": null,
-    "title": "Luxury 11-bedroom estate close to 'Blue Flag' beach on sale for £800,000",
-    "summary": "",
-    "publishedAt": "2026-10-18T05:00:00.000Z",
-    "categories": [],
-    "guid": "CBMiqAFBVV95cUxPNGlnMlJVMlQxeDVsRmFIUHhsRUFPdEhjYWFiS0pkakdoY0lBNlNMOUlVOVJvWVRSajFjbndRTnl0N2Q3aXozbTBsakxCNWFkeENnNndXdEtUODZmS2RMejY4RmZIMDc2MTItZkkteTA5TjgtMWtzcktLQkRZMlg4cVRsMk1ZSTFYSTN6R1hsMkNXZGc0b090SHgxdVY0TnVicmprUWN1bnI",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-18T11:35:27.602Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "safariindia.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ENkVIeTRvTDNwU0d1ZFV1eENzQlVPWk5Sb1ZuUzlMVEl3XzdwcW9KMGhkUmxpQm1RZGJ5LTF2anBraHRaQ2xkNmFMQ19rd3BRaVFzUFdfNjdPenh2Q0g4WDRwU21DbGZ1ZDV2OUFSQ1BzRUJwa2NXSjg4ejlqYUU?oc=5",
-    "urlSlug": null,
-    "title": "Novotel Hyderabad Airport Renews Green Key Certification for Third Year",
-    "summary": "",
-    "publishedAt": "2026-10-17T13:54:28.000Z",
-    "categories": [],
-    "guid": "CBMif0FVX3lxTE9ENkVIeTRvTDNwU0d1ZFV1eENzQlVPWk5Sb1ZuUzlMVEl3XzdwcW9KMGhkUmxpQm1RZGJ5LTF2anBraHRaQ2xkNmFMQ19rd3BRaVFzUFdfNjdPenh2Q0g4WDRwU21DbGZ1ZDV2OUFSQ1BzRUJwa2NXSjg4ejlqYUU",
-    "searchedLabel": "green-key",
-    "matches": [
-      {
-        "labelId": "green-key",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Key"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Citizen",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVFWTDBaN09mRkEySkh6Rk1HQkl0T3R6TDhYdzk1dHVnQ1lvYTRhODM0VVN4NWE0bjNtZ2lGRGR6ZEdXMXBmX0U0Y0JnRFBLV1JQTm5ydm01ZUFTVkJJUndROWVpYXdfRFNIWEtwNTdiZktJZ0FJek9RanpTcEVueU93Q19TVHA4RXItUWVLQzNTckhjT0ZhWVl1S0RSQzFCTWFWdzNETUVXQQ?oc=5",
-    "urlSlug": null,
-    "title": "Mossel Bay opts out of Blue Flag programme for beaches - LNN - Network News",
-    "summary": "",
-    "publishedAt": "2026-10-17T13:49:23.000Z",
-    "categories": [],
-    "guid": "CBMiqgFBVV95cUxOUVFWTDBaN09mRkEySkh6Rk1HQkl0T3R6TDhYdzk1dHVnQ1lvYTRhODM0VVN4NWE0bjNtZ2lGRGR6ZEdXMXBmX0U0Y0JnRFBLV1JQTm5ydm01ZUFTVkJJUndROWVpYXdfRFNIWEtwNTdiZktJZ0FJek9RanpTcEVueU93Q19TVHA4RXItUWVLQzNTckhjT0ZhWVl1S0RSQzFCTWFWdzNETUVXQQ",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-18T11:35:27.602Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Mossel Bay Advertiser",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFhNYVVsOE1iZlhXbjFRTU8tUDVKTmVqUndGUVBJYjV3SlpkY21mMWRrbUF2bUhXdmQwMkZNZ1FZSWczd2xOZUpBeDV1VGJyM1duM0JsNVIxR0lxMHhpeG1nUnFaWF9EMVlwVEdhOThjU1dWUk5idzYtOG5VMnhsdWpqZmtBUnVNbm0yUGlPdnY4Sk96bTV5aVVMdjdzQzJFWTZWaGdSYm52Mm94SlZUMGxaWVMtUTJ2a0JmcHlUdnZ5eS1ielZsamloOVk?oc=5",
-    "urlSlug": null,
-    "title": "Mossel Bay opts out of 2026/27 Blue Flag status for beaches",
-    "summary": "",
-    "publishedAt": "2026-10-17T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMizAFBVV95cUxOSFhNYVVsOE1iZlhXbjFRTU8tUDVKTmVqUndGUVBJYjV3SlpkY21mMWRrbUF2bUhXdmQwMkZNZ1FZSWczd2xOZUpBeDV1VGJyM1duM0JsNVIxR0lxMHhpeG1nUnFaWF9EMVlwVEdhOThjU1dWUk5idzYtOG5VMnhsdWpqZmtBUnVNbm0yUGlPdnY4Sk96bTV5aVVMdjdzQzJFWTZWaGdSYm52Mm94SlZUMGxaWVMtUTJ2a0JmcHlUdnZ5eS1ielZsamloOVk",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-17T11:04:57.945Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Instagram",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HcC1wb0FIeHJxVjRZSkZ1RjNMY3FTQUUxVTlhNWZxOUxHc2tjMUNDMmRjN09IZldxWE91eFljMjBMNWRFZnVQbWpIQkZvOGFzNFE?oc=5",
-    "urlSlug": null,
-    "title": "Two hake species, one shared stock - are we managing the right fish? Dr Carola Kirchner, Independent Fisheries Management Scientist BSc(US), BScHon(UCT), MBA(UCT), PhD(NMMU) Namibia and South Africa both have Marine Stewardship Council-certifi",
-    "summary": "",
-    "publishedAt": "2026-10-17T03:00:45.000Z",
-    "categories": [],
-    "guid": "CBMiUkFVX3lxTE1HcC1wb0FIeHJxVjRZSkZ1RjNMY3FTQUUxVTlhNWZxOUxHc2tjMUNDMmRjN09IZldxWE91eFljMjBMNWRFZnVQbWpIQkZvOGFzNFE",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Marine Stewardship Council"
-      }
-    ],
-    "fetchedAt": "2026-10-17T11:04:57.945Z"
   }
 ]
