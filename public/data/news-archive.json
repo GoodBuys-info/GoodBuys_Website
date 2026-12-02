@@ -1,6 +1,250 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Urban Acres",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nRkhMY1NJZGZOY0h1YVktakJ5TVpWTmp1czhHMlhCeGZqbDdiZlYxXzdWdjI0TmZtazdQanZUYnZ2eVkzMXE2Q1BSZG9SekNSN2ExOEt2c0V2OHlDeXZZNTZodTllNGZzeEJobmQ2X2FSYi1Lb181ZFhR?oc=5",
+    "urlSlug": null,
+    "title": "Shrivardhan Beach gets Maharashtra’s first Blue Flag status",
+    "summary": "",
+    "publishedAt": "2026-12-01T16:38:16.000Z",
+    "categories": [],
+    "guid": "CBMiekFVX3lxTE1nRkhMY1NJZGZOY0h1YVktakJ5TVpWTmp1czhHMlhCeGZqbDdiZlYxXzdWdjI0TmZtazdQanZUYnZ2eVkzMXE2Q1BSZG9SekNSN2ExOEt2c0V2OHlDeXZZNTZodTllNGZzeEJobmQ2X2FSYi1Lb181ZFhR",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Fishing Daily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGVhVjFEc19xcjlPaXY5R25BUXRsOFo5ck45dFYyb1pFR2s5MjNKOVFlcURVN0VMdVpxdC0yRTBqUnBQOThyaUtwdVZIX2c0VDNEY0FObVVtQV9aRmJXd0Y3OEtpR19ZdEwyVHlpVG9OVHJHYVRlNmFwVmZoU0ZnbHhFcEJxZFdCT2lSQTdzX2pTQl9jRmdnbE1jTV8zZHRhbTlEOVFHaFh4NmJFSl96OHhzTEZxdV93NlE?oc=5",
+    "urlSlug": null,
+    "title": "Friend of the Sea Expands Fish Welfare Certification Programme",
+    "summary": "",
+    "publishedAt": "2026-12-01T15:51:24.000Z",
+    "categories": [],
+    "guid": "CBMiugFBVV95cUxPMGVhVjFEc19xcjlPaXY5R25BUXRsOFo5ck45dFYyb1pFR2s5MjNKOVFlcURVN0VMdVpxdC0yRTBqUnBQOThyaUtwdVZIX2c0VDNEY0FObVVtQV9aRmJXd0Y3OEtpR19ZdEwyVHlpVG9OVHJHYVRlNmFwVmZoU0ZnbHhFcEJxZFdCT2lSQTdzX2pTQl9jRmdnbE1jTV8zZHRhbTlEOVFHaFh4NmJFSl96OHhzTEZxdV93NlE",
+    "searchedLabel": "friend-of-the-sea",
+    "matches": [
+      {
+        "labelId": "friend-of-the-sea",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Friend of the Sea"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "sustainablebrands",
+    "outletName": "Sustainable Brands",
+    "url": "https://sustainablebrands.com/read/can-small-businesses-in-supply-chains-really-adopt-human-rights",
+    "urlSlug": "can-small-businesses-in-supply-chains-really-adopt-human-rights",
+    "title": "Can Small Businesses in Supply Chains Really Adopt Human Rights?",
+    "summary": "It is a truism that most businesses are small and medium-sized enterprises (SMEs) and most economic growth will come by small converting into big business. The apparent conundrum in business and human rights, is that due diligence by large companies requires small business in supply chains to raise standards, but many SMEs themselves say they cannot afford the time or cost to be able to do so. A new study from the United Nations Development Programme (UNDP) and the Fair Wear Foundation released at the Forum, seeks to challenge that narrative, by demonstrating the 'business case' for small business to act on human rights. The study's striking conclusion is that there is no systematic commercial penalty associated with SMEs pursuing higher standards or improving human rights due diligence. Indeed the reverse is claimed: a 10-point increase in human rights due diligence (on a methodology described within the study) saw a +3.79 per cent higher turnover for small businesses. Similar positive scores were found where small businesses exercise fair pricing and wage-cost due diligence, offer redress where things go wrong, collaborate with others to exercise influence and are open about how they are doing all of this. These are all key tenets of human rights due diligence itself. The credibility of the findings comes in the detailed analysis undertaken with 142 companies in 32 countries, together with a longitudinal analysis of an additional 41 Fair Wear members and in a broader literature search. Co-author Sinisa Milatovic explained \"As SMEs explicitly adopt respect for human rights, they move steadily from introducing business routines, to building capacity and becoming more resilient, to ultimately reaching what can be called sustainable competitiveness.\" Relationships Business and human rights proponents have always argued that it is easier not harder for SMEs to engage with human rights, as they enjoy direct relationships with distinct numbers of customers, employees and suppliers, making it both possible and desirable for the business to address the quality of those relationships. What is different is that human rights performance cannot be formulaic, as small business owners will often lack the language or the capacity to adopt the formal reporting or assessment mechanisms undertaken by larger companies. But small businesses very often understand the value of respect, loyalty and in trusted relationships and have the flexibility to act quickly where they need to -- lessons that they could sometimes teach to bigger business. It is also a recognition for small business owners that they are not starting from zero and will already have approaches which deliver -- even if they do not explicitly reference -- human rights standards. In essence, it can be argued that they have a corporate culture which is already geared towards respect for human rights. Of course, there is a tension between this fact and the reality that concerns about poor working conditions and low wages are equally more likely to be found in SMEs further down supply chains. This brought the discussion back to what the study calls an 'enabling environment'. Co-author of the research Olena Uvarova described \"The importance of buyer behaviour in upholding fair pricing, realistic lead times, predictable orders and longer term relationships.\" Larger companies must commit to sharing the costs of real improvements in standards, she said, but that there is also the opportunity for small businesses to cooperate with others to minimise the cost of new systems to address human rights. The Fair Wear Foundation demonstrated how its SME members share the costs of training, data management, supplier information and grievance mechanisms. \"If small business shows awareness of human rights to more powerful buyers, it makes the larger company think, making it easier to demand shared cost,\" added Uvarova. The onus can be on Governments and financial institutions as well as on purchasers, with the research showing how SMEs can be incentivised by better access to and a lower cost of finance, by priority access to public procurement opportunities and in direct financial and non-financial support. What the research underlined which may not have been fully understood before, is that there is a real financial incentive for the small business to do this too. At risk As this year's Forum drew towards an end, one of the final sessions also addressed what it called 'the SME Gap' and broadened the picture to small businesses in the Global South in situations where rights are most at risk. It is one of the achievements of this Forum that Governments and large companies are brought into direct dialogue with victims and those who represent them from across the world. An emotional panel included small businesswoman Roberta Arenhart, whose family glass production company in Brazil's Rio Grande do Sul, had been hit by disastrous floods, destroying its plant and driving its employees from their homes. This was not a question of profit margins but one of survival. Roberta told the story of how the company had relocated to new premises on higher ground and had set up a special bank account -- not to attract aid to the business, but to provide financial support to their 35 workers and their families who had lost everything. She also described how the community had spontaneously helped them to clear up and save some of their equipment, in the wake of the floods. Much of this Forum is about the processes and the tools through which business can advance respect for human rights -- the earlier research demonstrating the financial incentives to do so too. But if the narrative needs to change in order for this to be successful, there can be no better story than one of a company which stood by its community in the most tragic of circumstances and the response of the people who showed what can be true business success. \"Human Rights Performance and SMEs' Competitiveness: Incentivizing Responsibility\" is available to download free on the United Nations Development Programme website.",
+    "publishedAt": "2026-12-01T13:00:00.000Z",
+    "categories": [],
+    "guid": "https://sustainablebrands.com/read/can-small-businesses-in-supply-chains-really-adopt-human-rights",
+    "sourceName": "Organizational Governance at Sustainable Brands",
+    "sourceUrl": "https://sustainablebrands.com/rss",
+    "matches": [
+      {
+        "labelId": "fair-wear",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "summary",
+        "matchedText": "Fair Wear"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Trend Hunter",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CcFhxM2RkeVNHOUxreVg3c3pYbDlfN0k2ZTlBdGZXV3hnbTFXdGlNa09Rbk9lM1NxeVdSbHJGZGZKdVBCdUthWjBlMDhheXBkd3ZibzJHTjBfdFFqb0wwS0JNcmtJRTJ6aHN5SkEyellmQQ?oc=5",
+    "urlSlug": null,
+    "title": "Sustainable Seafood Standards: HX Expeditions Extends MSC and ASC Certification to Every…",
+    "summary": "",
+    "publishedAt": "2026-12-01T12:12:06.000Z",
+    "categories": [],
+    "guid": "CBMickFVX3lxTE1CcFhxM2RkeVNHOUxreVg3c3pYbDlfN0k2ZTlBdGZXV3hnbTFXdGlNa09Rbk9lM1NxeVdSbHJGZGZKdVBCdUthWjBlMDhheXBkd3ZibzJHTjBfdFFqb0wwS0JNcmtJRTJ6aHN5SkEyellmQQ",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      },
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "AI Insider",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeVJJRkN6clVFUXpyMkxaSk15V240UTU4WDVDbmxTMUNQemVCWEJSU2dmMnF4RjgxMkdCN2Q4TkZiOHpsbzNGNlpBcFhJekdrdUU5MURiN2R1QVpEdFF6RTYxVzhjMDJKNmx4VlRxS0ltclJjeGdvUF93b2RVT2RKVFRpR1VvdW1FMWI1dVNRVkhKdjVhd0Z1MUJNRVNlRUhXMXBwQ1l2S2o0LTF1NERMbWxPN1hyNTQ?oc=5",
+    "urlSlug": null,
+    "title": "WaterSense Secures €5.75M to Build AI-Powered Water Intelligence Across Europe",
+    "summary": "",
+    "publishedAt": "2026-12-01T09:50:15.000Z",
+    "categories": [],
+    "guid": "CBMitwFBVV95cUxQeVJJRkN6clVFUXpyMkxaSk15V240UTU4WDVDbmxTMUNQemVCWEJSU2dmMnF4RjgxMkdCN2Q4TkZiOHpsbzNGNlpBcFhJekdrdUU5MURiN2R1QVpEdFF6RTYxVzhjMDJKNmx4VlRxS0ltclJjeGdvUF93b2RVT2RKVFRpR1VvdW1FMWI1dVNRVkhKdjVhd0Z1MUJNRVNlRUhXMXBwQ1l2S2o0LTF1NERMbWxPN1hyNTQ",
+    "searchedLabel": "watersense",
+    "matches": [
+      {
+        "labelId": "watersense",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "WaterSense"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Foro3D",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRYUzBLbFhuWVZCTHl4VGxMTGduMjZzSUdlckZRNUtrS1d0Zmk3V0tJeU03enV2S0FwUUZMclZlTm5PTTNEWXZvVVhNTkh0MlhGZFFHY0YyaW1pSXhHNHA3S3doWTVITnM4VlpxU3JjclN1QV9qUHk5aXFBVDlma1l6YllQUUlWdFluM1JVSk1rUWNUc2MyeE00Vy1LOF9MUklCY2xCZDRGS00zWElqS0F3?oc=5",
+    "urlSlug": null,
+    "title": "WaterSense raises 5.75 million to predict water quality with AI",
+    "summary": "",
+    "publishedAt": "2026-12-01T09:34:11.000Z",
+    "categories": [],
+    "guid": "CBMisgFBVV95cUxQRHRYUzBLbFhuWVZCTHl4VGxMTGduMjZzSUdlckZRNUtrS1d0Zmk3V0tJeU03enV2S0FwUUZMclZlTm5PTTNEWXZvVVhNTkh0MlhGZFFHY0YyaW1pSXhHNHA3S3doWTVITnM4VlpxU3JjclN1QV9qUHk5aXFBVDlma1l6YllQUUlWdFluM1JVSk1rUWNUc2MyeE00Vy1LOF9MUklCY2xCZDRGS00zWElqS0F3",
+    "searchedLabel": "watersense",
+    "matches": [
+      {
+        "labelId": "watersense",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "WaterSense"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Cotton Grower",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUJQdU16bkNQZEpmd1lDaUdsaThWZXc2cy1mWlVMNXJFYk84a3NyZGdFeDlrelkwOWVpVl80U2xpeW1jQkduN1RJdXQ0aEdqTWJKOHd4eUtfRDROM2Jqb0VEUHY5S2FObWZnX01FS1AzRDFjY3p5VVhLMm9tQzBLVnNicGRaTkdRVTFUdXZlc0Z4VGxjRlEtT0VhaS1wVTRTemgzRWt4OFcxMjBSVGo3d0hub3JLbFN5VHUzel9zcV92ZTFMYjVUVXVn?oc=5",
+    "urlSlug": null,
+    "title": "Better Cotton Initiative Data Shows Rising Interest in Traceability",
+    "summary": "",
+    "publishedAt": "2026-11-30T20:59:26.000Z",
+    "categories": [],
+    "guid": "CBMiygFBVV95cUxORUJQdU16bkNQZEpmd1lDaUdsaThWZXc2cy1mWlVMNXJFYk84a3NyZGdFeDlrelkwOWVpVl80U2xpeW1jQkduN1RJdXQ0aEdqTWJKOHd4eUtfRDROM2Jqb0VEUHY5S2FObWZnX01FS1AzRDFjY3p5VVhLMm9tQzBLVnNicGRaTkdRVTFUdXZlc0Z4VGxjRlEtT0VhaS1wVTRTemgzRWt4OFcxMjBSVGo3d0hub3JLbFN5VHUzel9zcV92ZTFMYjVUVXVn",
+    "searchedLabel": "better-cotton",
+    "matches": [
+      {
+        "labelId": "better-cotton",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Better Cotton"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Golf Course Industry",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTd5V2d4RmIyS3pnTDhkNldLT3JmaUV0MGNKQmRLNkdCM0pnQjdmR1RJNWtGcnFheDJZX25hd0c5b1RzdGxMSUpVV3NGZk1yNDZuVW5qTkM2aVYyb0tORXJFd3N5cnlqMjNvM05fZ1JNWXBsdEpBUE16WUFnT1VZajVKaUxrOE42SHJvZXFNbExVVkFFRWVrRDBtTXNvcnRUVXdNaExZMkFTU2dmdVJjb1RZelJkNjZ1SjNCdWI5aDhObGM?oc=5",
+    "urlSlug": null,
+    "title": "Audubon International promotes new CEO, director of Signature Sanctuary",
+    "summary": "",
+    "publishedAt": "2026-11-30T20:53:00.000Z",
+    "categories": [],
+    "guid": "CBMiwwFBVV95cUxONTd5V2d4RmIyS3pnTDhkNldLT3JmaUV0MGNKQmRLNkdCM0pnQjdmR1RJNWtGcnFheDJZX25hd0c5b1RzdGxMSUpVV3NGZk1yNDZuVW5qTkM2aVYyb0tORXJFd3N5cnlqMjNvM05fZ1JNWXBsdEpBUE16WUFnT1VZajVKaUxrOE42SHJvZXFNbExVVkFFRWVrRDBtTXNvcnRUVXdNaExZMkFTU2dmdVJjb1RZelJkNjZ1SjNCdWI5aDhObGM",
+    "searchedLabel": "audubon-international",
+    "matches": [
+      {
+        "labelId": "audubon-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Audubon International"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "SeafoodSource",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSG1HNkgyekt4M3JzTnNuMXI1Tm5heDZGcU50eE9qY0xnRm13Z082VzJUUFduQV9IUFZ1bTdiWnpfZnAyU2NyNkpvdnozMDRZeGZ3ZVFsVWxhZFhxR2ZrVjNBdHV4RzUtSDJWVFBOUEhIdkd3QllnVlYxUkZZbE9uUUxBX2E5Mk5yeXNXRlkxSW9uS1NBT0JmcXFVbUNETUNsVWsxNjExS3g0NXNRUkNDVThXeURJMmc4TTVmSDRLQmI?oc=5",
+    "urlSlug": null,
+    "title": "Adventure cruise operator HX Expeditions secures shared ASC, MSC Chain of Custody certification",
+    "summary": "",
+    "publishedAt": "2026-11-30T19:40:00.000Z",
+    "categories": [],
+    "guid": "CBMiwAFBVV95cUxOSG1HNkgyekt4M3JzTnNuMXI1Tm5heDZGcU50eE9qY0xnRm13Z082VzJUUFduQV9IUFZ1bTdiWnpfZnAyU2NyNkpvdnozMDRZeGZ3ZVFsVWxhZFhxR2ZrVjNBdHV4RzUtSDJWVFBOUEhIdkd3QllnVlYxUkZZbE9uUUxBX2E5Mk5yeXNXRlkxSW9uS1NBT0JmcXFVbUNETUNsVWsxNjExS3g0NXNRUkNDVThXeURJMmc4TTVmSDRLQmI",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      },
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Golf Wire",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tWGJXWl90SkdHMHd3Mjc1V1h1S2szVWFnY1RZS3JwcHdCbnA1M0g1SlVUQktvLWNEVzY0RWduVUYtaEV1cWU0ckttczBmd3AyUXYzd2I4dE5RNGFnX1BZbWtfM2FjeS11ZmFNXzVSbDVaU05rUHBWQnRTOA?oc=5",
+    "urlSlug": null,
+    "title": "Audubon International Promotes Benoit to CEO, Honan-Alwardt to Director of Signature Sanctuary",
+    "summary": "",
+    "publishedAt": "2026-11-30T18:51:05.000Z",
+    "categories": [],
+    "guid": "CBMie0FVX3lxTE8tWGJXWl90SkdHMHd3Mjc1V1h1S2szVWFnY1RZS3JwcHdCbnA1M0g1SlVUQktvLWNEVzY0RWduVUYtaEV1cWU0ckttczBmd3AyUXYzd2I4dE5RNGFnX1BZbWtfM2FjeS11ZmFNXzVSbDVaU05rUHBWQnRTOA",
+    "searchedLabel": "audubon-international",
+    "matches": [
+      {
+        "labelId": "audubon-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Audubon International"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Pulse 2.0",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpxeGFlYlRDcnl0T0Z6SzhGRDZYM0RTcElZeWdVdHdPeDlDNnEwbVpjUXZyYlQ0b2xTZV9BUDdMdHFtVWlwLTgwXzNUSHVKWmdVbTQ3cW9Da0JKWDJTTWFxS0R3QlpZc2ZTaktNX1UxN1Y0aTVMcmFrdjB1TC1qOHVlbklrUy04cjZPT05XX1o1dTBMTzlPeXplaTFBaERSdC1Cek56ME9OeUU?oc=5",
@@ -143,6 +387,29 @@
       }
     ],
     "fetchedAt": "2026-11-30T19:38:57.523Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Suston Magazine",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0NyX1UtUW1ZOGY0bWF4TFhyQWpRcTRhai1qa3JDZ1ZtcDFlSWc1NDBKTkRaVnhVSWNxcWx6U0N2Y1FxTlpDRk1iS01ydDhRZXlBNkZJcWtBTGhKNU1rRVR5bnFPdllwdTg3N1h6SWxWSFBPZE9SVXd5Nko1eHpvaldELUp0Rlky?oc=5",
+    "urlSlug": null,
+    "title": "Equip achieves its highest score in latest Fair Wear Brand Performance Check",
+    "summary": "",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiiAFBVV95cUxPb0NyX1UtUW1ZOGY0bWF4TFhyQWpRcTRhai1qa3JDZ1ZtcDFlSWc1NDBKTkRaVnhVSWNxcWx6U0N2Y1FxTlpDRk1iS01ydDhRZXlBNkZJcWtBTGhKNU1rRVR5bnFPdllwdTg3N1h6SWxWSFBPZE9SVXd5Nko1eHpvaldELUp0Rlky",
+    "searchedLabel": "bluesign",
+    "matches": [
+      {
+        "labelId": "fair-wear",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Fair Wear"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
   },
   {
     "outletId": "google-news",
@@ -373,6 +640,29 @@
       }
     ],
     "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Bryan College Station Eagle",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlhkYURvclY5V29qdG00VTBlQUdhMDUtUGlNTGRKdFFibHY3RjV4LWR6bFFGTDJrYnF2aS1vazdDNXp2N1JqaldBRHZGSURQUjBJY0dIdUFhWGczM05ybHdZR0ZNVTZEVkpIUVdUTW5tbHdicjdyWHltUGh6QlJFRlNNajlad3Az?oc=5",
+    "urlSlug": null,
+    "title": "Bryan police start Blue Angel tree program",
+    "summary": "",
+    "publishedAt": "2026-11-27T18:15:00.000Z",
+    "categories": [],
+    "guid": "CBMiiAFBVV95cUxOQlhkYURvclY5V29qdG00VTBlQUdhMDUtUGlNTGRKdFFibHY3RjV4LWR6bFFGTDJrYnF2aS1vazdDNXp2N1JqaldBRHZGSURQUjBJY0dIdUFhWGczM05ybHdZR0ZNVTZEVkpIUVdUTW5tbHdicjdyWHltUGh6QlJFRlNNajlad3Az",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-02T03:20:39.597Z"
   },
   {
     "outletId": "google-news",
@@ -9091,281 +9381,5 @@
       }
     ],
     "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Romania Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3RwRkxvbWczNWZGQmlKeVNsSjFUVFg3Ym80SUtDajE2TEJFZ0w0a0hmc2ZEUC1wR0hYcTU4QUNZMllpUThmaFRvZTRTMzRRdXJmNUxwYk50c3cwckNZSFhUOFlQaEh1YjdaTWJfdUE4d3o1NWdEYUVDRmtqdWdYNnJwUENydG9CQmNydmVLUHFMcFcyZDR5RzNFbDdaOTjSAaQBQVVfeXFMTXNYSDJNM2N1cTZkNFYwYmx5Xy1iSzlyTXNVTUJrenRoVU5rRGJDY1Y5TDhtRWlnbVU5RFBZZ3FZbXpDdVFjYWZxR0d4bkdUR19hc2xha3J1OGU5YzRrbmhkbFc0dXFRUXJ5cGpiX3NvLVJzVmZySDFaSkZkSXVXOTBzRE9teUFJX0xsRG1UTXpUcTZ5X2J4SFB0YWhsUFF5SUNoS3k?oc=5",
-    "urlSlug": null,
-    "title": "FSC Romania: How to Protect Forests and Build Public Trust",
-    "summary": "",
-    "publishedAt": "2026-10-20T10:03:29.000Z",
-    "categories": [],
-    "guid": "CBMinwFBVV95cUxQX3RwRkxvbWczNWZGQmlKeVNsSjFUVFg3Ym80SUtDajE2TEJFZ0w0a0hmc2ZEUC1wR0hYcTU4QUNZMllpUThmaFRvZTRTMzRRdXJmNUxwYk50c3cwckNZSFhUOFlQaEh1YjdaTWJfdUE4d3o1NWdEYUVDRmtqdWdYNnJwUENydG9CQmNydmVLUHFMcFcyZDR5RzNFbDdaOTjSAaQBQVVfeXFMTXNYSDJNM2N1cTZkNFYwYmx5Xy1iSzlyTXNVTUJrenRoVU5rRGJDY1Y5TDhtRWlnbVU5RFBZZ3FZbXpDdVFjYWZxR0d4bkdUR19hc2xha3J1OGU5YzRrbmhkbFc0dXFRUXJ5cGpiX3NvLVJzVmZySDFaSkZkSXVXOTBzRE9teUFJX0xsRG1UTXpUcTZ5X2J4SFB0YWhsUFF5SUNoS3k",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Dealroom",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXZpVVFjcEVILTkycXFmRERtNEQzQmNUdnRfYXdSMU9RdXcxYVlJNWVHclV0ZUtuSDBJNTRyc2JEX0RER3ZnU3c0NVVvRUprTnhMWGhIeFdOazNYSXg5dWN5Y2lvYVdOV3pPdjVSaXQ4eUJ2Vm0wNF84S0swOTg2Z2RGSEs4emJhb0VEUnlTQnBlMWNhUjFvaFZoS2N0d21KalM4S3Z2RkhIZw?oc=5",
-    "urlSlug": null,
-    "title": "Tokyo's Ethical Spirits lands B Corp status, closes AMJ Capital-led round",
-    "summary": "",
-    "publishedAt": "2026-10-20T09:58:45.000Z",
-    "categories": [],
-    "guid": "CBMiqgFBVV95cUxOaXZpVVFjcEVILTkycXFmRERtNEQzQmNUdnRfYXdSMU9RdXcxYVlJNWVHclV0ZUtuSDBJNTRyc2JEX0RER3ZnU3c0NVVvRUprTnhMWGhIeFdOazNYSXg5dWN5Y2lvYVdOV3pPdjVSaXQ4eUJ2Vm0wNF84S0swOTg2Z2RGSEs4emJhb0VEUnlTQnBlMWNhUjFvaFZoS2N0d21KalM4S3Z2RkhIZw",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Development Finance Today",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXF1ZWlXOUhuVHN4dnpFdzdJcEhLa2Y4bDFJZkxFVzRKT3pqYkRJTXhFeEE5QnQxSmtHcVRFU3RKVXZBY1ptcjRqWk11NkQwdnZwLUJBR215d01xVkd6dnZvOUpISjFHMGRZa0F3Vy1ZZ2tyY1d5bG9OMHRPb2lnLUlPcThlQWFYV1NWeDFhcVhVeFNTQ3c?oc=5",
-    "urlSlug": null,
-    "title": "Puma partners with BREEAM on Impact Lending Framework",
-    "summary": "",
-    "publishedAt": "2026-10-20T07:15:00.000Z",
-    "categories": [],
-    "guid": "CBMilgFBVV95cUxNQXF1ZWlXOUhuVHN4dnpFdzdJcEhLa2Y4bDFJZkxFVzRKT3pqYkRJTXhFeEE5QnQxSmtHcVRFU3RKVXZBY1ptcjRqWk11NkQwdnZwLUJBR215d01xVkd6dnZvOUpISjFHMGRZa0F3Vy1ZZ2tyY1d5bG9OMHRPb2lnLUlPcThlQWFYV1NWeDFhcVhVeFNTQ3c",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "NewsBreak: Local News & Alerts",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWk2b2dKR0hqVk9RaTJGT0ZOZG83dEFwNjVCM2RmNGZDN0NzZG9oVTYyZE5pX3NQM25hMlZXWlJ0U0NaLUl6cXdtbnU0WTlqRjhiSWItYVhDbmJ4b1FhLUN1MDVpMlpBcHpoc3RBY2owYWI0UjMtWjNuM0piakxvMnNMcG9PN0V4VnZ1TXZhMEhjZ0hBc21n?oc=5",
-    "urlSlug": null,
-    "title": "blue angel Jacksonville Florida",
-    "summary": "",
-    "publishedAt": "2026-10-20T06:38:32.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxNMWk2b2dKR0hqVk9RaTJGT0ZOZG83dEFwNjVCM2RmNGZDN0NzZG9oVTYyZE5pX3NQM25hMlZXWlJ0U0NaLUl6cXdtbnU0WTlqRjhiSWItYVhDbmJ4b1FhLUN1MDVpMlpBcHpoc3RBY2owYWI0UjMtWjNuM0piakxvMnNMcG9PN0V4VnZ1TXZhMEhjZ0hBc21n",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "openPR.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2V3dzhsTU9Gd2dHOTNRSXhCMDFvaWx5cVJYQmdEUEJMVHJHcHRxc2xHRHl4eTBtS3FfUk95WERkVDBmY084cHNuaFVYcUJLa3h6RnkwdkJaWEFYZlRXQ2E5S3VZLWFLdllibnVpVDRBMlZtTWY2RTNjMDhOVlpINnRsZU1KNXJIa3d6Yl9wLV9GWTBKNWNkSmF4d3lNQQ?oc=5",
-    "urlSlug": null,
-    "title": "Sustainable Merino Wool Base Layer for Outdoor and Travel Use from WOOLCANO with RWS Certification",
-    "summary": "",
-    "publishedAt": "2026-10-20T01:32:33.000Z",
-    "categories": [],
-    "guid": "CBMingFBVV95cUxPa2V3dzhsTU9Gd2dHOTNRSXhCMDFvaWx5cVJYQmdEUEJMVHJHcHRxc2xHRHl4eTBtS3FfUk95WERkVDBmY084cHNuaFVYcUJLa3h6RnkwdkJaWEFYZlRXQ2E5S3VZLWFLdllibnVpVDRBMlZtTWY2RTNjMDhOVlpINnRsZU1KNXJIa3d6Yl9wLV9GWTBKNWNkSmF4d3lNQQ",
-    "searchedLabel": "rws",
-    "matches": [
-      {
-        "labelId": "rws",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "RWS"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Cargo Facts",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzZkU1p5WVRmQU1XeHpLV2hfSFpYZHpUcDZCeHo1Ui1VYUFkanV1SXcxR3NuNDN3dkhHbEc1VE0wVlc2N01vdVdfSUljeTVBbFloVlVxRlRFeTR3czliNVN0ZElWeUlsX1VHR2RZdWdjN2t6NzhDanJLbFZBaXgyRDczNnc5MDJJLWxBcTdndUV3M3NvbWhFcFpQU2xiWjY2NEI2M2tSOU9Ya0FReFZ5LXBGQ1J3UFdLVndVZEE2NEg?oc=5",
-    "urlSlug": null,
-    "title": "Cargo Wings Express becomes only EASA TCO-certified Tunisian freighter operator",
-    "summary": "",
-    "publishedAt": "2026-10-19T21:45:20.000Z",
-    "categories": [],
-    "guid": "CBMiwAFBVV95cUxNSzZkU1p5WVRmQU1XeHpLV2hfSFpYZHpUcDZCeHo1Ui1VYUFkanV1SXcxR3NuNDN3dkhHbEc1VE0wVlc2N01vdVdfSUljeTVBbFloVlVxRlRFeTR3czliNVN0ZElWeUlsX1VHR2RZdWdjN2t6NzhDanJLbFZBaXgyRDczNnc5MDJJLWxBcTdndUV3M3NvbWhFcFpQU2xiWjY2NEI2M2tSOU9Ya0FReFZ5LXBGQ1J3UFdLVndVZEE2NEg",
-    "searchedLabel": "tco-certified",
-    "matches": [
-      {
-        "labelId": "tco-certified",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "TCO Certified"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "TheGWW.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FV0xoSVpPR0w1b3NnSW1Bcmt5MmVjcmJvbGQ3Vy01QklYTFl6aXFyRC12ZHJDYzBBWHkwRmxBQVNZMnNTYUhNWDBEVFd4c2pKSnRYalpLeFdpUm5wdWVLVG1sLW84cHNYR3FvUTBYVUZ6Tk15Q0N3?oc=5",
-    "urlSlug": null,
-    "title": "Common Side Effects Season 2 Release Date Revealed as Teaser Goes Deeper Into the Blue Angel Mystery",
-    "summary": "",
-    "publishedAt": "2026-10-19T21:44:25.000Z",
-    "categories": [],
-    "guid": "CBMid0FVX3lxTE5FV0xoSVpPR0w1b3NnSW1Bcmt5MmVjcmJvbGQ3Vy01QklYTFl6aXFyRC12ZHJDYzBBWHkwRmxBQVNZMnNTYUhNWDBEVFd4c2pKSnRYalpLeFdpUm5wdWVLVG1sLW84cHNYR3FvUTBYVUZ6Tk15Q0N3",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Oxford Mail",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR1p6UUV6VmRSTUZXa096RG5xZzFqTFhzTmwzVzBEdGNYN0VRck9IY0kyQlNEWEM3NTRjNF9la1NqekwySVpzV3k4eWdXRjNWd3RQSHhSNlA4djFjYXN4LUZiVWNqYW16NTVQbGZlVGNRYlV6elZ3M2haOWRMMkd4bm14a1JCLW03R2pxR09xRlZkQXEwTnBnTW15X3g4ejlU?oc=5",
-    "urlSlug": null,
-    "title": "Award-winning brewery achieves B Corp certification for impact",
-    "summary": "",
-    "publishedAt": "2026-10-19T19:00:00.000Z",
-    "categories": [],
-    "guid": "CBMioAFBVV95cUxQR1p6UUV6VmRSTUZXa096RG5xZzFqTFhzTmwzVzBEdGNYN0VRck9IY0kyQlNEWEM3NTRjNF9la1NqekwySVpzV3k4eWdXRjNWd3RQSHhSNlA4djFjYXN4LUZiVWNqYW16NTVQbGZlVGNRYlV6elZ3M2haOWRMMkd4bm14a1JCLW03R2pxR09xRlZkQXEwTnBnTW15X3g4ejlU",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "IndexBox",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWtxQTBteDhiN1JMOGd4TGh4R3VBYmNtcnMzY0VFZEZ1QTF5VGxuTDlTbkNXT3FVMHBwNkR0NzljenZlSFpxQWVhTllXSnpYSm5VMlJ6ZGlSUXBLVndfdXl6SGsydkp5bjFUc0MwZl9NNEljdTVGU3NmZkg2VHphUkI5MHI1OFY2YUxka3Zrc21jR25oY09DUEVHWEFXN2ZMc1NKZzh6Zzl3TDE3Q3c?oc=5",
-    "urlSlug": null,
-    "title": "USDA Organic Poultry and Eggs Report: Slaughter, Egg Production & Prices - News and Statistics",
-    "summary": "",
-    "publishedAt": "2026-10-19T15:40:50.000Z",
-    "categories": [],
-    "guid": "CBMirgFBVV95cUxQbWtxQTBteDhiN1JMOGd4TGh4R3VBYmNtcnMzY0VFZEZ1QTF5VGxuTDlTbkNXT3FVMHBwNkR0NzljenZlSFpxQWVhTllXSnpYSm5VMlJ6ZGlSUXBLVndfdXl6SGsydkp5bjFUc0MwZl9NNEljdTVGU3NmZkg2VHphUkI5MHI1OFY2YUxka3Zrc21jR25oY09DUEVHWEFXN2ZMc1NKZzh6Zzl3TDE3Q3c",
-    "searchedLabel": "usda-organic",
-    "matches": [
-      {
-        "labelId": "usda-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "USDA Organic"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "SussexWorld",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWdmTmNtZDJuZV9JVEZBaTRTMVd3bGdLQkRoRjV5UkFTM0k4NkpqWVFqUGgzRWFmSS1YcE5CMEJ5cTFXR3RJSUxrWHVVbnhGYy1xcDh6VU9fVDBtNFBVUDFHWVZQTlppRFM0a3VVS29UTDFXOXR6MFpkR01KUHYzeFQxeEdyczdkVGQyMUQ1ZVpweUdMM0FYOE9wQ3hhOVdOTmlBNE5LdnlsN0ZSSEx6UWtDbkk?oc=5",
-    "urlSlug": null,
-    "title": "Worthing agency Fresh Egg joins growing Sussex B Corp community",
-    "summary": "",
-    "publishedAt": "2026-10-19T14:10:00.000Z",
-    "categories": [],
-    "guid": "CBMitAFBVV95cUxPeWdmTmNtZDJuZV9JVEZBaTRTMVd3bGdLQkRoRjV5UkFTM0k4NkpqWVFqUGgzRWFmSS1YcE5CMEJ5cTFXR3RJSUxrWHVVbnhGYy1xcDh6VU9fVDBtNFBVUDFHWVZQTlppRFM0a3VVS29UTDFXOXR6MFpkR01KUHYzeFQxeEdyczdkVGQyMUQ1ZVpweUdMM0FYOE9wQ3hhOVdOTmlBNE5LdnlsN0ZSSEx6UWtDbkk",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Music Universe",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWE3MlhpdkpJY1VDejZiZE1MemFmRFdDNE1KeFhrVzZGRGpRWHhISkVXelJFWF9NUmF3RzE0V0dRT21RaEVqVFlqRmp6a3VLWE1ocW1XRk5HSFVXVnptOTd6aENMSWszajFrdW85UXU0WGEycFJqS0NlQlBtMGVneXpWM0xhbGQ3?oc=5",
-    "urlSlug": null,
-    "title": "Aaron Tippin reimagines ‘My Blue Angel’ with Sam Grow",
-    "summary": "",
-    "publishedAt": "2026-10-19T12:30:17.000Z",
-    "categories": [],
-    "guid": "CBMiiAFBVV95cUxQOWE3MlhpdkpJY1VDejZiZE1MemFmRFdDNE1KeFhrVzZGRGpRWHhISkVXelJFWF9NUmF3RzE0V0dRT21RaEVqVFlqRmp6a3VLWE1ocW1XRk5HSFVXVnptOTd6aENMSWszajFrdW85UXU0WGEycFJqS0NlQlBtMGVneXpWM0xhbGQ3",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-19T13:49:21.137Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Seafoodnews",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUjktdkdwMzdBbVdsZFA3WE02UGNUUHNudG1idmlLWV82SUNGYkI4UTFZYVl3RTlYZ3M1V1JmYnVqbVI5b0pJdXhpNElUTmNRTF91SFdmRExjZ2NLeXlQYVdxc0tTRmZVekZEa2xqdnhNcF9FbXRRMy1RWkY2UFB4cmRwWkJyVnU5QWdiVDlCWkhwbFhvT0tndHI5enhpcWdoVjg3ZExxYTRZaXQ0WXhZeU1KU3dyRUw2QUdHZDVzQ0JxV2FV?oc=5",
-    "urlSlug": null,
-    "title": "MSC Says Sustainability has Become a Mainstream Expectation for US Seafood Consumers",
-    "summary": "",
-    "publishedAt": "2026-10-19T12:24:12.000Z",
-    "categories": [],
-    "guid": "CBMixAFBVV95cUxQUjktdkdwMzdBbVdsZFA3WE02UGNUUHNudG1idmlLWV82SUNGYkI4UTFZYVl3RTlYZ3M1V1JmYnVqbVI5b0pJdXhpNElUTmNRTF91SFdmRExjZ2NLeXlQYVdxc0tTRmZVekZEa2xqdnhNcF9FbXRRMy1RWkY2UFB4cmRwWkJyVnU5QWdiVDlCWkhwbFhvT0tndHI5enhpcWdoVjg3ZExxYTRZaXQ0WXhZeU1KU3dyRUw2QUdHZDVzQ0JxV2FV",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-10-19T13:49:21.137Z"
   }
 ]
