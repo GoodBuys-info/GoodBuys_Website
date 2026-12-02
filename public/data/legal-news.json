@@ -8,7 +8,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/21-million-payout-process-begins-columbia-university-antisemitism-settlement-eeoc",
     "publishedAt": "2025-12-04T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.172Z"
   },
   {
     "company": "Columbia",
@@ -19,7 +19,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/largest-eeoc-public-settlement-almost-20-years-columbia-university-agrees-pay-21-million",
     "publishedAt": "2025-07-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.172Z"
   },
   {
     "company": "Columbia",
@@ -30,7 +30,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/columbia-river-healthcare-settle-eeoc-harassment-charge",
     "publishedAt": "2024-05-23T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -93,63 +93,118 @@
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Columbia"
   },
   {
-    "company": "Safeway",
-    "title": "Safeway to Pay $75,000 to Settle EEOC Disability Discrimination Lawsuit",
-    "summary": "National grocery store chain Safeway, Inc. will pay $75,000 and make significant changes to its policies and hiring practices to resolve a disability discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.",
+    "company": "Walmart",
+    "title": "EEOC Sues Walmart for Disability Discrimination",
+    "summary": "FREDERICKSBURG, Va. — Wal-Mart Stores East, LP, the largest operator of discount department stores in the country, violated federal law by failing to provide a reasonable accommodation to a deaf employee at a Fredericksburg Walmart, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit announced today.According to the EEOC’s lawsuit, starting in September 2020, a deaf employ…",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-walmart-disability-discrimination-10",
+    "publishedAt": "2026-10-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Walmart",
+    "title": "Walmart to Pay $230,000 to Deaf Applicant in EEOC Disability Hiring Discrimination Suit",
+    "summary": "CHICAGO – Walmart agreed to pay $230,000 and furnish other relief to settle a disability hiring discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.According to the EEOC’s suit, a deaf applicant applied online for a stocking position at a Walmart in Decatur, Illinois. When an associate responsible for screening applicants from…",
     "status": "Settled",
     "sourceId": "eeoc",
     "sourceName": "EEOC Newsroom",
-    "sourceUrl": "https://www.eeoc.gov/newsroom/safeway-pay-75000-settle-eeoc-disability-discrimination-lawsuit",
-    "publishedAt": "2019-04-19T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-pay-230000-deaf-applicant-eeoc-disability-hiring-discrimination-suit",
+    "publishedAt": "2026-05-13T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
-    "company": "Safeway",
-    "title": "Safeway Sued for Disability Discrimination",
-    "summary": "Grocery retail chain Safeway, Inc. violated federal law when it repeatedly denied promotion to an employee with cerebral palsy, the U.S. Equal Employment Opportunity Commission charged in a lawsuit filed today under the Americans With Disabilities Act Amendments Act of 2008 (ADAAA).",
+    "company": "Walmart",
+    "title": "Walmart to Pay $60,000 in EEOC Disability Discrimination Lawsuit",
+    "summary": "NEW YORK – Global retailer Walmart will pay $60,000 and provide other relief to settle a disability discrimination suit by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.According to the EEOC’s lawsuit, Walmart revoked disability accommodations provided to an employee at its Farmingdale, New York supercenter, which allowed her to successfully perform he…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-pay-60000-eeoc-disability-discrimination-lawsuit",
+    "publishedAt": "2026-01-12T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Walmart",
+    "title": "Walmart to Pay $415,112 in EEOC Sexual Harassment and Retaliation Suit",
+    "summary": "Lewisburg, W.V. – Wal-Mart Stores East, LP (Walmart) will pay $415,112 to settle a sexual harassment and retaliation lawsuit brought by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.According to the EEOC’s lawsuit, the former manager of a Walmart Supercenter in Lewisburg, West Virginia subjected female employees to egregious sexual harassment, includin…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-pay-415112-eeoc-sexual-harassment-and-retaliation-suit",
+    "publishedAt": "2025-03-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Walmart",
+    "title": "Walmart to Pay $175,000 to Settle Three EEOC Disability Discrimination Suits",
+    "summary": "CHARLOTTE, N.C. - Wal-Mart Stores East, LP, will pay $175,000 and furnish other relief to settle disability discrimination lawsuits brought by the U.S. Equal Opportunity Commission (EEOC) against three Walmart retail stores located in Statesville, Henderson, and Raleigh, North Carolina. Today the EEOC announced the resolution of three lawsuits filed to correct the unlawful practice of failing to p…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-pay-175000-settle-three-eeoc-disability-discrimination-suits",
+    "publishedAt": "2024-10-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Walmart",
+    "title": "Walmart Agrees to Pay $70,000 and Offer Job to Employee in EEOC Disability Discrimination Suit",
+    "summary": "GREENVILLE, S.C. – Walmart will pay $70,000 and furnish other relief to settle a disability discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.The EEOC charged that Walmart violated the Americans with Disabilities Act (ADA) when it revoked permission from an employee with a disability to use a store electric cart as a reasona…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-agrees-pay-70000-and-offer-job-employee-eeoc-disability-discrimination-suit",
+    "publishedAt": "2024-03-07T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Walmart",
+    "title": "Walmart to Pay $30,000 to Settle EEOC Sexual Harassment Suit",
+    "summary": "BIRMINGHAM, Ala. – Walmart Inc., a nationwide retailer of groceries and other goods, agreed to pay $30,000 and provide other relief to settle charges of sexual harassment in a lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.According to the lawsuit, Walmart’s store in DeFuniak Springs, Florida failed to respond to complaints of sexual ha…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-pay-30000-settle-eeoc-sexual-harassment-suit",
+    "publishedAt": "2024-02-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Walmart",
+    "title": "EEOC Sues Walmart for Sexual Harassment and Retaliation",
+    "summary": "LEWISBURG, W.Va. – Wal-Mart Stores East, LP violated federal law when it subjected female employees to sexual harassment and fired a female employee in retaliation for reporting the harassment, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit announced today. According to the EEOC’s lawsuit, the manager of Walmart Supercenter #1499 in Lewisburg, West Virginia, subjected…",
     "status": "Filed",
     "sourceId": "eeoc",
     "sourceName": "EEOC Newsroom",
-    "sourceUrl": "https://www.eeoc.gov/newsroom/safeway-sued-disability-discrimination",
-    "publishedAt": "2011-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-walmart-sexual-harassment-and-retaliation",
+    "publishedAt": "2023-09-19T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
-    "company": "Safeway",
-    "title": "Safeway Will Rehire Store Clerk and Pay $27,000 to Settle EEOC Disability Discrimination Lawsuit",
-    "summary": "Safeway, Inc. will pay $27,000 in monetary damages and furnish significant equitable relief, including returning an employee to work, to resolve a federal disability discrimination lawsuit, the U.S. Equal Employment Opportunity Commission (EEOC) announced today.",
+    "company": "Walmart",
+    "title": "Walmart Refused to Provide Qualified Interpreters for Deaf Employees, EEOC Charges in Suit",
+    "summary": "ST. LOUIS – Multinational retailer Walmart violated federal law when it failed to provide effective means of communication to two employees with disabilities, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit filed today. According to the EEOC, the two employees were hired by Walmart as overnight stockers at a store in Olathe, Kansas. The employees, both of whom are deaf…",
     "status": "Unknown",
     "sourceId": "eeoc",
     "sourceName": "EEOC Newsroom",
-    "sourceUrl": "https://www.eeoc.gov/newsroom/safeway-will-rehire-store-clerk-and-pay-27000-settle-eeoc-disability-discrimination",
-    "publishedAt": "2016-11-02T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
-  },
-  {
-    "company": "Safeway",
-    "title": "EEOC Sues Safeway, Inc. For  Disability Discrimination",
-    "summary": "Safeway, Inc., a leading grocery store chain, violated federal law when it refused to accommodate a clerk and terminated her because of her disability, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit announced today.",
-    "status": "Filed",
-    "sourceId": "eeoc",
-    "sourceName": "EEOC Newsroom",
-    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-safeway-inc-disability-discrimination",
-    "publishedAt": "2015-10-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "sourceUrl": "https://www.eeoc.gov/newsroom/walmart-refused-provide-qualified-interpreters-deaf-employees-eeoc-charges-suit",
+    "publishedAt": "2023-09-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
     "sourceName": "CourtListener",
-    "company": "Safeway",
-    "title": "Williams v. Safeway Inc",
+    "company": "Walmart",
+    "title": "Oden v. Walmart Inc.",
     "summary": "",
     "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/74648106/williams-v-safeway-inc/",
-    "publishedAt": "2026-08-13T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:23:26.546Z",
-    "court": "District Court, W.D. Washington",
-    "suitNatureLabel": "Civil Rights: Jobs",
-    "totalMatchingCount": 2418,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Safeway"
+    "sourceUrl": "https://www.courtlistener.com/docket/74737600/oden-v-walmart-inc/",
+    "publishedAt": "2026-09-02T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:23:12.822Z",
+    "court": "District Court, N.D. Ohio",
+    "suitNatureLabel": "Civil Rights: Other",
+    "totalMatchingCount": 12033,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Walmart"
   },
   {
     "company": "Pact",
@@ -160,7 +215,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-richmond-office-and-mexican-consulate-sign-historic-cooperation-pact",
     "publishedAt": "2016-09-07T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Pact",
@@ -171,7 +226,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-einstein-noah-restaurant-group-sign-mediation-pact",
     "publishedAt": "2012-09-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Pact",
@@ -182,7 +237,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-family-dollar-stores-sign-mediation-pact",
     "publishedAt": "2012-07-12T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Pact",
@@ -193,18 +248,18 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-cracker-barrel-sign-mediation-pact-0",
     "publishedAt": "2008-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Pact",
     "title": "Tyson Foods, Inc. Signs Mediation Pact with EEOC To Resolve Workplace Disputes",
-    "summary": "Image 62nd Mediation Partnership Between Federal Agency and Corporate America WASHINGTON  Cari M. Dominguez, Chair of the U.S. Equal Employment Opportunity Commission (EEOC), and John Tyson, Chairman and CEO of Tyson Foods, Inc. (NYSE: TSN), today signed a National Universal Agreement to Mediate (NUAM) to informally resolve workplace disputes through Alternative Dispute Resolution (ADR) prior to…",
+    "summary": "Image 62nd Mediation Partnership Between Federal Agency and Corporate America WASHINGTON – Cari M. Dominguez, Chair of the U.S. Equal Employment Opportunity Commission (EEOC), and John Tyson, Chairman and CEO of Tyson Foods, Inc. (NYSE: TSN), today signed a National Universal Agreement to Mediate (NUAM) to informally resolve workplace disputes through Alternative Dispute Resolution (ADR) prior to…",
     "status": "Active",
     "sourceId": "eeoc",
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/tyson-foods-inc-signs-mediation-pact-eeoc-resolve-workplace-disputes-1",
     "publishedAt": "2004-09-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -253,6 +308,17 @@
   },
   {
     "company": "Nationwide",
+    "title": "American Medical Response to Pay $2.2 Million in Nationwide Settlement of EEOC Religion and Disability Discrimination Suit",
+    "summary": "ATLANTA — Lewisville, Texas-based emergency medical services provider Global Medical Response, Inc., American Medical Response, Inc., and their subsidiaries (AMR), will pay $2,200,000 and provide other relief to settle a religious and disability accommodation lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the agency announced today.According to the EEOC’s suit, since at…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/american-medical-response-pay-22-million-nationwide-settlement-eeoc-religion-and",
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Nationwide",
     "title": "EEOC Reaches Early $5.5 Million Resolution With Central Transport Over Nationwide Sex Discrimination in Hiring",
     "summary": "PHOENIX – Central Transport, LLC, a nationwide trucking company based in Warren, Michigan with over 200 regional and local facilities, will pay $5.5 million to resolve a federal lawsuit charging the company with violating federal law when it intentionally refused to hire qualified female truck drivers throughout the country, the U.S. Equal Employment Opportunity Commission (EEOC) announced today.A…",
     "status": "Unknown",
@@ -260,7 +326,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-reaches-early-55-million-resolution-central-transport-over-nationwide-sex",
     "publishedAt": "2026-05-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -286,7 +352,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/kroger-pay-75000-eeoc-disability-discrimination-and-retaliation-lawsuit",
     "publishedAt": "2026-08-17T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -297,7 +363,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-kroger-firing-employee-disability-after-stripping-her-existing-accommodation",
     "publishedAt": "2026-03-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -308,7 +374,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-kroger-company-disability-discrimination-and-retaliation",
     "publishedAt": "2025-01-22T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -319,7 +385,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-kroger-limited-partnership-i-resolve-religious-discrimination-lawsuit",
     "publishedAt": "2022-10-27T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -330,7 +396,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/kroger-company-sued-eeoc-religious-discrimination",
     "publishedAt": "2020-09-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -341,7 +407,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/kroger-pay-33000-settle-eeoc-disability-discrimination-suit",
     "publishedAt": "2016-06-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -352,7 +418,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/kroger-pay-42500-settle-eeoc-sexual-harassment-suit",
     "publishedAt": "2015-11-13T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -363,7 +429,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/kroger-sued-eeoc-violating-ada",
     "publishedAt": "2014-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Kroger",
@@ -374,7 +440,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-kroger-sexual-harassment",
     "publishedAt": "2014-09-24T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -415,7 +481,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/albertsons-pay-210000-settle-eeoc-national-origin-discrimination-lawsuit",
     "publishedAt": "2020-06-02T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Albertsons",
@@ -426,7 +492,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-albertsons-harassment-hispanic-employees",
     "publishedAt": "2018-05-03T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Albertsons",
@@ -437,7 +503,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/albertsons-agrees-pay-89-million-job-bias-based-race-color-national-origin-retaliation",
     "publishedAt": "2009-12-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -470,6 +536,73 @@
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Albertsons"
   },
   {
+    "company": "Whole Foods Market",
+    "title": "Whole Foods Market to Pay $65,000 To Settle EEOC Disability Suit",
+    "summary": "Whole Foods Market Group, Inc., doing business as Whole Foods Market, headquartered in Austin, Texas, will pay $65,000 and provide other relief to settle a disability discrimination lawsuit brought by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today. The EEOC had charged that Whole Foods Market violated federal law by failing to accommodate and firing an…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/whole-foods-market-pay-65000-settle-eeoc-disability-suit",
+    "publishedAt": "2018-11-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Whole Foods Market",
+    "title": "Whole Foods Market Sued by EEOC for Disability Discrimination",
+    "summary": "\"America's Healthiest Grocery Store,\" Whole Foods Market Group, Inc. dba Whole Foods Market, headquartered in Austin, Texas, denied a reasonable accommodation to a cashier with polycystic kidney disease and then fired her because of her disability, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit filed today.",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/whole-foods-market-sued-eeoc-disability-discrimination",
+    "publishedAt": "2017-09-28T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Whole Foods Market",
+    "title": "Chirino v. Whole Foods Market, Inc.",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/74734511/chirino-v-whole-foods-market-inc/",
+    "publishedAt": "2026-09-01T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:27:22.570Z",
+    "court": "District Court, S.D. Florida",
+    "suitNatureLabel": "Labor: Family and Medical Leave Act",
+    "totalMatchingCount": 815,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Whole%20Foods%20Market"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Whole Foods Market",
+    "title": "HOEY v. WHOLE FOODS MARKET",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/74639776/hoey-v-whole-foods-market/",
+    "publishedAt": "2026-08-10T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:27:22.570Z",
+    "court": "District Court, E.D. Pennsylvania",
+    "suitNatureLabel": "Civil Rights: Employment",
+    "totalMatchingCount": 815,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Whole%20Foods%20Market"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Whole Foods Market",
+    "title": "Castro v. WHOLE FOODS MARKET GROUP LLC",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/73282753/castro-v-whole-foods-market-group-llc/",
+    "publishedAt": "2026-05-01T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:27:22.570Z",
+    "court": "District Court, S.D. Florida",
+    "suitNatureLabel": "Civil Rights: Americans with Disabilities - Other",
+    "totalMatchingCount": 815,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Whole%20Foods%20Market"
+  },
+  {
     "company": "Costco",
     "title": "EEOC Wins Jury Verdict in Sexual Harassment Case against Costco",
     "summary": "A federal jury has awarded $250,000 in compensatory damages to a former employee of Costco Wholesale, Inc. who was harassed and stalked by a Costco customer, the U.S. Equal Employment Opportunity Commission (EEOC) announced today.",
@@ -478,7 +611,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-wins-jury-verdict-sexual-harassment-case-against-costco",
     "publishedAt": "2016-12-22T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Costco",
@@ -489,7 +622,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeocs-lawsuit-against-costco-proceed",
     "publishedAt": "2015-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Costco",
@@ -500,7 +633,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-costco-sex-discrimination",
     "publishedAt": "2014-08-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Dole",
@@ -511,7 +644,40 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/dole-sued-eeoc-disability-discrimination",
     "publishedAt": "2011-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Sam's Club",
+    "title": "EEOC: Sam’s Club to Pay $60K Over Disability Discrimination",
+    "summary": "ATLANTA – Sam’s East, Inc. and Walmart Inc., which together operate a chain of warehouse club retail stores known as Sam’s Club, will pay $60,000 and undertake remedial measures to settle a disability discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.According to the EEOC’s suit, the Sam’s Club in Douglasville, Georgia, refu…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sams-club-pay-60k-over-disability-discrimination",
+    "publishedAt": "2025-08-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Sam's Club",
+    "title": "EEOC Sues Sam’s Club for Disability Discrimination",
+    "summary": "ATLANTA – Sam’s East, Inc. and Walmart Inc., which together operate a chain of warehouse club retail stores known as Sam’s Club, violated federal law when they refused to reasonably accommodate an employee’s disabilities and later fired her because of her disabilities, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit filed today.According to the EEOC’s lawsuit, the long…",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-sams-club-disability-discrimination",
+    "publishedAt": "2025-01-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Sam's Club",
+    "title": "WAL-MART SUED BY EEOC FOR HARASSMENT OF LATINOS AT FRESNO SAM'S CLUB",
+    "summary": "Hispanic Workers Subjected to Ethnic Taunts, Federal Agency Charged FRESNO, Calif. – Sam's Club, the wholesale chain store owned and operated by Wal-Mart, violated federal law by compelling Latino employees to endure a hostile work environment based upon their Mexican national origin, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit it filed today. The EEOC's suit (EEOC…",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/wal-mart-sued-eeoc-harassment-latinos-fresno-sams-club-0",
+    "publishedAt": "2009-05-07T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "PepsiCo",
@@ -522,7 +688,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/pepsico-pay-270000-eeoc-disability-discrimination-suit",
     "publishedAt": "2026-04-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "PepsiCo",
@@ -533,7 +699,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-pepsico-failing-accommodate-and-firing-blind-employee",
     "publishedAt": "2024-05-31T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "PepsiCo",
@@ -544,7 +710,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sobe-and-pepsico-settle-sexual-harassment-suit-179-million-0",
     "publishedAt": "2002-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -570,7 +736,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/nestle-waters-north-america-pay-300000-settle-sex-discrimination-lawsuit",
     "publishedAt": "2017-03-13T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Nestlé",
@@ -581,7 +747,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-nestle-waters-north-america-sex-discrimination",
     "publishedAt": "2015-09-21T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Home Depot",
@@ -592,7 +758,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/home-depot-pay-100000-settle-eeoc-disability-discrimination-suit",
     "publishedAt": "2012-09-05T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Home Depot",
@@ -603,7 +769,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-home-depot-disability-discrimination",
     "publishedAt": "2017-10-03T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Home Depot",
@@ -614,7 +780,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/home-depot-settles-eeoc-retaliation-lawsuit-84750-0",
     "publishedAt": "2009-08-07T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Home Depot",
@@ -625,7 +791,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/home-depot-pay-55-million-resolve-class-discrimination-lawsuit-colorado-0",
     "publishedAt": "2004-08-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Walgreens",
@@ -636,7 +802,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/walgreens-pays-205000-eeoc-pregnancy-and-disability-discrimination-lawsuit",
     "publishedAt": "2024-03-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Walgreens",
@@ -647,18 +813,18 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/walgreens-sued-eeoc-pregnancy-and-disability-discrimination",
     "publishedAt": "2022-09-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Walgreens",
     "title": "FINAL DECREE ENTERED WITH WALGREENS FOR $24 MILLION IN LANDMARK RACE DISCRIMINATION SUIT BY EEOC",
-    "summary": "The U.S. Equal Employment Opportunity Commission PRESS RELEASE 3-25-08 Class of More Than 10,000 to Receive Monetary Relief; Significant Injunctive Remedies Included EAST ST. LOUIS, Ill. â A federal judge here has granted final approval of a sweeping consent decree resolving a class race discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC) against Walgreen Co.,…",
+    "summary": "The U.S. Equal Employment Opportunity Commission PRESS RELEASE 3-25-08 Class of More Than 10,000 to Receive Monetary Relief; Significant Injunctive Remedies Included EAST ST. LOUIS, Ill. – A federal judge here has granted final approval of a sweeping consent decree resolving a class race discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC) against Walgreen Co., t…",
     "status": "Unknown",
     "sourceId": "eeoc",
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/final-decree-entered-walgreens-24-million-landmark-race-discrimination-suit-eeoc",
     "publishedAt": null,
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Walgreens",
@@ -669,7 +835,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-walgreens-resolve-lawsuit",
     "publishedAt": "2007-07-12T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Walgreens",
@@ -680,7 +846,18 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/walgreens-sued-job-bias-against-blacks-0",
     "publishedAt": "2007-03-07T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "L'Oréal",
+    "title": "EEOC SUES L'OREAL FOR AGE DISCRIMINATION                            AND RETALIATION",
+    "summary": "The U.S. Equal Employment Opportunity Commission PRESS RELEASE 9-30-03 Federal Agency Says Cosmetics Giant Told Senior Director She Didn't Fit 'Youthful Image' DALLAS - The U.S. Equal Employment Opportunity Commission (EEOC) announced today that it has filed an age discrimination and retaliation suit against L'Oreal U.S.A., Inc., claiming that the cosmetics giant discriminated against a former fem…",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-loreal-age-discrimination-and-retaliation-0",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -691,7 +868,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-coca-cola-beverages-northeast-sex-discrimination",
     "publishedAt": "2026-02-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -702,7 +879,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-coca-cola-bottling-company-united-disability-discrimination",
     "publishedAt": "2025-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -713,7 +890,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-coca-cola-refreshments-usa-inc-enter-agreement-improve-disability-leave-practices",
     "publishedAt": "2018-08-23T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -724,7 +901,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/coca-cola-bottling-mobile-pay-35000-settle-eeoc-sex-discrimination-suit",
     "publishedAt": "2016-04-12T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -735,7 +912,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-coca-cola-bottling-mobile-sex-discrimination",
     "publishedAt": "2015-10-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -746,7 +923,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/bci-coca-cola-bottling-co-pay-250000-black-worker-race-discrimination-0",
     "publishedAt": "2008-04-15T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Coca-Cola",
@@ -757,7 +934,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-race-bias-suit-against-coca-cola-bottling-move-toward-trial-appeals-court-rules",
     "publishedAt": "2006-06-09T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -820,6 +997,87 @@
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Coca-Cola"
   },
   {
+    "company": "Canon",
+    "title": "Cañon City Chili’s Restaurant to Pay $150,000 to Settle EEOC Sexual Harassment and Retaliation Lawsuit",
+    "summary": "DENVER - A Chili's restaurant in Cañon City, Colo., will pay $150,000 and furnish other relief to settle a lawsuit charging sex-based harassment and retaliation filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today. According to the EEOC, five female servers and hostesses were subjected to sexual harassment, including pervasive sexual comments and inn…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/canon-city-chilis-restaurant-pay-150000-settle-eeoc-sexual-harassment-and-retaliation",
+    "publishedAt": "2020-04-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Canon",
+    "title": "EEOC Sues Cañon City Chili's Restaurant for Sexual Harassment and Retaliation",
+    "summary": "A Chili's restaurant in Cañon City, Colorado, violated federal law by subjecting female employees to sexual harassment and retaliation, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit filed today.",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-canon-city-chilis-restaurant-sexual-harassment-and-retaliation",
+    "publishedAt": "2019-04-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Hilton",
+    "title": "Suburban Chicago Hilton to Pay $195,000 to Resolve EEOC National Origin Harassment Suit",
+    "summary": "The Equal Employment Opportunity Commission (EEOC) announced today that a federal judge has entered a $195,000 consent decree to resolve a national origin harassment lawsuit brought by the agency against the Hilton Lisle/Naperville Hotel in Lisle, Ill.",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/suburban-chicago-hilton-pay-195000-resolve-eeoc-national-origin-harassment-suit",
+    "publishedAt": "2011-05-06T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Hilton",
+    "title": "EEOC SUES HILTON GRAND VACATIONS FOR PREGNANCY DISCRIMINATION",
+    "summary": "Better Qualified Former Employee Denied Jobs Because of Pregnancy, EEOC Charges MIAMI – Hilton Grand Vacations Company, LLC, a division of Hilton Hotels Corporation, violated federal law when it refused to hire a former employee because of her pregnancy, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit it filed today. According to the EEOC's suit, EEOC v. Hilton Grand V…",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-hilton-grand-vacations-pregnancy-discrimination-0",
+    "publishedAt": "2009-09-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Hilton",
+    "title": "EEOC FILES CLASS NATIONAL ORIGIN HARASSMENT SUIT AGAINST HILTON HOTEL IN CHICAGO SUBURB",
+    "summary": "Lisle/Naperville Hilton Subjected Hispanics to Ethnic Slurs, Federal Agency Charges CHICAGO – The U.S. Equal Employment Opportunity Commission (EEOC) filed suit Friday against Fireside West, LLC, doing business as the Hilton in Lisle/Naperville, Ill., charging that the hotel violated Title VII by subjecting its Hispanic employees to a hostile work environment. The EEOC's complaint said that the ho…",
+    "status": "Unknown",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-files-class-national-origin-harassment-suit-against-hilton-hotel-chicago-suburb-0",
+    "publishedAt": "2009-09-28T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Hilton",
+    "title": "EEOC AND THE BEVERLY HILTON HOTEL SETTLE ALLEGATIONS OF AGE DISCRIMINATION",
+    "summary": "The U.S. Equal Employment Opportunity Commission (EEOC) and Beverly Holdings, Inc. announced today that they settled an age discrimination lawsuit against Beverly Holdings, Inc. focusing on the hiring practices at the Coconut Club, a supper club formerly located at the Beverly Hilton Hotel, which Beverly Holdings owns and operates. Pursuant to the terms of the Consent Decree in U.S. EEOC v. The Be…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-and-beverly-hilton-hotel-settle-allegations-age-discrimination-0",
+    "publishedAt": "2003-02-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Hilton",
+    "title": "Salamone v. Hilton Resorts Corporation",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/74660412/salamone-v-hilton-resorts-corporation/",
+    "publishedAt": "2026-08-17T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:30:40.416Z",
+    "court": "District Court, S.D. New York",
+    "suitNatureLabel": "Civil Rights: Jobs",
+    "totalMatchingCount": 10831,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Hilton"
+  },
+  {
     "company": "FedEx",
     "title": "FedEx to Pay $280,000 in EEOC Disability Discrimination Lawsuit",
     "summary": "NEW YORK – Federal Express Corporation, doing business as FedEx Express, will pay $280,000 and furnish other relief to settle a disability discrimination lawsuit brought by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.In the lawsuit, the EEOC charged that in February 2023, FedEx failed to accommodate several dispatchers’ requests to continue working f…",
@@ -828,7 +1086,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/fedex-pay-280000-eeoc-disability-discrimination-lawsuit",
     "publishedAt": "2026-04-17T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -839,7 +1097,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-fedex-sexual-harassment-and-sex-discrimination",
     "publishedAt": "2025-09-29T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -850,7 +1108,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-fedex-disability-discrimination-0",
     "publishedAt": "2025-01-16T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -861,7 +1119,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/fedex-ground-pay-33-million-settle-eeoc-disability-discrimination-lawsuit-0",
     "publishedAt": "2020-05-19T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -872,7 +1130,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-fedex-ground-package-system-inc-nationwide-disability-discrimination",
     "publishedAt": "2014-10-10T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -883,7 +1141,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/fedex-freight-pay-115000-settle-eeoc-sex-discrimination-lawsuit",
     "publishedAt": "2012-06-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -894,7 +1152,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/supreme-court-denies-fedex-bid-review-punitive-damages-award-under-disabilities-act-0",
     "publishedAt": "2008-10-08T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -905,7 +1163,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-investigating-fedex-charges-companywide-race-national-origin-discrimination",
     "publishedAt": "2006-06-05T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -916,7 +1174,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-wins-disability-bias-suit-against-fedex-0",
     "publishedAt": "2006-03-02T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "FedEx",
@@ -927,7 +1185,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/fedex-freight-pay-500000-racial-bias-0",
     "publishedAt": "2005-10-24T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -953,7 +1211,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/philips-lighting-pay-56000-settle-eeoc-retaliation-charge",
     "publishedAt": "2016-09-21T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Philips",
@@ -964,7 +1222,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-philips-lighting-retaliating-against-employee",
     "publishedAt": "2015-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Starbucks",
@@ -975,7 +1233,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/starbucks-pay-75000-settle-eeoc-disability-discrimination-suit",
     "publishedAt": "2011-08-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Starbucks",
@@ -986,7 +1244,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/starbucks-sued-eeoc-disability-discrimination-0",
     "publishedAt": "2009-09-03T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -1027,7 +1285,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-general-motors-and-uaw-age-discrimination",
     "publishedAt": "2025-01-17T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "General Motors",
@@ -1038,7 +1296,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-resolves-lawsuits-125-million-against-general-motors-corporation-0",
     "publishedAt": "2001-09-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Vanguard",
@@ -1049,7 +1307,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/vanguard-group-pay-300000-settle-eeoc-suit-alleging-racial-bias-hiring",
     "publishedAt": "2010-01-05T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Vanguard",
@@ -1060,7 +1318,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-vanguard-race-discrimination-0",
     "publishedAt": "2009-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Vanguard",
@@ -1071,7 +1329,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/vanguard-group-pay-500000-retaliation-0",
     "publishedAt": "2008-02-29T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.476Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -1089,6 +1347,95 @@
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Vanguard"
   },
   {
+    "company": "Meijer",
+    "title": "Meijer, Inc. Pays $30,000 to Settle EEOC Disability Discrimination Suit",
+    "summary": "DETROIT – Meijer, Inc., a grocery store chain based in Grand Rapids, Mich., will pay $30,000 and provide other relief to settle a disability discrimination lawsuit brought by the U.S. Equal Employment Opportunity Commission (EEOC), the agency announced today. The EEOC alleged that Meijer violated federal law by denying an employee a reasonable accommodation and demoting him to a lower-paying job b…",
+    "status": "Unknown",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/meijer-inc-pays-30000-settle-eeoc-disability-discrimination-suit",
+    "publishedAt": "2021-05-27T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Meijer",
+    "title": "Wilcox v. Meijer",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/73625350/wilcox-v-meijer/",
+    "publishedAt": "2026-07-15T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:31:46.699Z",
+    "court": "District Court, E.D. Missouri",
+    "suitNatureLabel": "Civil Rights: Jobs",
+    "totalMatchingCount": 925,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Meijer"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Meijer",
+    "title": "Shufflebotham v. Meijer Stores Limited Partnership",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/73265257/shufflebotham-v-meijer-stores-limited-partnership/",
+    "publishedAt": "2026-04-29T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:31:46.699Z",
+    "court": "District Court, E.D. Wisconsin",
+    "suitNatureLabel": "Civil Rights: Jobs",
+    "totalMatchingCount": 925,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Meijer"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Meijer",
+    "title": "Norris v. Meijer Great Lakes Limited Partnership",
+    "summary": "",
+    "status": "Closed",
+    "sourceUrl": "https://www.courtlistener.com/docket/72077941/norris-v-meijer-great-lakes-limited-partnership/",
+    "publishedAt": "2025-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:31:46.699Z",
+    "court": "District Court, W.D. Michigan",
+    "suitNatureLabel": "Civil Rights: Jobs",
+    "totalMatchingCount": 925,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Meijer"
+  },
+  {
+    "company": "Farmers Market",
+    "title": "Sprouts Farmers Market Resolves EEOC Discrimination Charge",
+    "summary": "LOS ANGELES – Sprouts Farmers Market, a national grocery chain featuring natural foods, has settled a federal charge of sex discrimination including sexual harassment and retaliation filed with the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.According to the EEOC, Sprouts Farmers Market, located in the San Fernando Valley area of Los Angeles, subjected a…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/sprouts-farmers-market-resolves-eeoc-discrimination-charge",
+    "publishedAt": "2024-04-19T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Farmers Market",
+    "title": "Sprouts Farmers Market to Pay $280,0000 to Settle EEOC Disability Discrimination Suits",
+    "summary": "DENVER, Colo. – SFM, LLC, doing business as Sprouts Farmers Market — which operates grocery stores in Colorado and other states — will pay $280,000 to three Deaf injured parties and provide other significant relief to settle lawsuits filed by the U.S. Equal Employment Opportunity Commission (EEOC) and Raymond Clark, the federal agency announced today. The lawsuits charged that Sprouts denied emplo…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/sprouts-farmers-market-pay-2800000-settle-eeoc-disability-discrimination-suits",
+    "publishedAt": "2021-10-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Farmers Market",
+    "title": "Caribbean Farmers Market to Pay $25,000 to Settle EEOC Sexual Harassment and Constructive Discharge Lawsuit",
+    "summary": "Caribbean Farmers Market, a Decatur, Ga, supermarket, will pay $25,000 and provide other significant relief to settle an employment discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today. The EEOC charged in its lawsuit that the company violated federal law by subjecting a female employee to a sexually hostile work environment wh…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/caribbean-farmers-market-pay-25000-settle-eeoc-sexual-harassment-and-constructive",
+    "publishedAt": "2019-10-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
     "company": "3M",
     "title": "3M to Pay $3 Million to Settle EEOC Age Discrimination Suit",
     "summary": "Global technology giant 3M (NYSE: MMM) has agreed to pay $3 million to a class of former employees and implement preventive measures to resolve a nationwide age discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the agency announced today.",
@@ -1097,7 +1444,29 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/3m-pay-3-million-settle-eeoc-age-discrimination-suit",
     "publishedAt": "2011-08-22T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Jumbo",
+    "title": "Jumbo Supermarket Will Pay $20,000 to Settle EEOC Age Discrimination Suit",
+    "summary": "WEST PALM BEACH, Fla. – M1 5100 Corp., a grocery store doing business as JUMBO in Greenacres, Fla., has agreed to pay $20,000 and provide equitable relief to settle an age discrimination suit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today. The EEOC alleged that the 57-year old cook manager arrived to work for her regularly scheduled shift and d…",
+    "status": "Settled",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/jumbo-supermarket-will-pay-20000-settle-eeoc-age-discrimination-suit",
+    "publishedAt": "2020-10-20T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
+  },
+  {
+    "company": "Jumbo",
+    "title": "EEOC Sues Jumbo Supermarket for Age Discrimination",
+    "summary": "M1 5100 Corporation, doing business as Jumbo Supermarket, Inc., violated federal law by terminating a qualified employee because of her age, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit filed today.",
+    "status": "Filed",
+    "sourceId": "eeoc",
+    "sourceName": "EEOC Newsroom",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-jumbo-supermarket-age-discrimination",
+    "publishedAt": "2019-09-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Marriott",
@@ -1108,7 +1477,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/marriott-companies-pay-175000-eeoc-religious-discrimination-lawsuit",
     "publishedAt": "2025-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Marriott",
@@ -1119,7 +1488,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-marriott-vacations-worldwide-corporation-and-marriott-ownership-resorts-inc",
     "publishedAt": "2025-05-07T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Marriott",
@@ -1130,7 +1499,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/hotspur-resorts-jw-marriott-franchisee-settles-eeoc-sexual-harassment-suit-155000",
     "publishedAt": "2012-11-07T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Marriott",
@@ -1141,7 +1510,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/jw-marriott-sued-eeoc-sexual-harassment",
     "publishedAt": "2011-01-11T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Marriott",
@@ -1152,7 +1521,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/louisville-marriott-managing-company-pay-40000-settle-eeoc-religious-discrimination-suit",
     "publishedAt": "2010-07-21T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "Cargill",
@@ -1163,7 +1532,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/cargill-meat-resolves-eeoc-discrimination-class-finding",
     "publishedAt": "2018-09-14T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -1204,7 +1573,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/mcdonalds-franchisee-arch-fellow-north-pay-80000-eeoc-sexual-harassment-lawsuit",
     "publishedAt": "2026-01-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1215,7 +1584,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-mcdonalds-franchise-sexual-harassment",
     "publishedAt": "2023-09-29T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1226,7 +1595,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/mcdonalds-franchise-pay-nearly-2-million-settle-eeoc-sexual-harassment-lawsuit",
     "publishedAt": "2023-01-06T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1237,7 +1606,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/major-new-england-mcdonalds-owneroperator-pay-1600000-settle-eeoc-class-harassment-and",
     "publishedAt": "2022-06-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1248,7 +1617,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/eeoc-sues-mcdonalds-restaurants-sexual-harassment-young-workers",
     "publishedAt": "2021-09-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1259,7 +1628,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/mcdonalds-franchisor-settles-eeoc-religious-discrimination-suit",
     "publishedAt": "2020-08-19T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1270,7 +1639,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/par-ventures-mcdonalds-franchisee-pay-12500-settle-eeoc-sexual-harassment-lawsuit",
     "publishedAt": "2020-07-17T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1281,7 +1650,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/mcdonalds-franchisee-settles-eeoc-sex-harassment-lawsuit",
     "publishedAt": "2019-11-22T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1292,7 +1661,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/par-ventures-owner-seven-mcdonalds-sued-eeoc-sexual-harassment",
     "publishedAt": "2019-08-07T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "company": "McDonald's",
@@ -1303,7 +1672,7 @@
     "sourceName": "EEOC Newsroom",
     "sourceUrl": "https://www.eeoc.gov/newsroom/bentonville-mcdonalds-pay-103000-settle-eeoc-disability-discrimination-suit",
     "publishedAt": "2016-11-10T00:00:00.000Z",
-    "fetchedAt": "2026-11-01T12:46:04.477Z"
+    "fetchedAt": "2026-12-02T01:18:36.173Z"
   },
   {
     "sourceId": "courtlistener",
@@ -1454,21 +1823,6 @@
     "suitNatureLabel": "Labor: Fair Standards",
     "totalMatchingCount": 160,
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Richemont"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
-    "company": "Walmart",
-    "title": "Oden v. Walmart Inc.",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/74737600/oden-v-walmart-inc/",
-    "publishedAt": "2026-09-02T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:23:12.822Z",
-    "court": "District Court, N.D. Ohio",
-    "suitNatureLabel": "Civil Rights: Other",
-    "totalMatchingCount": 12033,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Walmart"
   },
   {
     "sourceId": "courtlistener",
@@ -1634,6 +1988,21 @@
     "suitNatureLabel": "Civil Rights: Other",
     "totalMatchingCount": 22,
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Primark"
+  },
+  {
+    "sourceId": "courtlistener",
+    "sourceName": "CourtListener",
+    "company": "Safeway",
+    "title": "Williams v. Safeway Inc",
+    "summary": "",
+    "status": "Active",
+    "sourceUrl": "https://www.courtlistener.com/docket/74648106/williams-v-safeway-inc/",
+    "publishedAt": "2026-08-13T00:00:00.000Z",
+    "fetchedAt": "2026-09-02T22:23:26.546Z",
+    "court": "District Court, W.D. Washington",
+    "suitNatureLabel": "Civil Rights: Jobs",
+    "totalMatchingCount": 2418,
+    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Safeway"
   },
   {
     "sourceId": "courtlistener",
@@ -2058,51 +2427,6 @@
   {
     "sourceId": "courtlistener",
     "sourceName": "CourtListener",
-    "company": "Whole Foods Market",
-    "title": "Chirino v. Whole Foods Market, Inc.",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/74734511/chirino-v-whole-foods-market-inc/",
-    "publishedAt": "2026-09-01T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:27:22.570Z",
-    "court": "District Court, S.D. Florida",
-    "suitNatureLabel": "Labor: Family and Medical Leave Act",
-    "totalMatchingCount": 815,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Whole%20Foods%20Market"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
-    "company": "Whole Foods Market",
-    "title": "HOEY v. WHOLE FOODS MARKET",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/74639776/hoey-v-whole-foods-market/",
-    "publishedAt": "2026-08-10T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:27:22.570Z",
-    "court": "District Court, E.D. Pennsylvania",
-    "suitNatureLabel": "Civil Rights: Employment",
-    "totalMatchingCount": 815,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Whole%20Foods%20Market"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
-    "company": "Whole Foods Market",
-    "title": "Castro v. WHOLE FOODS MARKET GROUP LLC",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/73282753/castro-v-whole-foods-market-group-llc/",
-    "publishedAt": "2026-05-01T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:27:22.570Z",
-    "court": "District Court, S.D. Florida",
-    "suitNatureLabel": "Civil Rights: Americans with Disabilities - Other",
-    "totalMatchingCount": 815,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Whole%20Foods%20Market"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
     "company": "ALDI",
     "title": "Sanchez Marquez v. Aldi (Florida) L.L.C.",
     "summary": "",
@@ -2508,21 +2832,6 @@
   {
     "sourceId": "courtlistener",
     "sourceName": "CourtListener",
-    "company": "Hilton",
-    "title": "Salamone v. Hilton Resorts Corporation",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/74660412/salamone-v-hilton-resorts-corporation/",
-    "publishedAt": "2026-08-17T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:30:40.416Z",
-    "court": "District Court, S.D. New York",
-    "suitNatureLabel": "Civil Rights: Jobs",
-    "totalMatchingCount": 10831,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Hilton"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
     "company": "Decathlon",
     "title": "Sanchez v. Decathlon USA LLC",
     "summary": "",
@@ -2729,51 +3038,6 @@
     "suitNatureLabel": "Civil Rights: Jobs",
     "totalMatchingCount": 29,
     "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=HubSpot"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
-    "company": "Meijer",
-    "title": "Wilcox v. Meijer",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/73625350/wilcox-v-meijer/",
-    "publishedAt": "2026-07-15T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:31:46.699Z",
-    "court": "District Court, E.D. Missouri",
-    "suitNatureLabel": "Civil Rights: Jobs",
-    "totalMatchingCount": 925,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Meijer"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
-    "company": "Meijer",
-    "title": "Shufflebotham v. Meijer Stores Limited Partnership",
-    "summary": "",
-    "status": "Active",
-    "sourceUrl": "https://www.courtlistener.com/docket/73265257/shufflebotham-v-meijer-stores-limited-partnership/",
-    "publishedAt": "2026-04-29T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:31:46.699Z",
-    "court": "District Court, E.D. Wisconsin",
-    "suitNatureLabel": "Civil Rights: Jobs",
-    "totalMatchingCount": 925,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Meijer"
-  },
-  {
-    "sourceId": "courtlistener",
-    "sourceName": "CourtListener",
-    "company": "Meijer",
-    "title": "Norris v. Meijer Great Lakes Limited Partnership",
-    "summary": "",
-    "status": "Closed",
-    "sourceUrl": "https://www.courtlistener.com/docket/72077941/norris-v-meijer-great-lakes-limited-partnership/",
-    "publishedAt": "2025-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-09-02T22:31:46.699Z",
-    "court": "District Court, W.D. Michigan",
-    "suitNatureLabel": "Civil Rights: Jobs",
-    "totalMatchingCount": 925,
-    "viewAllUrl": "https://www.courtlistener.com/?q=&type=r&party_name=Meijer"
   },
   {
     "sourceId": "courtlistener",
