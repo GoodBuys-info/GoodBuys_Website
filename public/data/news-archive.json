@@ -1,6 +1,190 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Wood Central",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QdFdLUER3Uk5vaUxnX0tIRDJraXVibjJPQUNFUlBrS0JET0xDbF9Bc1QxejBmeVNPQVVyQ3N0TTJzaTEyOGJGYThLR3BjYnJkaTVBSnA2Q1FoaW9zMzU3SzFLUQ?oc=5",
+    "urlSlug": null,
+    "title": "NZ Importer bbi Secures PEFC Certificate Ahead of Legal Harvest Rules",
+    "summary": "",
+    "publishedAt": "2026-12-03T00:15:36.000Z",
+    "categories": [],
+    "guid": "CBMiY0FVX3lxTE5QdFdLUER3Uk5vaUxnX0tIRDJraXVibjJPQUNFUlBrS0JET0xDbF9Bc1QxejBmeVNPQVVyQ3N0TTJzaTEyOGJGYThLR3BjYnJkaTVBSnA2Q1FoaW9zMzU3SzFLUQ",
+    "searchedLabel": "pefc",
+    "matches": [
+      {
+        "labelId": "pefc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "PEFC"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Wisevoter",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmVGNEFSZWxrQmNrMXlaalctMzc3QTA0Ym1JczgwcFVaVTc2VXFDLVVDUkhaYWpYdWpJQkgwZHFKYUUzUFFFR0cxc1ZGOFRxRUxpMm44NFU0V2tCSnhFdzVxWl9waGkyU3dRelM4UWVLUXZRNldLcFVnUl9DRUhHenlLNkZtM3BU?oc=5",
+    "urlSlug": null,
+    "title": "Audubon International Names Ken Benoit CEO",
+    "summary": "",
+    "publishedAt": "2026-12-02T23:55:37.000Z",
+    "categories": [],
+    "guid": "CBMiiAFBVV95cUxNRmVGNEFSZWxrQmNrMXlaalctMzc3QTA0Ym1JczgwcFVaVTc2VXFDLVVDUkhaYWpYdWpJQkgwZHFKYUUzUFFFR0cxc1ZGOFRxRUxpMm44NFU0V2tCSnhFdzVxWl9waGkyU3dRelM4UWVLUXZRNldLcFVnUl9DRUhHenlLNkZtM3BU",
+    "searchedLabel": "audubon-international",
+    "matches": [
+      {
+        "labelId": "audubon-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Audubon International"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Global Coffee Report",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNand6d0hlVWN5WnRuaWV2Ym44bkN3OGVNSTV5RHNjZGFZcE1WM25ienByOGVqYU9yN3pOWGtGTHN1Qzg2MnkxWjdMazEzUzZPNzRCY0w3NmF1aUY0RnJ6UE5uVW5uVGNETnlvVDlmUEhvVk1POG50LXZqYlRpTllRSDRRSlROT2kyYXhBd0VVelY2TWNf?oc=5",
+    "urlSlug": null,
+    "title": "Coffee Watch names Rainforest Alliance as top certification scheme",
+    "summary": "",
+    "publishedAt": "2026-12-02T22:44:44.000Z",
+    "categories": [],
+    "guid": "CBMilAFBVV95cUxNand6d0hlVWN5WnRuaWV2Ym44bkN3OGVNSTV5RHNjZGFZcE1WM25ienByOGVqYU9yN3pOWGtGTHN1Qzg2MnkxWjdMazEzUzZPNzRCY0w3NmF1aUY0RnJ6UE5uVW5uVGNETnlvVDlmUEhvVk1POG50LXZqYlRpTllRSDRRSlROT2kyYXhBd0VVelY2TWNf",
+    "searchedLabel": "rainforest-alliance",
+    "matches": [
+      {
+        "labelId": "rainforest-alliance",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Rainforest Alliance"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The New Indian Express",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2FJV0YxcjBxLXVlNVFVZTBJVkpOQ1pvQzE2UEdLUjlyQVNnOFlhRXI0a0tVX1ZlbWx6b3A5d0g3NG1vRmVhTWRHUy1tdklHS2puaTBFdUFjZHIteXozS25qR2RwczkzUWZVdnR4MHRENG5KdXAwazNQRnNaTi1ucHVNRXJoWWk5d202cFN4T19mWXBJZFlya2xIT29zSjhoZlZwZmlNeFZJNEhRVjhRcnBB0gG_AUFVX3lxTE5kNk4wVFhJOEY2SzRZNVFsUklyZkMzOTlESVQ0TWlXQ1pvZDEteDlOVXZyTXJSSlY3ODE3bUw3REM1enBHdGM4Wl9SOVdjbG55WXZhLUVINDF1OGFtUk9STjBkZVBvM3lNSzJtNHRQbGtHNnFXMDZBRGQ5Z3M3S3VLcV90Q05yaUkxbXRDcE5KX004clMyTzlMNzdiZEZiSGlrVk11SzNDZFc5YjhvTlJpMkdRVnNISFRkQmRWMFhB?oc=5",
+    "urlSlug": null,
+    "title": "Have you visited Tamil Nadu’s new Blue Flag beaches",
+    "summary": "",
+    "publishedAt": "2026-12-02T18:32:50.000Z",
+    "categories": [],
+    "guid": "CBMisgFBVV95cUxNd2FJV0YxcjBxLXVlNVFVZTBJVkpOQ1pvQzE2UEdLUjlyQVNnOFlhRXI0a0tVX1ZlbWx6b3A5d0g3NG1vRmVhTWRHUy1tdklHS2puaTBFdUFjZHIteXozS25qR2RwczkzUWZVdnR4MHRENG5KdXAwazNQRnNaTi1ucHVNRXJoWWk5d202cFN4T19mWXBJZFlya2xIT29zSjhoZlZwZmlNeFZJNEhRVjhRcnBB0gG_AUFVX3lxTE5kNk4wVFhJOEY2SzRZNVFsUklyZkMzOTlESVQ0TWlXQ1pvZDEteDlOVXZyTXJSSlY3ODE3bUw3REM1enBHdGM4Wl9SOVdjbG55WXZhLUVINDF1OGFtUk9STjBkZVBvM3lNSzJtNHRQbGtHNnFXMDZBRGQ5Z3M3S3VLcV90Q05yaUkxbXRDcE5KX004clMyTzlMNzdiZEZiSGlrVk11SzNDZFc5YjhvTlJpMkdRVnNISFRkQmRWMFhB",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Love Business East Midlands",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd2I4WWZzUmtOTlk2WVh4QWZkRnlmLUFmMnZVVm0zWDE4ZThyU2lyYWRFX2d2blFielhCUHhQY2g4X2dVNW5kenB4NmR5SzRsQXRzSzQ5d25SWnctQmxrcmhoR3VLV2JlOXJVbVM5WnRxbmNJUWdEa2k1YVdELWxzQ25ydHU5aThVblVuOElmUzhQWEFISkFhUDBhcWF3ZWgwNEt6T2FGVE4tbldYbjJpN2E5dDExYWZ1QXF6QjgwanljTFhTTW4wRk9NM2NQcE5uLWQ2d2IxM2ZEd2hxUWw5MGJpa0JpQQ?oc=5",
+    "urlSlug": null,
+    "title": "From a Nottingham garage to B Corp: sofa bed maker Furl certifies after 19 years",
+    "summary": "",
+    "publishedAt": "2026-12-02T16:33:26.000Z",
+    "categories": [],
+    "guid": "CBMi5gFBVV95cUxOd2I4WWZzUmtOTlk2WVh4QWZkRnlmLUFmMnZVVm0zWDE4ZThyU2lyYWRFX2d2blFielhCUHhQY2g4X2dVNW5kenB4NmR5SzRsQXRzSzQ5d25SWnctQmxrcmhoR3VLV2JlOXJVbVM5WnRxbmNJUWdEa2k1YVdELWxzQ25ydHU5aThVblVuOElmUzhQWEFISkFhUDBhcWF3ZWgwNEt6T2FGVE4tbldYbjJpN2E5dDExYWZ1QXF6QjgwanljTFhTTW4wRk9NM2NQcE5uLWQ2d2IxM2ZEd2hxUWw5MGJpa0JpQQ",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Irish Examiner",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TUmxBdnBqdk1BQ2pwbnlRNC1oa2dJc193Ql9fTFVGR0g4RDhsMWk2SmJJbC1DdVhtbWVzUGtVcW5vSjZ4c0R1Z2RmRWNXaXlCNnJlaEVHZ2ZfSkpxS2tycERsbXJWNXQ5SFdlU2N4WHMxOHZlX0E?oc=5",
+    "urlSlug": null,
+    "title": "Ballymaloe Foods banks on B Corp status to crack crowded UK market",
+    "summary": "",
+    "publishedAt": "2026-12-02T14:59:00.000Z",
+    "categories": [],
+    "guid": "CBMidkFVX3lxTE9TUmxBdnBqdk1BQ2pwbnlRNC1oa2dJc193Ql9fTFVGR0g4RDhsMWk2SmJJbC1DdVhtbWVzUGtVcW5vSjZ4c0R1Z2RmRWNXaXlCNnJlaEVHZ2ZfSkpxS2tycERsbXJWNXQ5SFdlU2N4WHMxOHZlX0E",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Punchline-Gloucester.com",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbzAwMExXaEZ2QWlXTEpFRnhDRTktVFV6eXZRblBieXd1dVUwUXZXcEJ3WXVrUGhyRm1ZaTltRWktX214Z0t0V29VMEJ0Y296STdRT1IzeGJIM2NKZFVJWjJQdTBJOWI1VXRNZDNKNWduY19Kd1R4R1pCNHZYTDctWGZSTWVtTGZRdW1QZ1lTUWdpSHJhZlB1bEM5cHJGbEUyN3U1bEg5S0d3SjBpTHJOV0FPSmRYQkRmYXBlcHBNWlJwbXZWMzBOWmdlUTRUdmhXM3pMRVhUV3REb3c?oc=5",
+    "urlSlug": null,
+    "title": "Punchline Talks B Corp Impact Report Shaun Peglar Fran Page Callum Lister and Alex Hathway",
+    "summary": "",
+    "publishedAt": "2026-12-02T11:11:03.000Z",
+    "categories": [],
+    "guid": "CBMi2wFBVV95cUxPbzAwMExXaEZ2QWlXTEpFRnhDRTktVFV6eXZRblBieXd1dVUwUXZXcEJ3WXVrUGhyRm1ZaTltRWktX214Z0t0V29VMEJ0Y296STdRT1IzeGJIM2NKZFVJWjJQdTBJOWI1VXRNZDNKNWduY19Kd1R4R1pCNHZYTDctWGZSTWVtTGZRdW1QZ1lTUWdpSHJhZlB1bEM5cHJGbEUyN3U1bEg5S0d3SjBpTHJOV0FPSmRYQkRmYXBlcHBNWlJwbXZWMzBOWmdlUTRUdmhXM3pMRVhUV3REb3c",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "CMO Gujarat",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalo0TTVJeXdTRmRaeEcxSFJoZHdBTl81SnJ0cUY2YVNzQlhDVDNKMXVocmdrTndCR3JTLTBRQUpXbjk4RUpjZWxrM21icmdiUlRKN1ROWFJyeU9BTUdEcDFMTlA1RzRMQzJhdzhzSHVfRXlJOHBpZkFfaG01NGpPRTdhUGNHcF94dFVTWF9OUjgtVHhuem96d09pWDJmZmgtcHRLbDNwUQ?oc=5",
+    "urlSlug": null,
+    "title": "Tourist Facility Projects at Shivrajpur Blue Flag Beach | Dwarka",
+    "summary": "",
+    "publishedAt": "2026-12-02T08:29:58.000Z",
+    "categories": [],
+    "guid": "CBMipwFBVV95cUxOalo0TTVJeXdTRmRaeEcxSFJoZHdBTl81SnJ0cUY2YVNzQlhDVDNKMXVocmdrTndCR3JTLTBRQUpXbjk4RUpjZWxrM21icmdiUlRKN1ROWFJyeU9BTUdEcDFMTlA1RzRMQzJhdzhzSHVfRXlJOHBpZkFfaG01NGpPRTdhUGNHcF94dFVTWF9OUjgtVHhuem96d09pWDJmZmgtcHRLbDNwUQ",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Urban Acres",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nRkhMY1NJZGZOY0h1YVktakJ5TVpWTmp1czhHMlhCeGZqbDdiZlYxXzdWdjI0TmZtazdQanZUYnZ2eVkzMXE2Q1BSZG9SekNSN2ExOEt2c0V2OHlDeXZZNTZodTllNGZzeEJobmQ2X2FSYi1Lb181ZFhR?oc=5",
@@ -143,6 +327,29 @@
       }
     ],
     "fetchedAt": "2026-12-02T03:20:39.597Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Professional Builders Merchant",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHJ5bXVxRnFVZllJa1VfbmtZZEtlOTl1ZURhX3FyUFM0SFZBaWZKN1pZZlhLdy1md0phY3U5aGh1T2tkLW95R19mOEhmUElGd29sYmpYQXd4WUJac2owUXQ4c0tScEVuaWhPWG8xWHpOd01sbGVEWGMxb3pTR3lPNkF0Q0MzRmhiYzU3ekZKRG1ZaTlDcmVfT0NzSEZhWFZycUJRNXRvYlVDOWQx?oc=5",
+    "urlSlug": null,
+    "title": "Why PEFC-certified timber should be “built in from the start”",
+    "summary": "",
+    "publishedAt": "2026-12-01T08:00:15.000Z",
+    "categories": [],
+    "guid": "CBMirAFBVV95cUxQOHJ5bXVxRnFVZllJa1VfbmtZZEtlOTl1ZURhX3FyUFM0SFZBaWZKN1pZZlhLdy1md0phY3U5aGh1T2tkLW95R19mOEhmUElGd29sYmpYQXd4WUJac2owUXQ4c0tScEVuaWhPWG8xWHpOd01sbGVEWGMxb3pTR3lPNkF0Q0MzRmhiYzU3ekZKRG1ZaTlDcmVfT0NzSEZhWFZycUJRNXRvYlVDOWQx",
+    "searchedLabel": "pefc",
+    "matches": [
+      {
+        "labelId": "pefc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "PEFC"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
   },
   {
     "outletId": "google-news",
@@ -574,6 +781,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "Causeartist",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3VCWUNXMkNXU1YzLTY0U0Q5NFNSN2dOZUtBRHBrMVlINWIzQzlPSXRBT1ZzVXVOS2poa29IU1pPV2F5VXRNbEdqd2dLdmVlU3BaNGRQMnV1d2pyUENTZHpQcl93YzZQVFNlLXBFUVVBNW9VQVZUaEE2cm5mZFJERThqc3BiTDlnSmg3eA?oc=5",
+    "urlSlug": null,
+    "title": "Cradle-to-Cradle Design: Definition, Examples, vs Cradle-to-Grave",
+    "summary": "",
+    "publishedAt": "2026-11-28T00:45:39.000Z",
+    "categories": [],
+    "guid": "CBMijAFBVV95cUxOa3VCWUNXMkNXU1YzLTY0U0Q5NFNSN2dOZUtBRHBrMVlINWIzQzlPSXRBT1ZzVXVOS2poa29IU1pPV2F5VXRNbEdqd2dLdmVlU3BaNGRQMnV1d2pyUENTZHpQcl93YzZQVFNlLXBFUVVBNW9VQVZUaEE2cm5mZFJERThqc3BiTDlnSmg3eA",
+    "searchedLabel": "cradle-to-cradle",
+    "matches": [
+      {
+        "labelId": "cradle-to-cradle",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Cradle to Cradle"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Aruba",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWNCbHJhMDJMUjlKdnd3TkVxV0Y0ZXNtSW0zSkVTNkxUWk9IUTBWb0RIcXdQT1VNY3d6VVNzZGJrdkZUZHRwNzlndEwzSEJkLUJmQ1RRYkNFNEhCNWNMV3lrTUhMamRhOUhUd1ZCbnRKNzRmREFrRDh3ekxNTk1lYWNsbGp3Rzlyd2lhZ0xtdEpwZjNTX1BhU25SY0VKMFNsVzllLWFwUzc?oc=5",
@@ -686,6 +916,29 @@
       }
     ],
     "fetchedAt": "2026-11-28T15:46:56.089Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "azcentral.com and The Arizona Republic",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMDR0cFlIc2xEOEtiN3dIN1Z1bC13XzliU0xrSXNUcjN6MUp6UWV4V2FRXzVfbHNLbXBKRXhJcHpyZkFPOG9qVmtaNktNY19EdlRkU0RNN1gwY29Wb0E0UW9yN2tPeXRBam9jb3haQnJVZnpzN01OcV9ab2dvS0ZnOHF1RTR1M2MxNzcycTRLZFZ6TFlVXy04QUNBSEJPc1I0ZDJxQkstdVdrMW9FWGtxOVNwZWJiSE43emp5eGF3bXZVSG1FQlF2OXluRzNkWFdaZkgxZ2FEVjdRd3p5Nldmb1BBNUFCcTFMUlRhcW1seGYwRy01d0pUcVlITXZJM1BwQ3c?oc=5",
+    "urlSlug": null,
+    "title": "Grand Mercure Medan Angkasa Celebrates Inaugural Green Globe Certification with Meaningful Sustainability Achievements",
+    "summary": "",
+    "publishedAt": "2026-11-27T14:52:12.000Z",
+    "categories": [],
+    "guid": "CBMiggJBVV95cUxOMDR0cFlIc2xEOEtiN3dIN1Z1bC13XzliU0xrSXNUcjN6MUp6UWV4V2FRXzVfbHNLbXBKRXhJcHpyZkFPOG9qVmtaNktNY19EdlRkU0RNN1gwY29Wb0E0UW9yN2tPeXRBam9jb3haQnJVZnpzN01OcV9ab2dvS0ZnOHF1RTR1M2MxNzcycTRLZFZ6TFlVXy04QUNBSEJPc1I0ZDJxQkstdVdrMW9FWGtxOVNwZWJiSE43emp5eGF3bXZVSG1FQlF2OXluRzNkWFdaZkgxZ2FEVjdRd3p5Nldmb1BBNUFCcTFMUlRhcW1seGYwRy01d0pUcVlITXZJM1BwQ3c",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-03T08:03:06.261Z"
   },
   {
     "outletId": "google-news",
@@ -9125,259 +9378,6 @@
         "tier": "text-canonical",
         "where": "title",
         "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Tissue Online North America",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ2dPYVIzbEJWQ21aM1hKUU5aYVNLZF9PUVpHMWZlN3JSbFduSER4RkhnbjJhQTQydlVHSmZnWkFScER4UVRSN0g5Uzdhd05vWEIwbnJHa3dGdE03WWYxQUJST3ItQW13c1d5Q19nZk9wQ1dtRWgwVTR4amM2V0FDM2c4VlE3TTlTMnV4Y2JUSTVHNS10a1JCeXNzMXhmaG8tUjlLSVE4bHd4ZUNONUl6ZWVtMlVRTTN6SE1Dd25QUjQ1QQ?oc=5",
-    "urlSlug": null,
-    "title": "Sofidel receives FSC® Italy award for its contribution to responsible forest management",
-    "summary": "",
-    "publishedAt": "2026-10-20T17:00:17.000Z",
-    "categories": [],
-    "guid": "CBMiwgFBVV95cUxNZ2dPYVIzbEJWQ21aM1hKUU5aYVNLZF9PUVpHMWZlN3JSbFduSER4RkhnbjJhQTQydlVHSmZnWkFScER4UVRSN0g5Uzdhd05vWEIwbnJHa3dGdE03WWYxQUJST3ItQW13c1d5Q19nZk9wQ1dtRWgwVTR4amM2V0FDM2c4VlE3TTlTMnV4Y2JUSTVHNS10a1JCeXNzMXhmaG8tUjlLSVE4bHd4ZUNONUl6ZWVtMlVRTTN6SE1Dd25QUjQ1QQ",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Fishing Daily",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbS1ORXVBanhDMWZWQjN4VFRBYS1BcEdUZkJuNFNzdU9pZmtnWGUzcnpOOXhEY0lJSmpMX2JaNVJWYVdOaF9yeFVtTjFvZnJlOWJ1RGR0NjBJVkVsQXBGaFhHQk5ueXdGWUZXRnNEbHpPaTlIN1BMS3drdkNMX3RQejd6N18xdUFYUDl4NWM0MGtvVVVDS3VDZTVvWlpsWGFoQU9XMWw3SzR1a1p2dHlENG1SRVRpRXFHTVNLMGpzTGg1ZnhJ?oc=5",
-    "urlSlug": null,
-    "title": "Nordic Retailers Shift Herring Sourcing to MSC-Certified Fisheries",
-    "summary": "",
-    "publishedAt": "2026-10-20T15:45:06.000Z",
-    "categories": [],
-    "guid": "CBMixAFBVV95cUxQbS1ORXVBanhDMWZWQjN4VFRBYS1BcEdUZkJuNFNzdU9pZmtnWGUzcnpOOXhEY0lJSmpMX2JaNVJWYVdOaF9yeFVtTjFvZnJlOWJ1RGR0NjBJVkVsQXBGaFhHQk5ueXdGWUZXRnNEbHpPaTlIN1BMS3drdkNMX3RQejd6N18xdUFYUDl4NWM0MGtvVVVDS3VDZTVvWlpsWGFoQU9XMWw3SzR1a1p2dHlENG1SRVRpRXFHTVNLMGpzTGg1ZnhJ",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EIN Presswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQW9mbDF0RHotMS1xdGxud05EZFlJRFhPQ1Y0N0JNekgydVZ4OF92cUF4S1ZVWHB5R1luckFtM3dhSkpSQ2ZnU3E0dUpMZUFHNFJJS2lDNnJ6RGMxd2ZGUjVyLUVCU0d5NWV3NmE2YXJmNjJVOXdEckptclhEa2hWd2RzbUhGdUhxNmlkQlhhVWo1QzBGNG5CdnR6V25CSmtZU2o5R19CaGpWYVFkVTFKRWxaYw?oc=5",
-    "urlSlug": null,
-    "title": "GoGreen Hemp Earns USDA Organic Certification for Its CBD Topicals",
-    "summary": "",
-    "publishedAt": "2026-10-20T13:15:00.000Z",
-    "categories": [],
-    "guid": "CBMiswFBVV95cUxQQW9mbDF0RHotMS1xdGxud05EZFlJRFhPQ1Y0N0JNekgydVZ4OF92cUF4S1ZVWHB5R1luckFtM3dhSkpSQ2ZnU3E0dUpMZUFHNFJJS2lDNnJ6RGMxd2ZGUjVyLUVCU0d5NWV3NmE2YXJmNjJVOXdEckptclhEa2hWd2RzbUhGdUhxNmlkQlhhVWo1QzBGNG5CdnR6V25CSmtZU2o5R19CaGpWYVFkVTFKRWxaYw",
-    "searchedLabel": "usda-organic",
-    "matches": [
-      {
-        "labelId": "usda-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "USDA Organic"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EIN News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeG44STRHVlRXcEtVY3N1NWNEVFVTNlhid25ZYTVlMU9faWdZVmNrUTF2ZkJFc0FHQ2YwVUtIZ0VIYTkzTHl4LWZka1BZSUhxRDlPMndTenI1Y1JoajN4YkstRWFFSkk3aVRjZnZMNF91M2hSNVduTjVkbWZobktXdk00RU5YYVFEWnJsNnRSanhFTU9CUDVpc0lBTGd0cWxqWnpyWjVjRVBGNWo4?oc=5",
-    "urlSlug": null,
-    "title": "GoGreen Hemp Earns USDA Organic Certification for Its CBD Topicals",
-    "summary": "",
-    "publishedAt": "2026-10-20T13:15:00.000Z",
-    "categories": [],
-    "guid": "CBMirAFBVV95cUxQeG44STRHVlRXcEtVY3N1NWNEVFVTNlhid25ZYTVlMU9faWdZVmNrUTF2ZkJFc0FHQ2YwVUtIZ0VIYTkzTHl4LWZka1BZSUhxRDlPMndTenI1Y1JoajN4YkstRWFFSkk3aVRjZnZMNF91M2hSNVduTjVkbWZobktXdk00RU5YYVFEWnJsNnRSanhFTU9CUDVpc0lBTGd0cWxqWnpyWjVjRVBGNWo4",
-    "searchedLabel": "usda-organic",
-    "matches": [
-      {
-        "labelId": "usda-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "USDA Organic"
-      }
-    ],
-    "fetchedAt": "2026-10-31T12:57:44.671Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "BroadwayWorld",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmsyaTRRemF4MTBURG0xdGVGZ3hEX3BiWWF1U3NKbi1pMnMxRjNVeU5zTXhROExhaVM3ckxrTlVrbktKRHpzbTIwS3JSNTQ0S2piVzIwekpXd2w1OG5tZ0pUZVBWOHo4YzBsalJXQzdSTkJNblJPMXlCSlFSbktkb3lBM2s1OThaWk1SWEVLeHNwZzFpQ05GQ1RpOVZjdUJBZDJhT0NTN3Rub3M?oc=5",
-    "urlSlug": null,
-    "title": "Aaron Tippin Reimagines MY BLUE ANGEL WITH SAM GROW",
-    "summary": "",
-    "publishedAt": "2026-10-20T13:05:47.000Z",
-    "categories": [],
-    "guid": "CBMiqwFBVV95cUxQSmsyaTRRemF4MTBURG0xdGVGZ3hEX3BiWWF1U3NKbi1pMnMxRjNVeU5zTXhROExhaVM3ckxrTlVrbktKRHpzbTIwS3JSNTQ0S2piVzIwekpXd2w1OG5tZ0pUZVBWOHo4YzBsalJXQzdSTkJNblJPMXlCSlFSbktkb3lBM2s1OThaWk1SWEVLeHNwZzFpQ05GQ1RpOVZjdUJBZDJhT0NTN3Rub3M",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EU Perspectives",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRFFsY3JlNTF0NXhMdElRcFRJRHRIVTRJV0lIb2JCOXEwdzVlN3A4a2llODZCckluRVVqXzE0eklhMl9nd2JPUWtnRTlaZHhIM0tscW83TFNWeVdBc0xwTzlmNDZEcDhoN2Myb1Q1MDhXWXdncGNsSElUWFRaSVdnUXZpRlo5OTh1OVlBN0pId0NkME9UOW1FcFNnRFJlclRLTHhWV2lB?oc=5",
-    "urlSlug": null,
-    "title": "Court stripped imports of EU organic logo. Deal lets them win it back",
-    "summary": "",
-    "publishedAt": "2026-10-20T13:05:18.000Z",
-    "categories": [],
-    "guid": "CBMipgFBVV95cUxQRFFsY3JlNTF0NXhMdElRcFRJRHRIVTRJV0lIb2JCOXEwdzVlN3A4a2llODZCckluRVVqXzE0eklhMl9nd2JPUWtnRTlaZHhIM0tscW83TFNWeVdBc0xwTzlmNDZEcDhoN2Myb1Q1MDhXWXdncGNsSElUWFRaSVdnUXZpRlo5OTh1OVlBN0pId0NkME9UOW1FcFNnRFJlclRLTHhWV2lB",
-    "searchedLabel": "eu-organic",
-    "matches": [
-      {
-        "labelId": "eu-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "EU Organic Logo"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "BTR News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XVEtwaTE2NUdNb2IzSnJ0U2ZCVVlBUV9QclN3SDluWDNyeUpmdkc1encyMmppTklEUko4dU5uVWVQcnR1Tlg1ZUJhWVRwMUpMNVBNQktpeG8wQjFlVDBSQmQ5ZVQwcHRQcjluaUdaVlRLbndydTRIMWQ4czg?oc=5",
-    "urlSlug": null,
-    "title": "Puma Property Finance partners with BREEAM",
-    "summary": "",
-    "publishedAt": "2026-10-20T12:39:59.000Z",
-    "categories": [],
-    "guid": "CBMifEFVX3lxTE5XVEtwaTE2NUdNb2IzSnJ0U2ZCVVlBUV9QclN3SDluWDNyeUpmdkc1encyMmppTklEUko4dU5uVWVQcnR1Tlg1ZUJhWVRwMUpMNVBNQktpeG8wQjFlVDBSQmQ5ZVQwcHRQcjluaUdaVlRLbndydTRIMWQ4czg",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-24T11:25:45.503Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "PBSA News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YUlRLVVJiVzlFQ3FOazloa1Z5b0lkc2l4SGE3dXVSRHFyQ1BZc2ZPbDQyNXlGa3JDVGhLaHlKSlVBemcySlNFT2ZBWVFraXJaUkNIODJqM1RJTTkybVNKX2VLRVVvOXEyTllqdXpCVUZkMlhES3FkYmRzX25hQQ?oc=5",
-    "urlSlug": null,
-    "title": "Puma Property Finance partners with BREEAM",
-    "summary": "",
-    "publishedAt": "2026-10-20T12:39:47.000Z",
-    "categories": [],
-    "guid": "CBMifkFVX3lxTE9YUlRLVVJiVzlFQ3FOazloa1Z5b0lkc2l4SGE3dXVSRHFyQ1BZc2ZPbDQyNXlGa3JDVGhLaHlKSlVBemcySlNFT2ZBWVFraXJaUkNIODJqM1RJTTkybVNKX2VLRVVvOXEyTllqdXpCVUZkMlhES3FkYmRzX25hQQ",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Yahoo",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONFkxbHNrZjNyTXVjQzBWeUFfQnJrN0l4RW16VC1YRS1Kcm03S25vWlRrQUNLNFVsZHN1d1pMWEx0VnBMYkc1RTg2NkkyLUhNZDVKR0RETjFacDExS2pZcm8xQ1hVLTVMRlpCVUVlY3dBRHJVVnVSQmhHSmRlZkZ0WVk3S2wwakowWTE4SHJYOA?oc=5",
-    "urlSlug": null,
-    "title": "Brazil now has 75 Blue Flag beaches – these are some of the most beautiful",
-    "summary": "",
-    "publishedAt": "2026-10-20T10:54:57.000Z",
-    "categories": [],
-    "guid": "CBMijwFBVV95cUxONFkxbHNrZjNyTXVjQzBWeUFfQnJrN0l4RW16VC1YRS1Kcm03S25vWlRrQUNLNFVsZHN1d1pMWEx0VnBMYkc1RTg2NkkyLUhNZDVKR0RETjFacDExS2pZcm8xQ1hVLTVMRlpCVUVlY3dBRHJVVnVSQmhHSmRlZkZ0WVk3S2wwakowWTE4SHJYOA",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-22T12:16:19.458Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Independent",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2V3Z3BqY3c0NGZ3cldDanZTNlFKNU13Z0xLaVc3S2pISFJOUWVFOHJBblJGMFJNeWtzeDNqMDhMbXRwcWNJMjh6OHpfRWlmMFVjVnE1YzRweVdJX0hPa3d0RFNOTDNMc19PRVFTcVlqZ1plblFaWnNQckdsVDNCR2dTei1OcEdSb3FWQTlCMUhMLTRQTFg3OW1nWDdiZmhQUGc?oc=5",
-    "urlSlug": null,
-    "title": "Brazil now has 75 Blue Flag beaches – these are some of the most beautiful",
-    "summary": "",
-    "publishedAt": "2026-10-20T10:33:00.000Z",
-    "categories": [],
-    "guid": "CBMiogFBVV95cUxOS2V3Z3BqY3c0NGZ3cldDanZTNlFKNU13Z0xLaVc3S2pISFJOUWVFOHJBblJGMFJNeWtzeDNqMDhMbXRwcWNJMjh6OHpfRWlmMFVjVnE1YzRweVdJX0hPa3d0RFNOTDNMc19PRVFTcVlqZ1plblFaWnNQckdsVDNCR2dTei1OcEdSb3FWQTlCMUhMLTRQTFg3OW1nWDdiZmhQUGc",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-10-20T11:58:36.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Romania Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1hIMk0zY3VxNmQ0VjBibHlfLWJLOXJNc1VNQmt6dGhVTmtEYkNjVjlMOG1FaWdtVTlEUFlncVltekN1UWNhZnFHR3huR1RHX2FzbGFrcnU4ZTljNGtuaGRsVzR1cVFRcnlwamJfc28tUnNWZnJIMVpKRmRJdVc5MHNET215QUlfTGxEbVRNelRxNnlfYnhIUHRhaGxQUXlJQ2hLedIBpAFBVV95cUxNc1hIMk0zY3VxNmQ0VjBibHlfLWJLOXJNc1VNQmt6dGhVTmtEYkNjVjlMOG1FaWdtVTlEUFlncVltekN1UWNhZnFHR3huR1RHX2FzbGFrcnU4ZTljNGtuaGRsVzR1cVFRcnlwamJfc28tUnNWZnJIMVpKRmRJdVc5MHNET215QUlfTGxEbVRNelRxNnlfYnhIUHRhaGxQUXlJQ2hLeQ?oc=5",
-    "urlSlug": null,
-    "title": "FSC Romania: How to Protect Forests and Build Public Trust",
-    "summary": "",
-    "publishedAt": "2026-10-20T10:20:42.000Z",
-    "categories": [],
-    "guid": "CBMipAFBVV95cUxNc1hIMk0zY3VxNmQ0VjBibHlfLWJLOXJNc1VNQmt6dGhVTmtEYkNjVjlMOG1FaWdtVTlEUFlncVltekN1UWNhZnFHR3huR1RHX2FzbGFrcnU4ZTljNGtuaGRsVzR1cVFRcnlwamJfc28tUnNWZnJIMVpKRmRJdVc5MHNET215QUlfTGxEbVRNelRxNnlfYnhIUHRhaGxQUXlJQ2hLedIBpAFBVV95cUxNc1hIMk0zY3VxNmQ0VjBibHlfLWJLOXJNc1VNQmt6dGhVTmtEYkNjVjlMOG1FaWdtVTlEUFlncVltekN1UWNhZnFHR3huR1RHX2FzbGFrcnU4ZTljNGtuaGRsVzR1cVFRcnlwamJfc28tUnNWZnJIMVpKRmRJdVc5MHNET215QUlfTGxEbVRNelRxNnlfYnhIUHRhaGxQUXlJQ2hLeQ",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
       }
     ],
     "fetchedAt": "2026-10-21T12:12:15.836Z"
