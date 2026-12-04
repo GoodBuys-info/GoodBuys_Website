@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "EIN News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZW9qcTNXMlNBY3RqUF9pSEFpblcwckpSdVlER2FoNnQ0MWl0UGw3M0F4YW1HVXIzYldfNVBMa1V5aTR0NjNJWk51a0FTZzVNbDNUSEJNSFNtWFVYLVdSWDhWUDUxWk5nY3hUbDBoMGZkeTRUMmdsakIyN2FnbkJHU2NRckdGaUt6YnlDNjYtT1ljYlhzVHBhTnltMkpteVJiZThBT0V3emYwZ2s5TVRKYjlLWmFIdzFYXzZPcm1peEtpMG9DRVVlWjhlQlpXVWR1QXFVUFJOOXgydGRVTkFpZTRlSVVIUERjQ2UyNw?oc=5",
+    "urlSlug": null,
+    "title": "Fairmont Mara Safari Club Achieves Green Globe Recertification, Strengthening Its Commitment to Responsible Tourism",
+    "summary": "",
+    "publishedAt": "2026-12-04T14:00:00.000Z",
+    "categories": [],
+    "guid": "CBMi7AFBVV95cUxOZW9qcTNXMlNBY3RqUF9pSEFpblcwckpSdVlER2FoNnQ0MWl0UGw3M0F4YW1HVXIzYldfNVBMa1V5aTR0NjNJWk51a0FTZzVNbDNUSEJNSFNtWFVYLVdSWDhWUDUxWk5nY3hUbDBoMGZkeTRUMmdsakIyN2FnbkJHU2NRckdGaUt6YnlDNjYtT1ljYlhzVHBhTnltMkpteVJiZThBT0V3emYwZ2s5TVRKYjlLWmFIdzFYXzZPcm1peEtpMG9DRVVlWjhlQlpXVWR1QXFVUFJOOXgydGRVTkFpZTRlSVVIUERjQ2UyNw",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Harpers Wine & Spirit",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOG9CeVkxVGNaeGFOTEthcUtEQUwtWXRDZWQtWlFiVGxLQXhPSGtQRWZKWGJoOXdFM1JkSVAtN29OaDlJaHB0bUZnUWZvMW05YlNDaGl1MkRaVUtGRk4wcmpPNmMzTDBCeHVrWnMxWDZBaHZRRVFUam1ramwwbDBYRUg0emppWXUxaFFCMzNkNHlFRFp6Qm9TNF9FTUR2Wk01SkpqNUVfYUwwU3Q1ekhSSk9hem42c0o2ZmRGZmlIUmptQQ?oc=5",
+    "urlSlug": null,
+    "title": "Champagne Bollinger gains B Corp recertification under new standards",
+    "summary": "",
+    "publishedAt": "2026-12-04T12:36:49.000Z",
+    "categories": [],
+    "guid": "CBMiwgFBVV95cUxNOG9CeVkxVGNaeGFOTEthcUtEQUwtWXRDZWQtWlFiVGxLQXhPSGtQRWZKWGJoOXdFM1JkSVAtN29OaDlJaHB0bUZnUWZvMW05YlNDaGl1MkRaVUtGRk4wcmpPNmMzTDBCeHVrWnMxWDZBaHZRRVFUam1ramwwbDBYRUg0emppWXUxaFFCMzNkNHlFRFp6Qm9TNF9FTUR2Wk01SkpqNUVfYUwwU3Q1ekhSSk9hem42c0o2ZmRGZmlIUmptQQ",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Fish Farmer",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ1Bibmh3dVhnZlpMZkZRV3pNZXJyV29qRU51ZnItcHdLem9lNENzUHBmemlKaFZQVFA4QlVVNXRRbmgtOUdBbklDM2MxTTA0OGVOTTRQMmhmdnR4SVZwY0psU0hoLXBXaHZvUmZEWWZSRVNqVms3Z3A1NjRqME5uZFdHTWxxQTdsUWZrbFozSGNDZ3pqbHVBZTVJUWZ0OG04Q3Ziag?oc=5",
+    "urlSlug": null,
+    "title": "News - ASC’s Japan awards recognise responsible leaders in aquaculture",
+    "summary": "",
+    "publishedAt": "2026-12-04T12:01:20.000Z",
+    "categories": [],
+    "guid": "CBMipAFBVV95cUxOZ1Bibmh3dVhnZlpMZkZRV3pNZXJyV29qRU51ZnItcHdLem9lNENzUHBmemlKaFZQVFA4QlVVNXRRbmgtOUdBbklDM2MxTTA0OGVOTTRQMmhmdnR4SVZwY0psU0hoLXBXaHZvUmZEWWZSRVNqVms3Z3A1NjRqME5uZFdHTWxxQTdsUWZrbFozSGNDZ3pqbHVBZTVJUWZ0OG04Q3Ziag",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The National Law Review",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGFmUE50dmxhMDdIVzZpcEJkZkpoSk54eEJsSnV2M0FNdlNLWVBrNnhYMHJhcTFVbF9FdC1oNzBNUGVrYzNWcFlNeGo2SlpiSjFpWEpEWkdBeEZYOFplNDE0Qlc2eVkzdUZ2MS1ObXJCaHVZWUJwMTNYc2hqSVFpa2R5a2J3VExiVEFTUmdsamZ0OTRzMWc2QkJjUEhTUFMxbUVIMU53UEYwblpqME1nQ044WG1nUQ?oc=5",
+    "urlSlug": null,
+    "title": "OEKO-TEX Organic Cotton Fabric: 7 Supplier Questions for Babywear",
+    "summary": "",
+    "publishedAt": "2026-12-04T11:44:26.000Z",
+    "categories": [],
+    "guid": "CBMitgFBVV95cUxNWGFmUE50dmxhMDdIVzZpcEJkZkpoSk54eEJsSnV2M0FNdlNLWVBrNnhYMHJhcTFVbF9FdC1oNzBNUGVrYzNWcFlNeGo2SlpiSjFpWEpEWkdBeEZYOFplNDE0Qlc2eVkzdUZ2MS1ObXJCaHVZWUJwMTNYc2hqSVFpa2R5a2J3VExiVEFTUmdsamZ0OTRzMWc2QkJjUEhTUFMxbUVIMU53UEYwblpqME1nQ044WG1nUQ",
+    "searchedLabel": "oeko-tex",
+    "matches": [
+      {
+        "labelId": "oeko-tex",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Oeko-Tex"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Forest Stewardship Council (FSC)",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUEdvT05vSUQ0UGtEMlE3Rm1fM3FPUDdJMWRNaTJMZzB1b3h6dXdfYzl4Z3ZhYW9aVVlzMGdIZ2RTOWpDcjJCNkhZbmp3UnNIWmJnSUJMZ2diTHV6NFlJbVNJSG1KempKM0tUdkI1d1ZYUklIUjBDazVqNS1mQzNKZmlOakc0bVVPUUpxUTl1RXN3cUZ0Ty1WWjQxa0loRFJwbE1ONmd5Uk9LT2ZiZWpjSEtKNjhmaUtH?oc=5",
+    "urlSlug": null,
+    "title": "FSC position on the European Commission EUDR repository of certification schemes",
+    "summary": "",
+    "publishedAt": "2026-12-04T09:40:36.000Z",
+    "categories": [],
+    "guid": "CBMiuAFBVV95cUxPUEdvT05vSUQ0UGtEMlE3Rm1fM3FPUDdJMWRNaTJMZzB1b3h6dXdfYzl4Z3ZhYW9aVVlzMGdIZ2RTOWpDcjJCNkhZbmp3UnNIWmJnSUJMZ2diTHV6NFlJbVNJSG1KempKM0tUdkI1d1ZYUklIUjBDazVqNS1mQzNKZmlOakc0bVVPUUpxUTl1RXN3cUZ0Ty1WWjQxa0loRFJwbE1ONmd5Uk9LT2ZiZWpjSEtKNjhmaUtH",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Romania Insider",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTRDTnRrY05OMFdVNlB1eVNaTHRqV1lITDJuZ1Z0ZkhqTXBSakFMbi1PVXBfMXE5ZElUQVlLdUxaOXIyVEk2Y044a285YXNGaGpRTTAwWG8tVC01MnlTSEliYzJCNmI1T0lwZ3dWX1RybHhWRjktbGFkc2NqSWh2Vkp3d0NQeTYtRmZDMWxfR2lnaVZnNUp3?oc=5",
+    "urlSlug": null,
+    "title": "Cluj Business Campus earns top BREEAM rating after nearly EUR 1 mln in upgrades",
+    "summary": "",
+    "publishedAt": "2026-12-03T10:48:38.000Z",
+    "categories": [],
+    "guid": "CBMilwFBVV95cUxQUTRDTnRrY05OMFdVNlB1eVNaTHRqV1lITDJuZ1Z0ZkhqTXBSakFMbi1PVXBfMXE5ZElUQVlLdUxaOXIyVEk2Y044a285YXNGaGpRTTAwWG8tVC01MnlTSEliYzJCNmI1T0lwZ3dWX1RybHhWRjktbGFkc2NqSWh2Vkp3d0NQeTYtRmZDMWxfR2lnaVZnNUp3",
+    "searchedLabel": "breeam",
+    "matches": [
+      {
+        "labelId": "breeam",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "BREEAM"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Wood Central",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QdFdLUER3Uk5vaUxnX0tIRDJraXVibjJPQUNFUlBrS0JET0xDbF9Bc1QxejBmeVNPQVVyQ3N0TTJzaTEyOGJGYThLR3BjYnJkaTVBSnA2Q1FoaW9zMzU3SzFLUQ?oc=5",
@@ -962,6 +1100,29 @@
       }
     ],
     "fetchedAt": "2026-11-27T16:55:44.570Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Florida Today",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTUhGUTZ5YzZ2M0k2cDNJRnJyODlwQTVSS1hkOXdJUjdIREMtelNheGdNTEtjZGxJOXQ1Y25uaGcxYVlaUXAtdVpDOWVzcGhSdzY0X1RncXhYM3kzakJZaC1FN1pEeVh3bWFQVkFYY0Fld2M5ZGlwUjZwYmx6RmY5OWtJRUUxRHFRc1c2N3pSaHJfVGlvb3JNOURXNkJjc2c1aldfUlJ3Y0xrWVFxaUlyc3VyRHFwdHp4ekxXenJTTWU2TF9qTDM2SkpMQjVLVFFsQkVwZzhiXzJpNThkR1VYdjJiOEJRd28yZGJlZDhKMUtOaS03VkpuUFYwenY0UEZyWWdwQ2FR?oc=5",
+    "urlSlug": null,
+    "title": "Grand Mercure Medan Angkasa Celebrates Inaugural Green Globe Certification with Meaningful Sustainability Achievements",
+    "summary": "",
+    "publishedAt": "2026-11-27T14:40:08.000Z",
+    "categories": [],
+    "guid": "CBMihgJBVV95cUxOTUhGUTZ5YzZ2M0k2cDNJRnJyODlwQTVSS1hkOXdJUjdIREMtelNheGdNTEtjZGxJOXQ1Y25uaGcxYVlaUXAtdVpDOWVzcGhSdzY0X1RncXhYM3kzakJZaC1FN1pEeVh3bWFQVkFYY0Fld2M5ZGlwUjZwYmx6RmY5OWtJRUUxRHFRc1c2N3pSaHJfVGlvb3JNOURXNkJjc2c1aldfUlJ3Y0xrWVFxaUlyc3VyRHFwdHp4ekxXenJTTWU2TF9qTDM2SkpMQjVLVFFsQkVwZzhiXzJpNThkR1VYdjJiOEJRd28yZGJlZDhKMUtOaS03VkpuUFYwenY0UEZyWWdwQ2FR",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-04T15:14:38.748Z"
   },
   {
     "outletId": "google-news",
@@ -9220,166 +9381,5 @@
       }
     ],
     "fetchedAt": "2026-10-22T12:16:19.458Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Intermediary",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnh5RUdXSk9yN3REYnA1LVNIQ05QVmhtT0RTcGJ6TDBZaHhmZnRBUFJpaDZSVktRcTFOUU96NkFoWm9kMnEwWjh6cUZlVVRvbHdzR0w0YjFLc2xmc0V1ZDRKVEVXekR4VW5Kd2hWWHV4WmNBTnJVLU5SYkI5ck03SjBlOVF0R3lyUFhWUnMxRVJ6UU9UallHSEI0QXBkckM1RlVwUUFFcGRDSlh1bTl1dkpBaXB6ODVYTVE?oc=5",
-    "urlSlug": null,
-    "title": "Puma Property Finance partners with BREEAM on enhanced Impact Lending Framework",
-    "summary": "",
-    "publishedAt": "2026-10-21T09:24:44.000Z",
-    "categories": [],
-    "guid": "CBMiugFBVV95cUxOdnh5RUdXSk9yN3REYnA1LVNIQ05QVmhtT0RTcGJ6TDBZaHhmZnRBUFJpaDZSVktRcTFOUU96NkFoWm9kMnEwWjh6cUZlVVRvbHdzR0w0YjFLc2xmc0V1ZDRKVEVXekR4VW5Kd2hWWHV4WmNBTnJVLU5SYkI5ck03SjBlOVF0R3lyUFhWUnMxRVJ6UU9UallHSEI0QXBkckM1RlVwUUFFcGRDSlh1bTl1dkpBaXB6ODVYTVE",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-22T12:16:19.458Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Property Reporter",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmhfVU5iclJuaUFETFR4ZlpOanFZOGNGbmlKTEtmNVRQbGVoRkhValcwY21DVWdnR3BvSzAzQU1lTmdtb2dnMHhzTDhHRmhNV1N3WnFqVmxaT0Z3cTJmXy0zZjVMR18zbmZmTTZURHBjT3M0VUY0SG9qWjkxcXNfOXQ0cXRrQzZ1OXU2cFMxdk5faDg?oc=5",
-    "urlSlug": null,
-    "title": "Puma adds BREEAM to development finance framework",
-    "summary": "",
-    "publishedAt": "2026-10-21T08:47:13.000Z",
-    "categories": [],
-    "guid": "CBMikwFBVV95cUxQMmhfVU5iclJuaUFETFR4ZlpOanFZOGNGbmlKTEtmNVRQbGVoRkhValcwY21DVWdnR3BvSzAzQU1lTmdtb2dnMHhzTDhHRmhNV1N3WnFqVmxaT0Z3cTJmXy0zZjVMR18zbmZmTTZURHBjT3M0VUY0SG9qWjkxcXNfOXQ0cXRrQzZ1OXU2cFMxdk5faDg",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Eastern Herald",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2tQTUJVUVlMSTNKX1NCTlN6WUpKNnJ5MjBoc1pjNmdaWXhiWlpmNHowYkZxSkxEc3NYS19wMEh3c1VvVWZQVkZua1lnSHVVOHY0bzJGN1JqSjhtZmxTdWhlVkd6Y2VBTkItYnZQOXBGZUpwNUZpbGZkeGRtWFQ5Smh1U2hVTnRmQldlYnZaMU50UFlfYU5ka29mNFd2VEYyV3pTT1llZEM3RUNGQktGdlAxRGRBUQ?oc=5",
-    "urlSlug": null,
-    "title": "Baltic RE Group’s property “The Icon” received BREEAM Excellent certification",
-    "summary": "",
-    "publishedAt": "2026-10-21T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMitgFBVV95cUxQR2tQTUJVUVlMSTNKX1NCTlN6WUpKNnJ5MjBoc1pjNmdaWXhiWlpmNHowYkZxSkxEc3NYS19wMEh3c1VvVWZQVkZua1lnSHVVOHY0bzJGN1JqSjhtZmxTdWhlVkd6Y2VBTkItYnZQOXBGZUpwNUZpbGZkeGRtWFQ5Smh1U2hVTnRmQldlYnZaMU50UFlfYU5ka29mNFd2VEYyV3pTT1llZEM3RUNGQktGdlAxRGRBUQ",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-24T11:25:45.503Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "PR Newswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOVFiMU9ETE5VUWxibjFraGc2MG0zLWdvN2ZvZVpnZmlaYXVUdkhCbVFSSmo4ZWxMVEtWYTZ1ckZqTUdCcUhoMk9kdWhhemIwT0J5bzBMNHB6UUtNSjhKU2t4S0ljSGUzMG5Vc21ENWtaVkpZUk1IVF9DNXk5M1N4WTYtQ2w0UzE3ZlNkWFNXdWRMVTBKSGhBZ3dOZHVEMzMxWHBtLTRPVHQ0eVBjUmVJeEYyZGxJSGhWdjVlbFhMVzJGQUZxU1lTRWc4MGdXVGF3eVVNNXkzc25sRERZcnVjaEJxTTY?oc=5",
-    "urlSlug": null,
-    "title": "Residence Earns Rare Distinction: B Corp Certification Across All Nine Companies in Its Network",
-    "summary": "",
-    "publishedAt": "2026-10-21T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMi5AFBVV95cUxPOVFiMU9ETE5VUWxibjFraGc2MG0zLWdvN2ZvZVpnZmlaYXVUdkhCbVFSSmo4ZWxMVEtWYTZ1ckZqTUdCcUhoMk9kdWhhemIwT0J5bzBMNHB6UUtNSjhKU2t4S0ljSGUzMG5Vc21ENWtaVkpZUk1IVF9DNXk5M1N4WTYtQ2w0UzE3ZlNkWFNXdWRMVTBKSGhBZ3dOZHVEMzMxWHBtLTRPVHQ0eVBjUmVJeEYyZGxJSGhWdjVlbFhMVzJGQUZxU1lTRWc4MGdXVGF3eVVNNXkzc25sRERZcnVjaEJxTTY",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-10-31T12:57:44.671Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "openPR.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON0JjUlRNbVBSM3lUWjg1TS02Sk90ek5rYkQyazZNN2xGaUdjZEViT1NPVHAwRklMSWV0ZlRDcWJCaU5jOVdQcVZYVUNWS1pQcDZVZXNnNXZDV2UxY0tnNnVDSWtZSnU4Mjd3dnNPU0ZXYWFEdkNJRUZlUE4taF9aaUdZMUloVVMwUGxWNG80cWFIdw?oc=5",
-    "urlSlug": null,
-    "title": "Textile Recycling Market Is Going to Boom |• Worn Again Technologies • TerraCycle • Recycled Fiber Solutions",
-    "summary": "",
-    "publishedAt": "2026-10-21T06:27:42.000Z",
-    "categories": [],
-    "guid": "CBMikgFBVV95cUxON0JjUlRNbVBSM3lUWjg1TS02Sk90ek5rYkQyazZNN2xGaUdjZEViT1NPVHAwRklMSWV0ZlRDcWJCaU5jOVdQcVZYVUNWS1pQcDZVZXNnNXZDV2UxY0tnNnVDSWtZSnU4Mjd3dnNPU0ZXYWFEdkNJRUZlUE4taF9aaUdZMUloVVMwUGxWNG80cWFIdw",
-    "searchedLabel": "terracycle",
-    "matches": [
-      {
-        "labelId": "terracycle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "TerraCycle"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Tasmanian Country",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmJqQ3VCSzZpUExCOWJoUnhPWE9RSEF5MFktLWdPU0RYY1N6ZHA2QVRiSlhzZFY5OGpwT1p0MEhnbHAyLVhHdFlmUVBCRlgteElURTdSY3lKa3l4enJWTUdHZk9XcWkxTlN6bkxQalc4QkV2a0VmOUEzM3c1b3lwMUFmd0NyX1p3MF9QR2dHV1BleWJHYjJqeVQzZ2wydjhSdGZ6eUdHSENYcm53SklEVDlnOVFhSVNPdDJV?oc=5",
-    "urlSlug": null,
-    "title": "Tasmanian abalone industry gets Marine Stewardship Council certification",
-    "summary": "",
-    "publishedAt": "2026-10-21T02:01:09.000Z",
-    "categories": [],
-    "guid": "CBMiuwFBVV95cUxPRmJqQ3VCSzZpUExCOWJoUnhPWE9RSEF5MFktLWdPU0RYY1N6ZHA2QVRiSlhzZFY5OGpwT1p0MEhnbHAyLVhHdFlmUVBCRlgteElURTdSY3lKa3l4enJWTUdHZk9XcWkxTlN6bkxQalc4QkV2a0VmOUEzM3c1b3lwMUFmd0NyX1p3MF9QR2dHV1BleWJHYjJqeVQzZ2wydjhSdGZ6eUdHSENYcm53SklEVDlnOVFhSVNPdDJV",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Marine Stewardship Council"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "That Eric Alper",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczJ6VVlaZ0E5VE13X1ZkbmlPeTg1UEQ0TUhYVmlZX1hlRHhMOVN1SDJBdEpOR2JKaE5pVjlrZlFhdlVIZkJFaHNXZEpyallqWURnbmY5OEh4cDNMR0FqWlpEMHhBY3l3Y2E3dHFlX3l0YlFUZlV0RHhyYk1TT0k3Z3pFdmN0VjF0eGtmNGFCZUlQZ0QxVU1VRzlVbHVoZUd0NkUtNmEwbkFaVkltUzhmZmsydE5uZXFPRl9qQWItQ1daMFBXS0E?oc=5",
-    "urlSlug": null,
-    "title": "Aaron Tippin and Sam Grow Revive “My Blue Angel” With a Powerful Message About Fentanyl",
-    "summary": "",
-    "publishedAt": "2026-10-20T17:20:49.000Z",
-    "categories": [],
-    "guid": "CBMixgFBVV95cUxQczJ6VVlaZ0E5VE13X1ZkbmlPeTg1UEQ0TUhYVmlZX1hlRHhMOVN1SDJBdEpOR2JKaE5pVjlrZlFhdlVIZkJFaHNXZEpyallqWURnbmY5OEh4cDNMR0FqWlpEMHhBY3l3Y2E3dHFlX3l0YlFUZlV0RHhyYk1TT0k3Z3pFdmN0VjF0eGtmNGFCZUlQZ0QxVU1VRzlVbHVoZUd0NkUtNmEwbkFaVkltUzhmZmsydE5uZXFPRl9qQWItQ1daMFBXS0E",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-21T12:12:15.836Z"
   }
 ]
