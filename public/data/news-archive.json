@@ -277,6 +277,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "Forest Stewardship Council (FSC)",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGcwd1hfZC04UjhWak50NFpSTzNCT3hISTdMTXgtWXZleXVGM3ZxbVZCWm1ZbHdDOTI2alhzX21RQVNCLWhXVlU2clduNXdQV2w1ZkJsY3Q1T2NGVThyemZqeHMyc3FmS2FUeWZGbEFES09kWV9pQXRXYjY0eWEwNHc0OUhyaEtvWlI5RXlBLUl2S1hwMlJhalJ1c2oxY0hmZ1RmV3h5Yw?oc=5",
+    "urlSlug": null,
+    "title": "FSC maintains its association with Domtar following corporate group review",
+    "summary": "",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMipwFBVV95cUxNbGcwd1hfZC04UjhWak50NFpSTzNCT3hISTdMTXgtWXZleXVGM3ZxbVZCWm1ZbHdDOTI2alhzX21RQVNCLWhXVlU2clduNXdQV2w1ZkJsY3Q1T2NGVThyemZqeHMyc3FmS2FUeWZGbEFES09kWV9pQXRXYjY0eWEwNHc0OUhyaEtvWlI5RXlBLUl2S1hwMlJhalJ1c2oxY0hmZ1RmV3h5Yw",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-06T15:54:58.001Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Romania Insider",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTRDTnRrY05OMFdVNlB1eVNaTHRqV1lITDJuZ1Z0ZkhqTXBSakFMbi1PVXBfMXE5ZElUQVlLdUxaOXIyVEk2Y044a285YXNGaGpRTTAwWG8tVC01MnlTSEliYzJCNmI1T0lwZ3dWX1RybHhWRjktbGFkc2NqSWh2Vkp3d0NQeTYtRmZDMWxfR2lnaVZnNUp3?oc=5",
@@ -9355,29 +9378,6 @@
         "tier": "text-substring",
         "where": "title",
         "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-22T12:16:19.458Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Business Journals",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORi1ySVlPdktsSVkxT1NKaGdiTFhlWmlLMDlLUmdxNUVhaW9qRzNuNHBtNE5GWEpQMGxMV05QUVBuSWpMREk1ZUlKYVBBUGdvTzVzQVRxbXlMVE9OVDN1NDFWTFFHanZldVdDNTYtaEtfcmthbGg1ZGl3M0l3YTFLSXJHbFF5VVRiUjJFQTZfQldMekQ2YUxJRVZRV3FxNmJzLW9z?oc=5",
-    "urlSlug": null,
-    "title": "Park Hotels’ Hilton resorts in Hawaii secure LEED Silver certifications",
-    "summary": "",
-    "publishedAt": "2026-10-22T07:08:00.000Z",
-    "categories": [],
-    "guid": "CBMiowFBVV95cUxORi1ySVlPdktsSVkxT1NKaGdiTFhlWmlLMDlLUmdxNUVhaW9qRzNuNHBtNE5GWEpQMGxMV05QUVBuSWpMREk1ZUlKYVBBUGdvTzVzQVRxbXlMVE9OVDN1NDFWTFFHanZldVdDNTYtaEtfcmthbGg1ZGl3M0l3YTFLSXJHbFF5VVRiUjJFQTZfQldMekQ2YUxJRVZRV3FxNmJzLW9z",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
       }
     ],
     "fetchedAt": "2026-10-22T12:16:19.458Z"
