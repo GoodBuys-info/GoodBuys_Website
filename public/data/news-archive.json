@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Forest Stewardship Council (FSC)",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3pJUWJvVHozZmpMdWxLbW9RX1VQamJlMDI1aHhySk8yendhMnUzWktDZVY4YmhiZlZuU0x6eExjaldsSnR0MXAzUEh5OXhDTTR2a2lfV3BtUjZLZDgydmg0aGJXd1pCUXRfZ2daODJUZ3VONkZIYjctU0NWVWd1QTJYbkRPWlUyY18wZWRtZFp3TTBZ?oc=5",
+    "urlSlug": null,
+    "title": "FSC Italy celebrates its 25th anniversary in Florence",
+    "summary": "",
+    "publishedAt": "2026-12-07T17:26:58.000Z",
+    "categories": [],
+    "guid": "CBMilAFBVV95cUxPM3pJUWJvVHozZmpMdWxLbW9RX1VQamJlMDI1aHhySk8yendhMnUzWktDZVY4YmhiZlZuU0x6eExjaldsSnR0MXAzUEh5OXhDTTR2a2lfV3BtUjZLZDgydmg0aGJXd1pCUXRfZ2daODJUZ3VONkZIYjctU0NWVWd1QTJYbkRPWlUyY18wZWRtZFp3TTBZ",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "WebWire",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96RU04RS0zRkVHemRlZWtCV0xGOEY4N1dkNVIxR203T1RKdVdnM283U1JvQjluOHZ2Sjg2VDd0dXFwUHhST2ZNbEdZdlBYTzJ6TEctYkNmNXd6UlVMeEN3dA?oc=5",
+    "urlSlug": null,
+    "title": "Rainforest Alliance Ranks First Among Coffee Sustainability Standards",
+    "summary": "",
+    "publishedAt": "2026-12-07T16:46:16.000Z",
+    "categories": [],
+    "guid": "CBMiYEFVX3lxTE96RU04RS0zRkVHemRlZWtCV0xGOEY4N1dkNVIxR203T1RKdVdnM283U1JvQjluOHZ2Sjg2VDd0dXFwUHhST2ZNbEdZdlBYTzJ6TEctYkNmNXd6UlVMeEN3dA",
+    "searchedLabel": "rainforest-alliance",
+    "matches": [
+      {
+        "labelId": "rainforest-alliance",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Rainforest Alliance"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "sustainablebrands",
+    "outletName": "Sustainable Brands",
+    "url": "https://sustainablebrands.com/read/the-ethical-sourcing-program-that-began-with-a-quality-complaint",
+    "urlSlug": "the-ethical-sourcing-program-that-began-with-a-quality-complaint",
+    "title": "The Ethical Sourcing Program That Began With a Quality Complaint",
+    "summary": "Most people don't realize that the price of the coffee in their cup is set on commodity exchanges, by traders who will never see a coffee farm. In 2002, those prices hit a 30-year low, having fallen nearly 70% since 1997. Some farmers were paid as little as 24 cents a pound for green coffee, while the large roasters selling it on to consumers kept healthy margins. Many growers were losing money on every bean. When I joined Starbucks in 2003 as Senior Vice President of Corporate Responsibility, that gap had become a public issue. Anti-poverty organizations such as Oxfam and young consumers were protesting around the world, and every major roaster was under pressure to explain its supply chain and buy more Fair Trade certified coffee. Starbucks responded, and became the largest purchaser of Fair Trade coffee in North America. That created a problem that's rarely mentioned: the company's coffee buyers needed the highest-quality beans, and the Fair Trade coffee available didn't always meet that bar. The response to that tension became C.A.F.E. Practices , which launched in 2004. Looking back, five lessons from building it still apply to any company setting standards for its suppliers. 1. Start from the business problem We didn't design C.A.F.E. Practices as a separate ethics program. We designed it to answer two questions at once: was the coffee good enough, and was it grown and traded fairly. Farms were assessed against economic, social and environmental criteria, from transparent payments that reached farmers to working conditions and the protection of water and forests. Quality was a prerequisite. Suppliers who met the standard earned long-term contracts. Because the program solved a real buying problem, the people responsible for buying coffee had a reason to support it. A standard that only answers outside critics is easy to cut when budgets tighten. One that also secures the supply the business depends on is much harder to set aside. 2. Let local partners lead where they know more We built the program with Conservation International, which helped design it and find partners on the ground. Independent verifiers, approved and overseen by SCS Global Services, carried out the audits, so suppliers weren't judged by the company buying from them. Conservation International wasn't strong everywhere, though. In East Africa we partnered with the African Wildlife Foundation, and had to bring its team up to speed on coffee and on Starbucks. Their priority was very different from ours: stopping the shooting of elephants that crossed coffee farms on their annual migration routes. Why farmers had planted coffee along those routes is a question I'm still not sure anyone can answer. The experience stayed with me. Local NGOs and community groups usually understand conditions on the ground far better than managers in a company's U.S. or European headquarters. Funding their work is often a better investment than relying on corporate knowledge alone. 3. Design for the suppliers you actually have Coffee is grown very differently around the world. Guatemala and Costa Rica have large plantations. In East Africa, most coffee comes from smallholders. Indonesia and Papua New Guinea have farm structures of their own. We quickly learned that smallholders and plantations needed different criteria, a question that still runs through debates about the changing role of sustainability standards . The hardest conversations were often with our best suppliers. Many Latin American farms had sold excellent coffee to Starbucks for years through a smooth buying process. Now we were asking them to meet new standards and open their operations to inspection, though they had never given us a reason to doubt them. Persuading them took time and patience. 4. Make the investment case in your buyers' terms Throughout, I kept the program anchored in what every coffee buyer cared about most: quality. That focus led to the creation of Farmer Support Centers, where agronomists help growers improve their crops. On paper, paying to train suppliers can look like philanthropy. It looks very different once you factor in the growing need for better-quality beans and more reliable volume forecasts. Framed that way, the investment made sense to the people who had to approve it. 5. Treat procurement as your partner The program has changed a great deal since I left Starbucks, so I'll leave its current workings to others. But the experience shaped how I think any company should approach supplier standards. Sustainability managers need to stop acting as corporate police and start working as strategic enablers. Procurement teams live by deadlines, budgets, costs, quality and supplier relationships. A standalone checklist lands on them as extra paperwork. If I were starting a program today, I'd begin with category risk mapping and shared performance indicators: evaluation frameworks built together with procurement and tied to measures they already use, such as total cost of ownership and risk. Before launching anything, learn your company's supply chain in detail, and learn to speak procurement's language. Above all, put a dollar value on your results. Buyers understand dollars far better than they understand the language of social equity. What it adds up to Twenty years on, the lesson I return to most is that supplier standards last when they're built into how a company buys, rather than added on top of it. For C.A.F.E. Practices that meant tying farmer welfare to the quality and reliability of supply. For other companies, the connection will look different, but finding it is the first job of anyone leading this work.",
+    "publishedAt": "2026-12-07T13:00:00.000Z",
+    "categories": [],
+    "guid": "https://sustainablebrands.com/read/the-ethical-sourcing-program-that-began-with-a-quality-complaint",
+    "sourceName": "Supply Chain at Sustainable Brands",
+    "sourceUrl": "https://sustainablebrands.com/rss",
+    "matches": [
+      {
+        "labelId": "fair-trade",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "summary",
+        "matchedText": "Fair Trade Certified"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Wisevoter",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVZTUng3aWZSQ2ZYVG5XVUxPX0ZnS0loWl9GTHJqUkE0TjlTZ19ROFJhWGJiQ3JKaVhfOFVmODZ4YnVaQms4d19iRmVkUWNjZHhwajBGbmJvYldiaGMtR2dDVy00Qnh0YmNSMzBaX3hoaEM4UVhvUER3bk0yR1NiNA?oc=5",
+    "urlSlug": null,
+    "title": "Record 33,000 Tons of Traceable BCI Cotton Sourced",
+    "summary": "",
+    "publishedAt": "2026-12-07T11:38:00.000Z",
+    "categories": [],
+    "guid": "CBMigAFBVV95cUxNMVZTUng3aWZSQ2ZYVG5XVUxPX0ZnS0loWl9GTHJqUkE0TjlTZ19ROFJhWGJiQ3JKaVhfOFVmODZ4YnVaQms4d19iRmVkUWNjZHhwajBGbmJvYldiaGMtR2dDVy00Qnh0YmNSMzBaX3hoaEM4UVhvUER3bk0yR1NiNA",
+    "searchedLabel": "better-cotton",
+    "matches": [
+      {
+        "labelId": "better-cotton",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "BCI"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "novanews.co.za",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNG9sLXZRbnM0WlJqd1o3RVZWMTgyc3g3dV96ZWdIWEZKLVNpR0lVVExBWjRQY1hPUEhMZjJ4VDRTckZsMUFxdVBMSWdFQWF1bEVXVWRPeFRkVFV3alh2QXBiRmN6V05uSFBRZkpwQ2pKY1VFdFhPaURsX2JwUm0zTXFhcWZZeXB0Q0tuOWdwS1QzUmZiaTVYTmpzOVJ2VDRxZDZsQm9uYTA?oc=5",
+    "urlSlug": null,
+    "title": "Green Key certification for boutique retreat in Helderberg",
+    "summary": "",
+    "publishedAt": "2026-12-07T09:54:40.000Z",
+    "categories": [],
+    "guid": "CBMiqAFBVV95cUxNNG9sLXZRbnM0WlJqd1o3RVZWMTgyc3g3dV96ZWdIWEZKLVNpR0lVVExBWjRQY1hPUEhMZjJ4VDRTckZsMUFxdVBMSWdFQWF1bEVXVWRPeFRkVFV3alh2QXBiRmN6V05uSFBRZkpwQ2pKY1VFdFhPaURsX2JwUm0zTXFhcWZZeXB0Q0tuOWdwS1QzUmZiaTVYTmpzOVJ2VDRxZDZsQm9uYTA",
+    "searchedLabel": "green-key",
+    "matches": [
+      {
+        "labelId": "green-key",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Key"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Jalopnik",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZjdTUElCMW1DYzF6c040emk3Umt0TjFvS3IyZi1rY2VvdTNNME5zcTZ2Zld1M3Vjb2JhRnNTZkU4Mk1wSUJoMUVtbnkyX3RKZGVlc25aMFlGVDZ3VWptQnY1RVluOGd0cm43SkF1TWIwdDM5azBBa3RZZDZ0Yld1aEFCMlI3bWZXZ0tZc21NX3NEckZCMkE?oc=5",
+    "urlSlug": null,
+    "title": "Here's How Quickly The Navy's Blue Angel F/A-18s Can Be Made Combat Ready",
+    "summary": "",
+    "publishedAt": "2026-12-06T17:25:00.000Z",
+    "categories": [],
+    "guid": "CBMilgFBVV95cUxOZjdTUElCMW1DYzF6c040emk3Umt0TjFvS3IyZi1rY2VvdTNNME5zcTZ2Zld1M3Vjb2JhRnNTZkU4Mk1wSUJoMUVtbnkyX3RKZGVlc25aMFlGVDZ3VWptQnY1RVluOGd0cm43SkF1TWIwdDM5azBBa3RZZDZ0Yld1aEFCMlI3bWZXZ0tZc21NX3NEckZCMkE",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Wood Central",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XVDJvcGFiQzhEUzVPV1lNNkZZcEVHYWtpb0ttQXU1U3Rqa1QzYXhEOXNweE9TUkgzNVNKLWNfYWFnREtWaURtblZUdDduamF1MEpLUHF5dmY4Z3U5Z3diWk5YT20?oc=5",
@@ -274,6 +412,29 @@
       }
     ],
     "fetchedAt": "2026-12-04T15:14:38.748Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "EIN News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSmlRRGU0TngzaHVsXzVER1lfUzdHSV9CZXdFbmlBV2NaVWxWMGxDaXhJdzlhZXpTc0d0ZkVKTUtYd05RaWg5V0pSODdwRUVOLVNHSFRldGs0WVZKWnFCeTZVMFctcENwa0lrWDBHeTVLWXJzOXJOVEY4LVRwZXhuT0FCVDRrMnJZa3BxYmlVX1BfcWoyOUE4YThSUUU1QTV3Q2l2ZHZLb3NIMWxmRHJjODMwWkVSdzJvSVBoeGhmWTJmNEpGT1pBSnk1SC1ZWmRFeW9kcE00bVlkMGYxREk2OTRYeTRnOVFN?oc=5",
+    "urlSlug": null,
+    "title": "OEKO-TEX Organic Cotton Fabric: 7 Supplier Questions for Babywear - From Xiaonizi | China Best Cotton Fabric Factory",
+    "summary": "",
+    "publishedAt": "2026-12-04T09:33:00.000Z",
+    "categories": [],
+    "guid": "CBMi6AFBVV95cUxOSmlRRGU0TngzaHVsXzVER1lfUzdHSV9CZXdFbmlBV2NaVWxWMGxDaXhJdzlhZXpTc0d0ZkVKTUtYd05RaWg5V0pSODdwRUVOLVNHSFRldGs0WVZKWnFCeTZVMFctcENwa0lrWDBHeTVLWXJzOXJOVEY4LVRwZXhuT0FCVDRrMnJZa3BxYmlVX1BfcWoyOUE4YThSUUU1QTV3Q2l2ZHZLb3NIMWxmRHJjODMwWkVSdzJvSVBoeGhmWTJmNEpGT1pBSnk1SC1ZWmRFeW9kcE00bVlkMGYxREk2OTRYeTRnOVFN",
+    "searchedLabel": "oeko-tex",
+    "matches": [
+      {
+        "labelId": "oeko-tex",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Oeko-Tex"
+      }
+    ],
+    "fetchedAt": "2026-12-07T20:03:53.144Z"
   },
   {
     "outletId": "google-news",
@@ -9220,166 +9381,5 @@
       }
     ],
     "fetchedAt": "2026-10-26T13:27:44.944Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Supermarket News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ19hdGk5cG9JUFZIenlheGJTdnpWa1lwNXNhVnRuMlpxMFVKYUQ5aGdjYWVlY1E1MXBORW1ZMWlFOGZ6TFNSNVhabTBEcTZJMWptai1RZWREbVhQRVFHcXlfNGhRdV9aZDVfWFBlNjZoRzFaLWtSN1ctQ3ZBR3JyczA2cDY2Nl84M2xpLUFBWHdiWk8tTWxjMW5OQQ?oc=5",
-    "urlSlug": null,
-    "title": "Unique FOS ID & Certification Labels From Friend of the Sea",
-    "summary": "",
-    "publishedAt": "2026-10-22T22:18:41.000Z",
-    "categories": [],
-    "guid": "CBMimwFBVV95cUxQZ19hdGk5cG9JUFZIenlheGJTdnpWa1lwNXNhVnRuMlpxMFVKYUQ5aGdjYWVlY1E1MXBORW1ZMWlFOGZ6TFNSNVhabTBEcTZJMWptai1RZWREbVhQRVFHcXlfNGhRdV9aZDVfWFBlNjZoRzFaLWtSN1ctQ3ZBR3JyczA2cDY2Nl84M2xpLUFBWHdiWk8tTWxjMW5OQQ",
-    "searchedLabel": "friend-of-the-sea",
-    "matches": [
-      {
-        "labelId": "friend-of-the-sea",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Friend of the Sea"
-      }
-    ],
-    "fetchedAt": "2026-10-23T11:57:04.879Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Packer",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkdLRkh3Q1plZFllLURTT2pYMUhmSmZKT3lLUFF0bzIzbE1tSGlBdVRaZE1YTjVkUC1hcUhwMURGNFBtNWd0ZnE2TUJpcG9seFJvTmk2V3ZyQVJYaG13Y1lvMUpVRmgzNDNPTEpwck00eThueHViM0tYZm56TkI5RUNEamJxbzExdzNaaHNmTTAyYXpMWDUxcVpHY3hhc0pvM3N3azV1bWl3cHpEbjlwbXJ3?oc=5",
-    "urlSlug": null,
-    "title": "FairFruit Sets 2035 Target to Expand Fair Trade Certified Produce in Guatemala and Peru",
-    "summary": "",
-    "publishedAt": "2026-10-22T20:11:00.000Z",
-    "categories": [],
-    "guid": "CBMisgFBVV95cUxPYkdLRkh3Q1plZFllLURTT2pYMUhmSmZKT3lLUFF0bzIzbE1tSGlBdVRaZE1YTjVkUC1hcUhwMURGNFBtNWd0ZnE2TUJpcG9seFJvTmk2V3ZyQVJYaG13Y1lvMUpVRmgzNDNPTEpwck00eThueHViM0tYZm56TkI5RUNEamJxbzExdzNaaHNmTTAyYXpMWDUxcVpHY3hhc0pvM3N3azV1bWl3cHpEbjlwbXJ3",
-    "searchedLabel": "fair-trade",
-    "matches": [
-      {
-        "labelId": "fair-trade",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Fair Trade Certified"
-      }
-    ],
-    "fetchedAt": "2026-10-23T11:57:04.879Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Business Biscuit",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTkM0R1JtRWlOaTh3ZWVnVndqcFZTMzgxMDhiWWxWU1RTMUE1aGFVRF84czF2RGl4bDhYRlRqRGltQ3B2RGpRbEZqOVpFOS1TNXBfelFZR1hFZHVsZTJZRkwzakhhZGwybUZKa0E2NzBnbFBDMmFKaGxIZVh6LW9KdXdSVGx4WlFvUFZzYUl1SGpiWXhUeE93MFhnd3ZFU2txZVE0RnhaMlNMeGk0UDNQX3dFeWNCbVQ4X3EwMm01cWRRLUJKMXB0cUR0WQ?oc=5",
-    "urlSlug": null,
-    "title": "Triodos Bank secures B Corp recertification under new stricter rules",
-    "summary": "",
-    "publishedAt": "2026-10-22T19:41:46.000Z",
-    "categories": [],
-    "guid": "CBMiywFBVV95cUxNTkM0R1JtRWlOaTh3ZWVnVndqcFZTMzgxMDhiWWxWU1RTMUE1aGFVRF84czF2RGl4bDhYRlRqRGltQ3B2RGpRbEZqOVpFOS1TNXBfelFZR1hFZHVsZTJZRkwzakhhZGwybUZKa0E2NzBnbFBDMmFKaGxIZVh6LW9KdXdSVGx4WlFvUFZzYUl1SGpiWXhUeE93MFhnd3ZFU2txZVE0RnhaMlNMeGk0UDNQX3dFeWNCbVQ4X3EwMm01cWRRLUJKMXB0cUR0WQ",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-23T11:57:04.879Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forest Stewardship Council",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KUjJkT2xZZ3dOdWJFOEFfQ2pXakNSV2xyMVlldTRKdUhyZE9YTWYtSXhCSjY0Z3dEcHJKZGJIM2RJcU9Xd1E?oc=5",
-    "urlSlug": null,
-    "title": "FSC at COP31",
-    "summary": "",
-    "publishedAt": "2026-10-22T16:24:38.000Z",
-    "categories": [],
-    "guid": "CBMiRkFVX3lxTE1KUjJkT2xZZ3dOdWJFOEFfQ2pXakNSV2xyMVlldTRKdUhyZE9YTWYtSXhCSjY0Z3dEcHJKZGJIM2RJcU9Xd1E",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-10-23T11:57:04.879Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "FF News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzVMRVpJdU5NR2l6VVg5VWthY3I1a1dfMnFQcm01NDZKWm5Fc21TTEhGUXE3ZkxUZExNWFp6cElidU9UYnJQZXZzbWxFYy1pOVVSd1FJMzhibHlmbDMwa1hIR0kwd0VONEpzVTNzWnlaaHl1TmtPb0h2WHNzNkJJekFOZkdhZnktaUpnVmkxOTZOcmpGV2FoWVBtdlJfbXdDZUJwVl9oa0I?oc=5",
-    "urlSlug": null,
-    "title": "Triodos Bank Leads Financial Sector with B Corp Recertification Under Stricter New Standards",
-    "summary": "",
-    "publishedAt": "2026-10-22T16:21:11.000Z",
-    "categories": [],
-    "guid": "CBMiqAFBVV95cUxObzVMRVpJdU5NR2l6VVg5VWthY3I1a1dfMnFQcm01NDZKWm5Fc21TTEhGUXE3ZkxUZExNWFp6cElidU9UYnJQZXZzbWxFYy1pOVVSd1FJMzhibHlmbDMwa1hIR0kwd0VONEpzVTNzWnlaaHl1TmtPb0h2WHNzNkJJekFOZkdhZnktaUpnVmkxOTZOcmpGV2FoWVBtdlJfbXdDZUJwVl9oa0I",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-23T11:57:04.879Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Woodstock Independent",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUzhTZWVkVEpUOW43U1VTamF2TFZ0cldPanhnY3puYVQ0ei1EdktSZkhaMlcyclhpZU80UWZqMlM3Vzd2TmNFam1mQ1ozNU1xRTJQTXFaRlhHVjJBY3JNQWhod2lyZ0JpR2VzQUZKYUVqMjNiR1RiTkVkRS05bEFnNU8talRqc3FDUDNIVDdiZU1zR3ptdnc0cUtCbktNS2lfOUJVWVBzRVlhSk9vV2I2d2hjaHpLSHVIRWRB?oc=5",
-    "urlSlug": null,
-    "title": "Find the only Certified Naturally Grown Christmas trees in the Midwest",
-    "summary": "",
-    "publishedAt": "2026-10-22T14:28:25.000Z",
-    "categories": [],
-    "guid": "CBMiuwFBVV95cUxPUzhTZWVkVEpUOW43U1VTamF2TFZ0cldPanhnY3puYVQ0ei1EdktSZkhaMlcyclhpZU80UWZqMlM3Vzd2TmNFam1mQ1ozNU1xRTJQTXFaRlhHVjJBY3JNQWhod2lyZ0JpR2VzQUZKYUVqMjNiR1RiTkVkRS05bEFnNU8talRqc3FDUDNIVDdiZU1zR3ptdnc0cUtCbktNS2lfOUJVWVBzRVlhSk9vV2I2d2hjaHpLSHVIRWRB",
-    "searchedLabel": "certified-naturally-grown",
-    "matches": [
-      {
-        "labelId": "certified-naturally-grown",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Certified Naturally Grown"
-      }
-    ],
-    "fetchedAt": "2026-10-23T11:57:04.879Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Business Cornwall",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNenB1RWZsMm5fYjUzbVFsbF95eFlHdHYxN2RxMmpvLWp1eFZMWTMxU3NZdWZ1NF9HNF9rVkZJWFROOGt4b25XVVJwdTBEXzRSZ25qR0hnajcwXzBtdWxQWkE0dUI2YTFUQnI4Q0gyOEFYTHhhSjFROTVCc2o1LWROY1RZaU5rNUN3S1BRUjVhbW5vT3l4aUF2VDRQbUdsNzZNMUhwZC0tLVo5NHJoRGprTzRxZ3d1aE4wZ25KQzl1eTlLQXIzUlpR?oc=5",
-    "urlSlug": null,
-    "title": "Holiday business becomes a B Corp",
-    "summary": "",
-    "publishedAt": "2026-10-22T09:29:45.000Z",
-    "categories": [],
-    "guid": "CBMixwFBVV95cUxNenB1RWZsMm5fYjUzbVFsbF95eFlHdHYxN2RxMmpvLWp1eFZMWTMxU3NZdWZ1NF9HNF9rVkZJWFROOGt4b25XVVJwdTBEXzRSZ25qR0hnajcwXzBtdWxQWkE0dUI2YTFUQnI4Q0gyOEFYTHhhSjFROTVCc2o1LWROY1RZaU5rNUN3S1BRUjVhbW5vT3l4aUF2VDRQbUdsNzZNMUhwZC0tLVo5NHJoRGprTzRxZ3d1aE4wZ25KQzl1eTlLQXIzUlpR",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-22T12:16:19.458Z"
   }
 ]
