@@ -1,6 +1,98 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "ODISHA RAY",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOamZOUmhiMkUtY1J5SjRKSGUtTTRpNVppV25zTTRjZUhyRk5ocjl0QUdoS2MzRm5paVN2SUFHUHZIRnZSMmFSYzZvTXR4OUVvenZWZlpWZmNmOFlwU2ZSRzkwWm10Xy1XNEdLdGVQQndzQzQ5SXRLQWNBaV9DTlBJTQ?oc=5",
+    "urlSlug": null,
+    "title": "Milind Soman steals the show at Puri Blue Flag Beach",
+    "summary": "",
+    "publishedAt": "2026-12-12T13:58:00.000Z",
+    "categories": [],
+    "guid": "CBMigAFBVV95cUxOamZOUmhiMkUtY1J5SjRKSGUtTTRpNVppV25zTTRjZUhyRk5ocjl0QUdoS2MzRm5paVN2SUFHUHZIRnZSMmFSYzZvTXR4OUVvenZWZlpWZmNmOFlwU2ZSRzkwWm10Xy1XNEdLdGVQQndzQzQ5SXRLQWNBaV9DTlBJTQ",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "BusinessTech",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWNlUThweWxZaERVcEhPR3Z5TGhNaU5wWjljMm9Bb21Qd1Q4YldiMmZuVnFOcGI1blNKR2ZSRDJ3UDZoYloyT0h5RHpla2hwNzFUSlJaTzVLWTluTjdKSmJWREtZTzB0NGItRkY0eXppSXRFTHFpdWJhQXJPOGVMeDFXdnhFRnNzeWt4bGwyUFN3Sjh3X25nYzhSRm5HRmxhaEtMSmRpT2QyZw?oc=5",
+    "urlSlug": null,
+    "title": "Here are all of South Africa’s Blue Flag beaches for 2026",
+    "summary": "",
+    "publishedAt": "2026-12-12T09:04:31.000Z",
+    "categories": [],
+    "guid": "CBMiqgFBVV95cUxPLWNlUThweWxZaERVcEhPR3Z5TGhNaU5wWjljMm9Bb21Qd1Q4YldiMmZuVnFOcGI1blNKR2ZSRDJ3UDZoYloyT0h5RHpla2hwNzFUSlJaTzVLWTluTjdKSmJWREtZTzB0NGItRkY0eXppSXRFTHFpdWJhQXJPOGVMeDFXdnhFRnNzeWt4bGwyUFN3Sjh3X25nYzhSRm5HRmxhaEtMSmRpT2QyZw",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Indian EYE",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1JIS0pjdEFfNFE3UFVmdUZnVjJzdzVDNGNRbUVOek9JcXhGbG5sN0ZrRTFiRmRqaV94cXFWSzdiVW55ZUVhMC0ybnYxSzJQZzJQYmx3TjA4bXFYREFmXzFCWnZrc3otckl1VmhiUUh2TFNOa1hYQVhIOUlBeE0zc1RKT1NzUWtkbFJ5dXNvN3pEWVZHemo0ZUszSFRHMm10M0FvdW1GVUY0ZEpLQmRkUFNrdFcyWmxiRFMxVzE5UWpNVGhuMGYwSDQ4RFd2WHgxQ0Q4OEhsVGVoYS0wYU1YdGVHT2RVbEVUUnkzNV9GdTZDSW1GdVRXdDdpRkFoQ28?oc=5",
+    "urlSlug": null,
+    "title": "Over 4,000 runners throng Blue Flag Beach for bib collection as excitement peaks for India’s first-ever road-plus-sand marathon in Puri",
+    "summary": "",
+    "publishedAt": "2026-12-12T04:09:05.000Z",
+    "categories": [],
+    "guid": "CBMi_wFBVV95cUxOZ1JIS0pjdEFfNFE3UFVmdUZnVjJzdzVDNGNRbUVOek9JcXhGbG5sN0ZrRTFiRmRqaV94cXFWSzdiVW55ZUVhMC0ybnYxSzJQZzJQYmx3TjA4bXFYREFmXzFCWnZrc3otckl1VmhiUUh2TFNOa1hYQVhIOUlBeE0zc1RKT1NzUWtkbFJ5dXNvN3pEWVZHemo0ZUszSFRHMm10M0FvdW1GVUY0ZEpLQmRkUFNrdFcyWmxiRFMxVzE5UWpNVGhuMGYwSDQ4RFd2WHgxQ0Q4OEhsVGVoYS0wYU1YdGVHT2RVbEVUUnkzNV9GdTZDSW1GdVRXdDdpRkFoQ28",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "OrissaPOST",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmFxUzV1RUZVT1plaElTRi1iUlNmUXNxQTQycGVrQlZ3LW90eGRSbHkwZ01MaDhfR2xHR3hVeXJicUZDcjhxWDdsdkZlWktqYmc5LWRrWERLMkdRR2Q3cHhsRXY4VmVjVVJpaTU1UlRWbHlZVEZveG1ORm9OeVlKUktiYmR4bzJiUkgtS3ZCaGxETEtUd25TRHBTaGxyTXZmV3FJczduWGfSAagBQVVfeXFMT25hcVM1dUVGVU9aZWhJU0YtYlJTZlFzcUE0MnBla0JWdy1vdHhkUmx5MGdNTGg4X0dsR0d4VXlyYnFGQ3I4cVg3bHZGZVpLamJnOS1ka1hESzJHUUdkN3B4bEV2OFZlY1VSaWk1NVJUVmx5WVRGb3htTkZvTnlZSlJLYmJkeG8yYlJILUt2QmhsRExLVHduU0RwU2hsck12ZldxSXM3blhn?oc=5",
+    "urlSlug": null,
+    "title": "Sambit Patra inaugurates three-day Puri Marathon Fest-2026 at Blue Flag Beach",
+    "summary": "",
+    "publishedAt": "2026-12-11T16:56:10.000Z",
+    "categories": [],
+    "guid": "CBMiqAFBVV95cUxPbmFxUzV1RUZVT1plaElTRi1iUlNmUXNxQTQycGVrQlZ3LW90eGRSbHkwZ01MaDhfR2xHR3hVeXJicUZDcjhxWDdsdkZlWktqYmc5LWRrWERLMkdRR2Q3cHhsRXY4VmVjVVJpaTU1UlRWbHlZVEZveG1ORm9OeVlKUktiYmR4bzJiUkgtS3ZCaGxETEtUd25TRHBTaGxyTXZmV3FJczduWGfSAagBQVVfeXFMT25hcVM1dUVGVU9aZWhJU0YtYlJTZlFzcUE0MnBla0JWdy1vdHhkUmx5MGdNTGg4X0dsR0d4VXlyYnFGQ3I4cVg3bHZGZVpLamJnOS1ka1hESzJHUUdkN3B4bEV2OFZlY1VSaWk1NVJUVmx5WVRGb3htTkZvTnlZSlJLYmJkeG8yYlJILUt2QmhsRExLVHduU0RwU2hsck12ZldxSXM3blhn",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "OrissaPOST",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmFxUzV1RUZVT1plaElTRi1iUlNmUXNxQTQycGVrQlZ3LW90eGRSbHkwZ01MaDhfR2xHR3hVeXJicUZDcjhxWDdsdkZlWktqYmc5LWRrWERLMkdRR2Q3cHhsRXY4VmVjVVJpaTU1UlRWbHlZVEZveG1ORm9OeVlKUktiYmR4bzJiUkgtS3ZCaGxETEtUd25TRHBTaGxyTXZmV3FJczduWGfSAa4BQVVfeXFMTkFNd2g2NzM1cE0wS2hEdENvX2tQRXZvaklyRlVLMV84dFNQc3BPMXJ0ZnBYNnNnVVpwMlg5Ty1WUHdkNkJQajVrTXZmWmVIWjZUUFVadzZHbHplX3pXclpOeGZWZnJrME01REdmbmNsbkVmOUxRR0lWOVNoc3JpVXFKOG9QTUpGNEhXSURPbm9iZGVxZXhmdWVJdEZRZ2RVQ0ctcmVfREV2VlkySm1R?oc=5",
@@ -139,6 +231,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "ODISHA RAY",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTl5N1pxSUo0QWtQZUhKUFpOeGZVYTRYT0tyaWVBUlRJbTZjcXVNLXpqcWx3cWRHVkYxTHVVRGZHZVZNMmZ2RWlxSmNZSUd3X3pIQm9jTFVZYXpBek12SmJfZkZqTWZhUURlNU9UOGY1eGhYSU5UYTg1NXZyZ1diRlVrU1hHWVZWaHp2TnlVSnBqUmNYLS1sX3Jn?oc=5",
+    "urlSlug": null,
+    "title": "Puri Marathon Fest 2026 kicks off to a vibrant start at Blue Flag Beach",
+    "summary": "",
+    "publishedAt": "2026-12-11T13:32:16.000Z",
+    "categories": [],
+    "guid": "CBMimgFBVV95cUxNYTl5N1pxSUo0QWtQZUhKUFpOeGZVYTRYT0tyaWVBUlRJbTZjcXVNLXpqcWx3cWRHVkYxTHVVRGZHZVZNMmZ2RWlxSmNZSUd3X3pIQm9jTFVZYXpBek12SmJfZkZqTWZhUURlNU9UOGY1eGhYSU5UYTg1NXZyZ1diRlVrU1hHWVZWaHp2TnlVSnBqUmNYLS1sX3Jn",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "TAPinto",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnAxN05iU09uYXBSdkZJTFJqODRKMDlianBXVnRMdzBfZzFPclBZczlMb1AxMWZFSmg5RllhbHAwdUdKcmktWDlwZ25CMjRhSTIxLU1MT0MzNVNTYWVjVmF3NlRRMmdFZzZHdXh1aWJCajFiMjVRY1haY3RGWUhTMk9hdEdOeWE3bU45enpvMU53OFJJLWl1RXhyQkhZNHh0S3FFSThwOXU0bUVySFYwYTZpSVE2ekxtS1AxVE5EOA?oc=5",
@@ -159,6 +274,29 @@
       }
     ],
     "fetchedAt": "2026-12-11T23:50:53.646Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "TAPinto",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUdzYk1hQ1JES00yUWFXS2JYbDExYlUxQTZ0Qi1FLVpvRlgyei1SRnk5YWt5b2VNNldKS0NGNFozaDJoODZkR1FOd3JsZndTT1JGeUtWYTRjdkNJdmRGeTQ3VE1GckczY1NFcnU4a3ZaZXpjaTdfSVlDVjgwdlU4d1U5cUJLWXVCZWJoWjcwTXFzY3hBVmZSMldJTUpkY0lJQUlWOUx5ckQ2dVE2dzhTZk41NE9KcjZrQWxwT29TN3RhQ05UNXhIX05ROWxpa1h5MGgw?oc=5",
+    "urlSlug": null,
+    "title": "New TerraCycle Collection Bins Aim to Cut Cigarette Litter in Kenilworth",
+    "summary": "",
+    "publishedAt": "2026-12-11T12:16:56.000Z",
+    "categories": [],
+    "guid": "CBMi0wFBVV95cUxPSUdzYk1hQ1JES00yUWFXS2JYbDExYlUxQTZ0Qi1FLVpvRlgyei1SRnk5YWt5b2VNNldKS0NGNFozaDJoODZkR1FOd3JsZndTT1JGeUtWYTRjdkNJdmRGeTQ3VE1GckczY1NFcnU4a3ZaZXpjaTdfSVlDVjgwdlU4d1U5cUJLWXVCZWJoWjcwTXFzY3hBVmZSMldJTUpkY0lJQUlWOUx5ckQ2dVE2dzhTZk41NE9KcjZrQWxwT29TN3RhQ05UNXhIX05ROWxpa1h5MGgw",
+    "searchedLabel": "terracycle",
+    "matches": [
+      {
+        "labelId": "terracycle",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "TerraCycle"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
   },
   {
     "outletId": "google-news",
@@ -392,6 +530,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "Vietnam Investment Review - VIR",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDVwSFBkVUVaNW0xWUZ2ZFAyYW5VeGhsVlVEU1c1ZXh3a2RwM2RKNjZoNFRqa2R6RzlxajNfdHVETEdhSlZEd01TMFU1X1ZvSEMxWU42NjRxZlVEUkpPdWVYaFFraEVxZkJCclpxYnZvUHYxVHZxb04xMjl6LTZfN3l3ajkwOWlJMVM4?oc=5",
+    "urlSlug": null,
+    "title": "LEED Gold factories: New edge in attracting green FDI",
+    "summary": "",
+    "publishedAt": "2026-12-10T08:55:23.000Z",
+    "categories": [],
+    "guid": "CBMiiwFBVV95cUxOWDVwSFBkVUVaNW0xWUZ2ZFAyYW5VeGhsVlVEU1c1ZXh3a2RwM2RKNjZoNFRqa2R6RzlxajNfdHVETEdhSlZEd01TMFU1X1ZvSEMxWU42NjRxZlVEUkpPdWVYaFFraEVxZkJCclpxYnZvUHYxVHZxb04xMjl6LTZfN3l3ajkwOWlJMVM4",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Times News Group",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGtKaTdvREJrb3kxMUVieXVNMUpJYkRhdFJVUzh0UXRSNnd4bV95aXVNUGJEMkx4N3o0d3hkbk9sWllBbk95R0hfS0h3bEpheGtUYWk4ckhYOHVNRnNvOFB0V3djamc3ODVCSF9ZZkoxaUZrRlUyWjU1TlgyV1g2ZFd4Q2lGTWNmeG52TE04UDFtbG9TQlIxQ1lXb0tkQzdfV3dXRGROamgyOHc?oc=5",
@@ -619,6 +780,29 @@
       }
     ],
     "fetchedAt": "2026-12-09T21:33:11.446Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "ANI News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWVjdDhmbndvSFdMZ2hNRk1Sai1CSDItY2dzTVR5MGdiWGJmd1RTZDdFbGROaVhEVHl5NW9QVl9Za2xRTF9XYnY1SnhoUnRpUFBPaElUUVpfdm5ScE1najFPWlM5clVnZktXQlhXX2piQXBwZ2hKY3pUcldsVTRkNEZMQjE4Q2F0WjQ5ejdHYVFvcGJXS053XzZQZ3NrM3BKMGxSLVd6cWNGVUJKcjRjSnNSVUp6OW5lVWNfcmdGdFZFWGIwcnN4REhMaXNIVzRFdUJ1cWV0QmpKdThzRUFPU2x5WWZrMkZTc1FiT05xVGxsemp5OHQ0?oc=5",
+    "urlSlug": null,
+    "title": "Panchshil Realty and Ventive Hospitality Limited Achieve USGBC LEED EB:O&M Certification Across 11 Office Parks",
+    "summary": "",
+    "publishedAt": "2026-12-09T07:22:08.000Z",
+    "categories": [],
+    "guid": "CBMi9wFBVV95cUxQLWVjdDhmbndvSFdMZ2hNRk1Sai1CSDItY2dzTVR5MGdiWGJmd1RTZDdFbGROaVhEVHl5NW9QVl9Za2xRTF9XYnY1SnhoUnRpUFBPaElUUVpfdm5ScE1najFPWlM5clVnZktXQlhXX2piQXBwZ2hKY3pUcldsVTRkNEZMQjE4Q2F0WjQ5ejdHYVFvcGJXS053XzZQZ3NrM3BKMGxSLVd6cWNGVUJKcjRjSnNSVUp6OW5lVWNfcmdGdFZFWGIwcnN4REhMaXNIVzRFdUJ1cWV0QmpKdThzRUFPU2x5WWZrMkZTc1FiT05xVGxsemp5OHQ0",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-12T22:37:11.228Z"
   },
   {
     "outletId": "google-news",
@@ -9138,196 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-01T13:43:22.792Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Trend Hunter",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VSDRYdnRtMmpndGpnV2M2VGZWdUxVTUpON3dmVEt3Y1N2TkczUXRFbTc4WVRWa1FQbzBjMko1dk4yc0hFSHlaSGlIY3ZTQlJkUEcxT0ZHZnRPWTJfM2JjdDVmS1U3TDlUYThKeVR6N0wxRm8?oc=5",
-    "urlSlug": null,
-    "title": "Worker-Directed Florida Citrus: IMG Citrus Launches Fair Trade Certified Florida…",
-    "summary": "",
-    "publishedAt": "2026-10-30T03:42:25.000Z",
-    "categories": [],
-    "guid": "CBMic0FVX3lxTE1VSDRYdnRtMmpndGpnV2M2VGZWdUxVTUpON3dmVEt3Y1N2TkczUXRFbTc4WVRWa1FQbzBjMko1dk4yc0hFSHlaSGlIY3ZTQlJkUEcxT0ZHZnRPWTJfM2JjdDVmS1U3TDlUYThKeVR6N0wxRm8",
-    "searchedLabel": "fair-trade",
-    "matches": [
-      {
-        "labelId": "fair-trade",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Fair Trade Certified"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "SeafoodSource",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXZVN2N6RjdmSWwtVTd4R2Y5RnhYRTVKV1ZyRFJzekJ4M0NsdzBnOUtuMmhRemtreWhuS2NhZ0R6cTlVbjhWTGFGMzJmWWctTjBLRnhNb3BlZ3hfNENhejZTTVlPb2cxZHJVaVM3em9IYVkxc3ptWW1EbnUyZ0hySDhwbUJyNGd1ak9HRm13RWljTzREM05yZFdLdXpVRE9ZRzNMTkNmM1A3eEhnakJfMHMxM19GSUg5YkhzY2pNUlU4MXV3dUxFYw?oc=5",
-    "urlSlug": null,
-    "title": "Erewhon boosts selection, awareness of MSC- and ASC-certified seafood through marketing campaign",
-    "summary": "",
-    "publishedAt": "2026-10-29T18:00:00.000Z",
-    "categories": [],
-    "guid": "CBMiyAFBVV95cUxQWXZVN2N6RjdmSWwtVTd4R2Y5RnhYRTVKV1ZyRFJzekJ4M0NsdzBnOUtuMmhRemtreWhuS2NhZ0R6cTlVbjhWTGFGMzJmWWctTjBLRnhNb3BlZ3hfNENhejZTTVlPb2cxZHJVaVM3em9IYVkxc3ptWW1EbnUyZ0hySDhwbUJyNGd1ak9HRm13RWljTzREM05yZFdLdXpVRE9ZRzNMTkNmM1A3eEhnakJfMHMxM19GSUg5YkhzY2pNUlU4MXV3dUxFYw",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      },
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Fishfarming expert",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDlRU04tRG83dWdGUXRTcjZadmQ2c1p0N2VNZmcyOTV6NDN2NVlzTHBwOVdaaW5uYl9XY28zMkFqV2NpbHNuSENsZ0theE5sZGVFSGFPVERGZGVHUUlHbHBQT0hWNy0zdUd6X01jajlqZ1ZsU2JmYUtpWnBSb1hRVzI2SllJMzBJSWVKS0pZWDZtQm5lMlNncUxkUW43Z3RueHNteDdXMUVFZFJrRzE0bjlCRVZnZDNhblRYREtyU3p5cUM0MER5OGhnV2tFNV95Smx5TW0wcG8?oc=5",
-    "urlSlug": null,
-    "title": "Double honour for Mowi at ASC awards night",
-    "summary": "",
-    "publishedAt": "2026-10-29T15:42:57.000Z",
-    "categories": [],
-    "guid": "CBMi2AFBVV95cUxOeDlRU04tRG83dWdGUXRTcjZadmQ2c1p0N2VNZmcyOTV6NDN2NVlzTHBwOVdaaW5uYl9XY28zMkFqV2NpbHNuSENsZ0theE5sZGVFSGFPVERGZGVHUUlHbHBQT0hWNy0zdUd6X01jajlqZ1ZsU2JmYUtpWnBSb1hRVzI2SllJMzBJSWVKS0pZWDZtQm5lMlNncUxkUW43Z3RueHNteDdXMUVFZFJrRzE0bjlCRVZnZDNhblRYREtyU3p5cUM0MER5OGhnV2tFNV95Smx5TW0wcG8",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Shetland News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkoyNGxPcHdDSW5JeXRkYjRlOVlIZDdBRlQyTXVyTWFYVlF3YUpWaUE2LVRrS1hCZTkzVHZJVWYybGlRcjg0RGJaMG9MeDl3OWFSbGExWjBDV3dnNlRWUWpfdjRoU0hGN2Ezb1hrSlp0VHBzNm1ZLTNzX1NGeTdXR19qV0I?oc=5",
-    "urlSlug": null,
-    "title": "Shetland fishery scoops prestigious MSC award at London ceremony",
-    "summary": "",
-    "publishedAt": "2026-10-29T15:00:00.000Z",
-    "categories": [],
-    "guid": "CBMihAFBVV95cUxPVkoyNGxPcHdDSW5JeXRkYjRlOVlIZDdBRlQyTXVyTWFYVlF3YUpWaUE2LVRrS1hCZTkzVHZJVWYybGlRcjg0RGJaMG9MeDl3OWFSbGExWjBDV3dnNlRWUWpfdjRoU0hGN2Ezb1hrSlp0VHBzNm1ZLTNzX1NGeTdXR19qV0I",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Fish Farmer",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3dQenNJV3BGLU9UclY1Y0pVTW10YndQdU5PbVJvTUVSMmpNVG50Mmd2SnFrX01Mb250dV9FSE1hNVUxTUMtOFlUcldEaFVOd3hCcHVyc1BBTzZCZ0R6SWdYenFEWjZ2UGxvaUdnaTEtemxfQU55dUdwZVpMMWxseXFjOGR2bEdXYUxUMDNJMDczMWFpTVE?oc=5",
-    "urlSlug": null,
-    "title": "News - Su Cox honoured with ASC Lifetime Achievement Award",
-    "summary": "",
-    "publishedAt": "2026-10-29T12:03:28.000Z",
-    "categories": [],
-    "guid": "CBMilgFBVV95cUxQR3dQenNJV3BGLU9UclY1Y0pVTW10YndQdU5PbVJvTUVSMmpNVG50Mmd2SnFrX01Mb250dV9FSE1hNVUxTUMtOFlUcldEaFVOd3hCcHVyc1BBTzZCZ0R6SWdYenFEWjZ2UGxvaUdnaTEtemxfQU55dUdwZVpMMWxseXFjOGR2bEdXYUxUMDNJMDczMWFpTVE",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-10-29T13:32:23.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "BTR News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGRkc2tJR2EyVzI0QWJCcl94VUxEcUY0RDdGdGo0RHY4NFlLdFJpelN2eXpxTDlzRC05NW1zblhvR01WUkJoRlpCRTAxdDR2TmRqaFg3b1BncnU0OTR6RzNJTmE3M0p0LTY3V2dKc0pMRXdrcFJSOWEtTXkwUW1IYWxYaUJYSW82TGdKajFCUFRKZkMwZFBzQkpGamY?oc=5",
-    "urlSlug": null,
-    "title": "Long Harbour’s The Eades BTR achieves BREEAM Residential ‘Excellent’",
-    "summary": "",
-    "publishedAt": "2026-10-29T11:50:32.000Z",
-    "categories": [],
-    "guid": "CBMinAFBVV95cUxOaGRkc2tJR2EyVzI0QWJCcl94VUxEcUY0RDdGdGo0RHY4NFlLdFJpelN2eXpxTDlzRC05NW1zblhvR01WUkJoRlpCRTAxdDR2TmRqaFg3b1BncnU0OTR6RzNJTmE3M0p0LTY3V2dKc0pMRXdrcFJSOWEtTXkwUW1IYWxYaUJYSW82TGdKajFCUFRKZkMwZFBzQkpGamY",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-10-29T13:32:23.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "PBSA News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHE2LWpCODY0Q19jall1M1N2UzhXY1RmT2ZVMDlhOXg2dFdncGRINnZ1Yko4ZzY4bnFnNUdtUl9pNWRyZ2pmTGkzSVphUm5kSkhQajFGWi1jRFFLUDhkRlcxUnZvaW5FTXA4RVprcHlFSWVod2pTRk9sNnlvbVlsZ2xvV3BCNVVUbDRqNTRR?oc=5",
-    "urlSlug": null,
-    "title": "The Social Hub to recertify under new B Corp standards",
-    "summary": "",
-    "publishedAt": "2026-10-29T11:14:07.000Z",
-    "categories": [],
-    "guid": "CBMijgFBVV95cUxQaHE2LWpCODY0Q19jall1M1N2UzhXY1RmT2ZVMDlhOXg2dFdncGRINnZ1Yko4ZzY4bnFnNUdtUl9pNWRyZ2pmTGkzSVphUm5kSkhQajFGWi1jRFFLUDhkRlcxUnZvaW5FTXA4RVprcHlFSWVod2pTRk9sNnlvbVlsZ2xvV3BCNVVUbDRqNTRR",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-29T13:32:23.296Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "www.tmgm.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOTJ4Zjd4R1E3Y2ljcjUtQVZaT21fUk5SNXBWdXhqWnBrZWhKcWh5bUc1T1U3eFI3R0k3Wk1uX3JjMnl5LWJnRjlCclJVQ0NfMTUyaFJhMk9wVlZLNi1OaUZsWXVscTVyNUY1bWFxZGpJdmR3bndEQ0ZzLVVWZy0wU1dQcFhMSGctYkNWTTBQaVhNd2VHYXRUNjZPblFmYWhmOFJKLUJER3c5SnlGVF9qaFp6SkRCWnIzTGpRZ0tSc3FwMVN0U2p6bkZkZk9feVp3dWt1RmhPQUFGbUlu?oc=5",
-    "urlSlug": null,
-    "title": "Eurozone Business Climate registered at 0.09 above expectations (0) in October",
-    "summary": "",
-    "publishedAt": "2026-10-29T10:57:10.000Z",
-    "categories": [],
-    "guid": "CBMi3AFBVV95cUxNOTJ4Zjd4R1E3Y2ljcjUtQVZaT21fUk5SNXBWdXhqWnBrZWhKcWh5bUc1T1U3eFI3R0k3Wk1uX3JjMnl5LWJnRjlCclJVQ0NfMTUyaFJhMk9wVlZLNi1OaUZsWXVscTVyNUY1bWFxZGpJdmR3bndEQ0ZzLVVWZy0wU1dQcFhMSGctYkNWTTBQaVhNd2VHYXRUNjZPblFmYWhmOFJKLUJER3c5SnlGVF9qaFp6SkRCWnIzTGpRZ0tSc3FwMVN0U2p6bkZkZk9feVp3dWt1RmhPQUFGbUlu",
-    "searchedLabel": "climate-registered",
-    "matches": [
-      {
-        "labelId": "climate-registered",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Climate Registered"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
   }
 ]
