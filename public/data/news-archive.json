@@ -1,6 +1,29 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Cape Town ETC",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSGJYM20yOTlHYzk3NWNmdXFkeUlMbFFXT0VXTkJnVDdLTFpvRUs4RHBTcjhleWRlc0lNSllwb2V0WHZHWHpuN2dYSkdEVWZqTjFrUEVkQVVuaEdvNGJyWjhlc1JLNGRMZTFKX1NERjVDYk5zS04yV3NfQTdQdzJCWW1wVWdpc3RhVjdhVzBJai1hcVVQMlloRlozdXJMZDk2RlJ0c21HeEpxZw?oc=5",
+    "urlSlug": null,
+    "title": "49 South African beaches earn Blue Flag status for 2026/27 summer season",
+    "summary": "",
+    "publishedAt": "2026-12-13T17:00:23.000Z",
+    "categories": [],
+    "guid": "CBMiqgFBVV95cUxQSGJYM20yOTlHYzk3NWNmdXFkeUlMbFFXT0VXTkJnVDdLTFpvRUs4RHBTcjhleWRlc0lNSllwb2V0WHZHWHpuN2dYSkdEVWZqTjFrUEVkQVVuaEdvNGJyWjhlc1JLNGRMZTFKX1NERjVDYk5zS04yV3NfQTdQdzJCWW1wVWdpc3RhVjdhVzBJai1hcVVQMlloRlozdXJMZDk2RlJ0c21HeEpxZw",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-13T22:05:51.925Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "ODISHA RAY",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOamZOUmhiMkUtY1J5SjRKSGUtTTRpNVppV25zTTRjZUhyRk5ocjl0QUdoS2MzRm5paVN2SUFHUHZIRnZSMmFSYzZvTXR4OUVvenZWZlpWZmNmOFlwU2ZSRzkwWm10Xy1XNEdLdGVQQndzQzQ5SXRLQWNBaV9DTlBJTQ?oc=5",
@@ -67,6 +90,29 @@
       }
     ],
     "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "ANI News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdjNwdVU1UVQwdXNxUHJRRmxKUDFGdFpmN3pTcDV3bnZPVE9qZFpjR29lbzQ4dG9OWWFHeGU2U1R1UExsSEpHQTVqSEdQR2szLUFtZzljTmk5WjA0ajMzb05FSnNlOWV1QzFJVDAwMnRaUWs3U2FELXRHNUdnVnRrUWVUSnhfcjQtN2Rkb0R2WHhVNGhCMzFBNUFqVENrSVJ6bV9sd0dNN0JLbWZOR0E4eUh6N1JTblJrOHo3YWdpTEtHaVVIdVZIN3p3aWE5YnpTd19zZXZuVHpFTW1SQ0dtVGdUNVBKN0JaZ28yNU15UXRiMElZZkFyakY1T3JnOG9VeWduWWFuWWk1cnI4cWh4TFhGX1dta01KMnFpeFdRcw?oc=5",
+    "urlSlug": null,
+    "title": "Over 4,000 runners throng Blue Flag Beach for bib collection as excitement peaks for India’s first-ever road-plus-sand marathon in Puri",
+    "summary": "",
+    "publishedAt": "2026-12-12T03:12:00.000Z",
+    "categories": [],
+    "guid": "CBMinwJBVV95cUxOdjNwdVU1UVQwdXNxUHJRRmxKUDFGdFpmN3pTcDV3bnZPVE9qZFpjR29lbzQ4dG9OWWFHeGU2U1R1UExsSEpHQTVqSEdQR2szLUFtZzljTmk5WjA0ajMzb05FSnNlOWV1QzFJVDAwMnRaUWs3U2FELXRHNUdnVnRrUWVUSnhfcjQtN2Rkb0R2WHhVNGhCMzFBNUFqVENrSVJ6bV9sd0dNN0JLbWZOR0E4eUh6N1JTblJrOHo3YWdpTEtHaVVIdVZIN3p3aWE5YnpTd19zZXZuVHpFTW1SQ0dtVGdUNVBKN0JaZ28yNU15UXRiMElZZkFyakY1T3JnOG9VeWduWWFuWWk1cnI4cWh4TFhGX1dta01KMnFpeFdRcw",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-13T22:05:51.925Z"
   },
   {
     "outletId": "google-news",
@@ -435,6 +481,29 @@
       }
     ],
     "fetchedAt": "2026-12-10T23:20:24.917Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "EIN News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT25PVDdpR2U0eGlUWmxYVHJSUXlWc2dqYXFsUlM4U3RhLUJJS19RaTFSN09RdUVCVkRTNnQybzZ4NWRBTXNNZmdYOUViQlV2YWYzcVFIbmVpV1VidUo1MTRXV2JzY01raE5YOEEtUS1hQ2FXdm85TExkSWl3enZFMmpDaEVxaEg0elRPMk5vNG5OYW5mZ2JEMFNibDdDalBXUmxFRDhFTWpLYWZ1aDNhOGxBZXpoUUlBODBGZw?oc=5",
+    "urlSlug": null,
+    "title": "Mövenpick Hotel Jumeirah Beach Awarded Green Globe Certification for 13th Year",
+    "summary": "",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "categories": [],
+    "guid": "CBMivAFBVV95cUxNT25PVDdpR2U0eGlUWmxYVHJSUXlWc2dqYXFsUlM4U3RhLUJJS19RaTFSN09RdUVCVkRTNnQybzZ4NWRBTXNNZmdYOUViQlV2YWYzcVFIbmVpV1VidUo1MTRXV2JzY01raE5YOEEtUS1hQ2FXdm85TExkSWl3enZFMmpDaEVxaEg0elRPMk5vNG5OYW5mZ2JEMFNibDdDalBXUmxFRDhFTWpLYWZ1aDNhOGxBZXpoUUlBODBGZw",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-13T22:05:51.925Z"
   },
   {
     "outletId": "google-news",
@@ -1576,6 +1645,29 @@
       }
     ],
     "fetchedAt": "2026-12-05T15:53:12.109Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Detroit News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTlJPSkswTzkyVWt0MTEwc2xkV2toMU9OU29UWk9WejFHc3dYTFhEaXFsbG9UU3JQVVJOUlhsdVRqSlVnSlo0eTZXdjNEaWhQZ3pDaTVaelRKQXRjTDNfb2VfX1N3cEgyZ01QclhnVTVmVTRqaUZHWWZON2dCRVJDSFpveW9fdURmTlJhWVBxODJnVVQzeTF6MEtNVzY0a3JuM0Z2bVg5SXZabjJiV1lFRjk2M2NqanhDVnNTZDM2VzM1OEMtZFQ2U25tTjVqMk83cURUVkJPd0hnX0otc1RQWHhVdUxsUC11bGZpR1hvUDJ2N2V5S3BZV2MwMDhUZjA?oc=5",
+    "urlSlug": null,
+    "title": "Fairmont Mara Safari Club Achieves Green Globe Recertification, Strengthening Its Commitment to Responsible Tourism",
+    "summary": "",
+    "publishedAt": "2026-12-04T15:54:39.000Z",
+    "categories": [],
+    "guid": "CBMi_wFBVV95cUxOTlJPSkswTzkyVWt0MTEwc2xkV2toMU9OU29UWk9WejFHc3dYTFhEaXFsbG9UU3JQVVJOUlhsdVRqSlVnSlo0eTZXdjNEaWhQZ3pDaTVaelRKQXRjTDNfb2VfX1N3cEgyZ01QclhnVTVmVTRqaUZHWWZON2dCRVJDSFpveW9fdURmTlJhWVBxODJnVVQzeTF6MEtNVzY0a3JuM0Z2bVg5SXZabjJiV1lFRjk2M2NqanhDVnNTZDM2VzM1OEMtZFQ2U25tTjVqMk83cURUVkJPd0hnX0otc1RQWHhVdUxsUC11bGZpR1hvUDJ2N2V5S3BZV2MwMDhUZjA",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-13T22:05:51.925Z"
   },
   {
     "outletId": "google-news",
@@ -9230,97 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Harrogate Informer",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVG93U3dKbFJvbnRpbW9LSTlUZXJQMjJ1WThNN1lxRkYwbkhXQ3U5MzQwODlGVUtaUlNidnluN2NLcmJEZ1RrWVYxcU13SXMyMjJ1NnhFX2YwNjNTSVdwcW03cHRVNGRJcmVTa1RYRllTMFhBRWpTMl9QNlM0ejRGM2p1WWoyank3RjBUMm1JeEU2RXpCeWZHYmhjV2o2WFZYVi1RUFpYM1gxa2dJaXRGdHJvSmJNdF9ZQXlZVWdILVBFZVg2bkI1V3plcHdUNm5TdEEyb0tOa0hhckxtX0lsaE8wbnNudw?oc=5",
-    "urlSlug": null,
-    "title": "Harrogate-based Strive Group Holdings and its subsidiary Harrogate Organics have achieved B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-10-30T09:57:58.000Z",
-    "categories": [],
-    "guid": "CBMi5gFBVV95cUxNVG93U3dKbFJvbnRpbW9LSTlUZXJQMjJ1WThNN1lxRkYwbkhXQ3U5MzQwODlGVUtaUlNidnluN2NLcmJEZ1RrWVYxcU13SXMyMjJ1NnhFX2YwNjNTSVdwcW03cHRVNGRJcmVTa1RYRllTMFhBRWpTMl9QNlM0ejRGM2p1WWoyank3RjBUMm1JeEU2RXpCeWZHYmhjV2o2WFZYVi1RUFpYM1gxa2dJaXRGdHJvSmJNdF9ZQXlZVWdILVBFZVg2bkI1V3plcHdUNm5TdEEyb0tOa0hhckxtX0lsaE8wbnNudw",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Teneriffa News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPem5SSUg4aGFXcmhGSzlxandYcXR4Vk1OYmhydEZoWXBLcDdVOERQdTliMlRiZTdGajFyVTEzREYzZDBaeGxWSHE1T0Q5LXRkMU8xcTNmeVRyMVhQMlVsa09WYWZZeS1IdS1EOFN4dUVrWkVvOUt4dFl6YnMtcGh6cjRMSTE5WXM1Z3ROSkZJYjd0VXA5YWNj?oc=5",
-    "urlSlug": null,
-    "title": "ULPGC film screening: The Blue Angel on 30 October 2026",
-    "summary": "",
-    "publishedAt": "2026-10-30T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxPem5SSUg4aGFXcmhGSzlxandYcXR4Vk1OYmhydEZoWXBLcDdVOERQdTliMlRiZTdGajFyVTEzREYzZDBaeGxWSHE1T0Q5LXRkMU8xcTNmeVRyMVhQMlVsa09WYWZZeS1IdS1EOFN4dUVrWkVvOUt4dFl6YnMtcGh6cjRMSTE5WXM1Z3ROSkZJYjd0VXA5YWNj",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-02T16:28:48.732Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Retail Times",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnlxTS1sMTFwZ3ZVbGVRRzc4ZXVZeGtFTmpNWHcwR0RmT2cybXllU0RlTGZFQml3UUlaVTh4NGZBM3A0RFROaDh0QWQyVVotMVBRYkhQTlBMRzNxQmRJYjctaEhBRWJkWmcxYUZCem04dzdxOTMzZWhsbzFodXllT0JtaHJNQ2pjOVV2SkV1TXVHRjROUkV5cHp4TXVyeWlQOHp2V0xjMG5jaHM?oc=5",
-    "urlSlug": null,
-    "title": "ASC UK Awards 2026 celebrate champions driving positive change in farmed seafood",
-    "summary": "",
-    "publishedAt": "2026-10-30T07:00:00.000Z",
-    "categories": [],
-    "guid": "CBMiqwFBVV95cUxNYnlxTS1sMTFwZ3ZVbGVRRzc4ZXVZeGtFTmpNWHcwR0RmT2cybXllU0RlTGZFQml3UUlaVTh4NGZBM3A0RFROaDh0QWQyVVotMVBRYkhQTlBMRzNxQmRJYjctaEhBRWJkWmcxYUZCem04dzdxOTMzZWhsbzFodXllT0JtaHJNQ2pjOVV2SkV1TXVHRjROUkV5cHp4TXVyeWlQOHp2V0xjMG5jaHM",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Plataforma Media",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcXZiOXJLZXdZM050Nk1RbS10QXBhZ3ZDY2tNYUZLZFdfT1NuSkVacUtiTXBIV0ZRV0NSdi11RlN4ZFI1NlZROEFYYm1mRjZNdERuMUhWMVVvUXZrSHpDWWN0bVI1QXhacXhHZ0J5VEU2UFFxWWktU1J1RXdxdUFCb20wSmMtdUYza0x5cDRDSUhqS0h2aURXMHBVTHRUaHhNWmZjWm1oU1dXSXlEZmpIMVBidVlxTUIxNDdWTkMyNmRpWWQzaXE0OGVOZUNkb191SHZ6aW9leE9kWlU?oc=5",
-    "urlSlug": null,
-    "title": "The Ritz-Carlton, Bali Advances Its Commitment to Responsible Luxury with Green Key Certification",
-    "summary": "",
-    "publishedAt": "2026-10-30T04:47:00.000Z",
-    "categories": [],
-    "guid": "CBMi2wFBVV95cUxNcXZiOXJLZXdZM050Nk1RbS10QXBhZ3ZDY2tNYUZLZFdfT1NuSkVacUtiTXBIV0ZRV0NSdi11RlN4ZFI1NlZROEFYYm1mRjZNdERuMUhWMVVvUXZrSHpDWWN0bVI1QXhacXhHZ0J5VEU2UFFxWWktU1J1RXdxdUFCb20wSmMtdUYza0x5cDRDSUhqS0h2aURXMHBVTHRUaHhNWmZjWm1oU1dXSXlEZmpIMVBidVlxTUIxNDdWTkMyNmRpWWQzaXE0OGVOZUNkb191SHZ6aW9leE9kWlU",
-    "searchedLabel": "green-key",
-    "matches": [
-      {
-        "labelId": "green-key",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Key"
-      }
-    ],
-    "fetchedAt": "2026-11-01T13:43:22.792Z"
   }
 ]
