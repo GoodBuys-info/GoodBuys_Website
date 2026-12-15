@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Wood Central",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aY0x6SmFyelZCc2RtZThWblY2NFdpajZldHJjdDg4X0FMa1BPcGM5WWU1RElKSXltdmlHYTdBQV9wQTVWSGhoRmo1TUExSFJOZlM2Q29pdkV0cEdPTUVmbC1qbEgtbkhjbkJNOFNR?oc=5",
+    "urlSlug": null,
+    "title": "NZ’s Small Forest Owners Move Closer to Sharing One PEFC Certificate",
+    "summary": "",
+    "publishedAt": "2026-12-15T01:02:45.000Z",
+    "categories": [],
+    "guid": "CBMibkFVX3lxTE1aY0x6SmFyelZCc2RtZThWblY2NFdpajZldHJjdDg4X0FMa1BPcGM5WWU1RElKSXltdmlHYTdBQV9wQTVWSGhoRmo1TUExSFJOZlM2Q29pdkV0cEdPTUVmbC1qbEgtbkhjbkJNOFNR",
+    "searchedLabel": "pefc",
+    "matches": [
+      {
+        "labelId": "pefc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "PEFC"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Retail Times",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHlMVEt3bG5MLTUtRlRkNEI2cHRQUks5M3ZjcV9QcjgtVzg1SGtZemwyeXJzUWpHT2hYM1ZDTjFxV2Z4Q0M5M1hDUmdIYUY4dTNMOW05UUp1YXlnNlZJWlJmQ2ZhcTN3a0FfWVBBV0o3VEVJQmR0bEVxcXFJaWlBLTc0T296Rm1tTng4TnFCMGpLdG44NVdWbXFnLUUtOVg3UWhHbA?oc=5",
+    "urlSlug": null,
+    "title": "Iceland completes ASC labelling rollout across own-label farmed prawn range",
+    "summary": "",
+    "publishedAt": "2026-12-14T19:26:42.000Z",
+    "categories": [],
+    "guid": "CBMipAFBVV95cUxOTHlMVEt3bG5MLTUtRlRkNEI2cHRQUks5M3ZjcV9QcjgtVzg1SGtZemwyeXJzUWpHT2hYM1ZDTjFxV2Z4Q0M5M1hDUmdIYUY4dTNMOW05UUp1YXlnNlZJWlJmQ2ZhcTN3a0FfWVBBV0o3VEVJQmR0bEVxcXFJaWlBLTc0T296Rm1tTng4TnFCMGpLdG44NVdWbXFnLUUtOVg3UWhHbA",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Golf Course Industry",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JeEhUM0I5bEhjeEhYQUJMV3BBbkVkTVFBVUJ6RHk0LU04T1AyZy16U3p4MjBkMWhGWHROc0pEdG5DaEVWZTIydDdNV2NmMWFPRGlnajh2bjAyYXhPaFlMazk1N0hIS2E4ZnJjNzFFZ0tzTy1KZk1lVFFiMA?oc=5",
+    "urlSlug": null,
+    "title": "Audubon International prepares for 40th anniversary",
+    "summary": "",
+    "publishedAt": "2026-12-14T18:43:00.000Z",
+    "categories": [],
+    "guid": "CBMie0FVX3lxTE1JeEhUM0I5bEhjeEhYQUJMV3BBbkVkTVFBVUJ6RHk0LU04T1AyZy16U3p4MjBkMWhGWHROc0pEdG5DaEVWZTIydDdNV2NmMWFPRGlnajh2bjAyYXhPaFlMazk1N0hIS2E4ZnJjNzFFZ0tzTy1KZk1lVFFiMA",
+    "searchedLabel": "audubon-international",
+    "matches": [
+      {
+        "labelId": "audubon-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Audubon International"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Outdoor Sportswire",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnM4OWE0aGFHdWVZZ0RKaUgwNkZYcll1SGNHSEg3NVkybHVnUDk0RTFiTVF6d091QkNTNUpFT0Z5bnhjUzNxRWpFV2RDVllhcXB2cjBMcExmTTc4bmhZRlV1Z3JqdWtrTVVKdnVGY0lsYnpMTU5JS0xGdC1uTlVBbzFEellhVVFwWXQ1SEtOTVlwNUE4ZVRBV2N0bE5fc1J1bEVfQUdtMGpydmZZQ3V2WQ?oc=5",
+    "urlSlug": null,
+    "title": "Equip achieves its highest score in latest Fair Wear Brand Performance Check",
+    "summary": "",
+    "publishedAt": "2026-12-14T16:47:23.000Z",
+    "categories": [],
+    "guid": "CBMisAFBVV95cUxPRnM4OWE0aGFHdWVZZ0RKaUgwNkZYcll1SGNHSEg3NVkybHVnUDk0RTFiTVF6d091QkNTNUpFT0Z5bnhjUzNxRWpFV2RDVllhcXB2cjBMcExmTTc4bmhZRlV1Z3JqdWtrTVVKdnVGY0lsYnpMTU5JS0xGdC1uTlVBbzFEellhVVFwWXQ1SEtOTVlwNUE4ZVRBV2N0bE5fc1J1bEVfQUdtMGpydmZZQ3V2WQ",
+    "searchedLabel": "fair-wear",
+    "matches": [
+      {
+        "labelId": "fair-wear",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Fair Wear"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Grocery Gazette",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFpkOVBmZERNSGhzX1J1TzRpOHFEdUFMOTFXU1FnMkhBY1o1MERMYmowOHVnbERRQmhCMWFuQlJuYXQybDhrWVJnRF9udl9fWGM2YlQtU3RLZWdCRVMtODZTdHEwWHFGSFJSU0dDSnhFRTlhYUNtclNFc0xKd21yVkkzdzRQN0hYcGl3cHlRbWFYMkNoUWd3?oc=5",
+    "urlSlug": null,
+    "title": "Innocent Drinks receives B Corp recertification",
+    "summary": "",
+    "publishedAt": "2026-12-14T15:06:50.000Z",
+    "categories": [],
+    "guid": "CBMilwFBVV95cUxONFpkOVBmZERNSGhzX1J1TzRpOHFEdUFMOTFXU1FnMkhBY1o1MERMYmowOHVnbERRQmhCMWFuQlJuYXQybDhrWVJnRF9udl9fWGM2YlQtU3RLZWdCRVMtODZTdHEwWHFGSFJSU0dDSnhFRTlhYUNtclNFc0xKd21yVkkzdzRQN0hYcGl3cHlRbWFYMkNoUWd3",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Travel Daily News International",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1hmSHNxX3VGcEdJTEVMTlUxUW8yVlR1Y0gzejllbENPd0xjWDJXSmRYX0t0V2RxUjBvSFRMZi03NmFpODdqcWIzN1daTF94X3NtUXhrREdOX0k0ZGdkRU9jNjVIZXVTel9HZEhhdUs4UFZyaENBVGY1X0V3dm1oSlI3R2x1clk?oc=5",
+    "urlSlug": null,
+    "title": "Martinhal Green Globe certification covers all four hotels",
+    "summary": "",
+    "publishedAt": "2026-12-14T06:45:40.000Z",
+    "categories": [],
+    "guid": "CBMihwFBVV95cUxNQ1hmSHNxX3VGcEdJTEVMTlUxUW8yVlR1Y0gzejllbENPd0xjWDJXSmRYX0t0V2RxUjBvSFRMZi03NmFpODdqcWIzN1daTF94X3NtUXhrREdOX0k0ZGdkRU9jNjVIZXVTel9HZEhhdUs4UFZyaENBVGY1X0V3dm1oSlI3R2x1clk",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Cape Town ETC",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSGJYM20yOTlHYzk3NWNmdXFkeUlMbFFXT0VXTkJnVDdLTFpvRUs4RHBTcjhleWRlc0lNSllwb2V0WHZHWHpuN2dYSkdEVWZqTjFrUEVkQVVuaEdvNGJyWjhlc1JLNGRMZTFKX1NERjVDYk5zS04yV3NfQTdQdzJCWW1wVWdpc3RhVjdhVzBJai1hcVVQMlloRlozdXJMZDk2RlJ0c21HeEpxZw?oc=5",
@@ -389,6 +527,29 @@
       }
     ],
     "fetchedAt": "2026-12-11T23:50:53.646Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "StockTitan",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsejIwQ041YXhXOUl3RWtiYjdHUjc1cTRqUUJxZFpCUFE2YkM5bVNJZjJMTnc2ZVl2bTVRRDRaX0RjWGxwNUFadVhmc3RxUV8tbGc?oc=5",
+    "urlSlug": null,
+    "title": "Flowers Foods (FLO) Stock Price, News & Analysis",
+    "summary": "",
+    "publishedAt": "2026-12-11T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiUkFVX3lxTFBsejIwQ041YXhXOUl3RWtiYjdHUjc1cTRqUUJxZFpCUFE2YkM5bVNJZjJMTnc2ZVl2bTVRRDRaX0RjWGxwNUFadVhmc3RxUV8tbGc",
+    "searchedLabel": "usda-organic",
+    "matches": [
+      {
+        "labelId": "fairtrade-international",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FLO"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
   },
   {
     "outletId": "google-news",
@@ -806,6 +967,52 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "The Fishing Daily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1lXaXg5c1pESV9hT2xfX1RfVG13S0k3YzVKQ3BxSVdpNDdVeVpwUUxYTzJTZVY3b2l1VWhjcFJXRmItMUR5VTNGak9QY1RkcDBLczdteXBOZkxZZGlxenktRU9SSDdkTDFWZS1EUlhwSm5EbnlrbzZScnFPVTRZZDU3T2ZQaEpLTkVwOFpWTGJiLUdmV2JYNmd2cjhEWnQ3MDBlMkFhVWw3NW5tV184czl3?oc=5",
+    "urlSlug": null,
+    "title": "Flatfish Secures Tesco Innovation Award Following MSC Triumph",
+    "summary": "",
+    "publishedAt": "2026-12-09T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMisgFBVV95cUxQN1lXaXg5c1pESV9hT2xfX1RfVG13S0k3YzVKQ3BxSVdpNDdVeVpwUUxYTzJTZVY3b2l1VWhjcFJXRmItMUR5VTNGak9QY1RkcDBLczdteXBOZkxZZGlxenktRU9SSDdkTDFWZS1EUlhwSm5EbnlrbzZScnFPVTRZZDU3T2ZQaEpLTkVwOFpWTGJiLUdmV2JYNmd2cjhEWnQ3MDBlMkFhVWw3NW5tV184czl3",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Skies Mag",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRW9Kdy1lWnJ6TG5iWURMN3N2NW9JT0Exbl9reWpJUnlTOGI2dzBoRF9qaG5nemRIMUJyeVB4WjVxXzRXY3ZWbzVuN3BzLW5vRHpoTFVIa0pfTU1xVFdmOTZpYVR3blQ2VDAzQV85TjBQTjFlRWc4SWxUajFuRkdZWnF0X1VFd9IBiwFBVV95cUxOdklIZTlxQldPSUVOVUpUQ2E1WC1rRE9TR2JBY0dxNDRtVUF4X2U4elJNRE44cmtVNmpjX1p4ZnpyOWd4Rmx4cHBLX1luSU5waWJibFZiQWhKanFFaHVHN3kxcWNhc0JBRFhudHlkMnB1QnhFbThmeHIySmVOSDdUWmZRSjVsUG5Ud2dB?oc=5",
+    "urlSlug": null,
+    "title": "Blue Angel crashes during airshow practice",
+    "summary": "",
+    "publishedAt": "2026-12-09T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMihgFBVV95cUxPRW9Kdy1lWnJ6TG5iWURMN3N2NW9JT0Exbl9reWpJUnlTOGI2dzBoRF9qaG5nemRIMUJyeVB4WjVxXzRXY3ZWbzVuN3BzLW5vRHpoTFVIa0pfTU1xVFdmOTZpYVR3blQ2VDAzQV85TjBQTjFlRWc4SWxUajFuRkdZWnF0X1VFd9IBiwFBVV95cUxOdklIZTlxQldPSUVOVUpUQ2E1WC1rRE9TR2JBY0dxNDRtVUF4X2U4elJNRE44cmtVNmpjX1p4ZnpyOWd4Rmx4cHBLX1luSU5waWJibFZiQWhKanFFaHVHN3kxcWNhc0JBRFhudHlkMnB1QnhFbThmeHIySmVOSDdUWmZRSjVsUG5Ud2dB",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "azcentral.com and The Arizona Republic",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR3RHb0lVczNXMTBxQ1NySmt1THNSU2dfVzVyV25DRjFWMHZVZXNJRGswb2JNM3BJaF92N3JCVXdxbDQzcll0VGd1QTRZWEgwUG9HYUVHZlp4TVpvSjVybGZiR1NwbVZ1Z2R6ZktBYTF1eWpQTWJ6WkRZVWR0X1dKU285TmNUbVdlQWVRRkNhRmVFMWx0S2NTazA4cGZRcEEtQ0l0ZGFlWHZ2Xy1nTXRMcC1yOGhBS2M?oc=5",
@@ -987,6 +1194,29 @@
       }
     ],
     "fetchedAt": "2026-12-09T21:33:11.446Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "New Age BD",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SUmcwSVdxdFVhbmRSemhQeGE0WjNYckZxd2pfcF9HSWhlLWpCZU80R3AzcThMam5qNFR1RElJSWJ2dnFTZ2tJUGRsX0VQLS1hSC1qWDBMaXVYYTBPSTVDZDVPMloydHpyXzFfVGRFek9OaGJmMzVTVml6Q05TZw?oc=5",
+    "urlSlug": null,
+    "title": "Adzi Trims scores 97 in LEED, claims world’s highest in trims sector",
+    "summary": "",
+    "publishedAt": "2026-12-08T18:30:00.000Z",
+    "categories": [],
+    "guid": "CBMifkFVX3lxTE9SUmcwSVdxdFVhbmRSemhQeGE0WjNYckZxd2pfcF9HSWhlLWpCZU80R3AzcThMam5qNFR1RElJSWJ2dnFTZ2tJUGRsX0VQLS1hSC1qWDBMaXVYYTBPSTVDZDVPMloydHpyXzFfVGRFek9OaGJmMzVTVml6Q05TZw",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
   },
   {
     "outletId": "google-news",
@@ -1507,6 +1737,29 @@
       }
     ],
     "fetchedAt": "2026-12-07T20:03:53.144Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Yahoo",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDdaRmJ2eTFtclRJSEhjTWgtMnJWX204WnJVWTlPOWNGcWtUUEh6Qy1aaDRHaEYwcGpMdi04UmZ4VTluay1sVXNPN2V6MFNZQ19DSXZsOTBiczVaTDRtRnA5MnYydFRTTklocnBPT19yYWI0TlRxSnktaE41YWdmeUN5QjJJTWlDMU1xQQ?oc=5",
+    "urlSlug": null,
+    "title": "Here's How Quickly The Navy's Blue Angel F/A-18s Can Be Made Combat Ready",
+    "summary": "",
+    "publishedAt": "2026-12-06T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMijAFBVV95cUxNeDdaRmJ2eTFtclRJSEhjTWgtMnJWX204WnJVWTlPOWNGcWtUUEh6Qy1aaDRHaEYwcGpMdi04UmZ4VTluay1sVXNPN2V6MFNZQ19DSXZsOTBiczVaTDRtRnA5MnYydFRTTklocnBPT19yYWI0TlRxSnktaE41YWdmeUN5QjJJTWlDMU1xQQ",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-15T02:27:49.153Z"
   },
   {
     "outletId": "google-news",
@@ -9069,258 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-01T13:43:22.792Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Building Products Digest",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlhiUGxIQXFhbTZpdlh1YmFyZk9mdVlud3JfSDVSc0tNU09yclFWUXpmb1dFdXlXcDIxdjhpVmVqOWM5eFZEMERwNmhoN2p2MEc2ZzhiYVJRbVhvSktRYzNJNG9xUHExajN2TjdoXzF4dXE1R0I1YmRBV1VET3hfWHRnLXk?oc=5",
-    "urlSlug": null,
-    "title": "ACCOYA EARNS CRADLE TO CRADLE CERTIFICATION",
-    "summary": "",
-    "publishedAt": "2026-11-01T12:04:12.000Z",
-    "categories": [],
-    "guid": "CBMihAFBVV95cUxNUlhiUGxIQXFhbTZpdlh1YmFyZk9mdVlud3JfSDVSc0tNU09yclFWUXpmb1dFdXlXcDIxdjhpVmVqOWM5eFZEMERwNmhoN2p2MEc2ZzhiYVJRbVhvSktRYzNJNG9xUHExajN2TjdoXzF4dXE1R0I1YmRBV1VET3hfWHRnLXk",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-01T13:43:22.792Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forestry Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjVzOVBSQllJRmhEdXJReEZjdGVGUmw0c1FZbGJNMEdxVXdNaEd2QzVZRmxYQmJENWRRRWdEc2x1YTZpbFpTQkU2Wi1kMGNBdEpUS18xUHR4LXpIS0ozLW5ESVNoTUtqWlhFbXh0TVZLX2tyYTUxUVdFMFg1a0ktNjd6ZWIxOHZRTTVDb0t0X2tDckgwYnZYZDJR?oc=5",
-    "urlSlug": null,
-    "title": "PEFC UK appoints three new directors",
-    "summary": "",
-    "publishedAt": "2026-11-01T12:00:00.000Z",
-    "categories": [],
-    "guid": "CBMimgFBVV95cUxQWjVzOVBSQllJRmhEdXJReEZjdGVGUmw0c1FZbGJNMEdxVXdNaEd2QzVZRmxYQmJENWRRRWdEc2x1YTZpbFpTQkU2Wi1kMGNBdEpUS18xUHR4LXpIS0ozLW5ESVNoTUtqWlhFbXh0TVZLX2tyYTUxUVdFMFg1a0ktNjd6ZWIxOHZRTTVDb0t0X2tDckgwYnZYZDJR",
-    "searchedLabel": "pefc",
-    "matches": [
-      {
-        "labelId": "pefc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "PEFC"
-      }
-    ],
-    "fetchedAt": "2026-11-01T13:43:22.792Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "American Recycler",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDFuRTNuMzh2RW8wbENsQzR0anpablRkV3l4NHBrc0pJWE56aTlSZlZ4Sl9uc0dmZDBDZ3hDWGJ2QzBWYkdTYXZtYXRfXzA0ZmpOSUViQW1kMzRkeWVRRlNfWjd4ejlWQ29vWGZRdlVhbDZ1NjNFcmVXWkhSQ2RjeWVqSGVDQ2RJZmRfejVtUExZeFZuMS1rN3NzeHNDZ1cx?oc=5",
-    "urlSlug": null,
-    "title": "TerraCycle appoints Elsisi as chief financial officer",
-    "summary": "",
-    "publishedAt": "2026-11-01T08:16:31.000Z",
-    "categories": [],
-    "guid": "CBMioAFBVV95cUxNdDFuRTNuMzh2RW8wbENsQzR0anpablRkV3l4NHBrc0pJWE56aTlSZlZ4Sl9uc0dmZDBDZ3hDWGJ2QzBWYkdTYXZtYXRfXzA0ZmpOSUViQW1kMzRkeWVRRlNfWjd4ejlWQ29vWGZRdlVhbDZ1NjNFcmVXWkhSQ2RjeWVqSGVDQ2RJZmRfejVtUExZeFZuMS1rN3NzeHNDZ1cx",
-    "searchedLabel": "terracycle",
-    "matches": [
-      {
-        "labelId": "terracycle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "TerraCycle"
-      }
-    ],
-    "fetchedAt": "2026-11-01T13:43:22.792Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "AndNowUKnow",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdkplS3FBMEl2SU4tc29PZUtHSTFqakV0MGF2TjlQRS1sWmljRWJRX2d2NWNEdlBzMllUR2FvalNZNWZEZVRHbmpUdDRUd3dxWmcwaDBJUUx0ZHBZdFI0MkoybEtRSHNMdERDSUI5SDRUbWl2aTlVS0NVMmEyYVBNN0d6amloQ3lYaU5mUGdKMmFJMmg4YmNhaG14OGRyUkxzY3BoOWplNzI5MXBLMnJKVDFRT0RfUWFHNEhybE05SQ?oc=5",
-    "urlSlug": null,
-    "title": "IMG Citrus Becomes Florida’s First and Only Fair Trade Certified Citrus Grower; Melanie Ressler Comments",
-    "summary": "",
-    "publishedAt": "2026-11-01T02:47:38.000Z",
-    "categories": [],
-    "guid": "CBMivwFBVV95cUxPdkplS3FBMEl2SU4tc29PZUtHSTFqakV0MGF2TjlQRS1sWmljRWJRX2d2NWNEdlBzMllUR2FvalNZNWZEZVRHbmpUdDRUd3dxWmcwaDBJUUx0ZHBZdFI0MkoybEtRSHNMdERDSUI5SDRUbWl2aTlVS0NVMmEyYVBNN0d6amloQ3lYaU5mUGdKMmFJMmg4YmNhaG14OGRyUkxzY3BoOWplNzI5MXBLMnJKVDFRT0RfUWFHNEhybE05SQ",
-    "searchedLabel": "fair-trade",
-    "matches": [
-      {
-        "labelId": "fair-trade",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Fair Trade Certified"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Seafoodnews",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXp4NW5md2dEaTlqUUNfWjFBNUtxNC1yeWQ2Rk9ldklCUlFDNmZEdDBZdjBDZ3JzRDdVRXdmNy1wNFJHUkQxV1hrZU01aDhqMXROcGRqOEoyS18zX0ctVWw2VnZmVUxzTDJNRkhMZ1NGT3dXNVZYMjNLVUlfdUZyZDVySHp2eG1ERkdBb1hQRldIYzFneGZfY3hXLW5iLWRLNnVnenZZZFJyQQ?oc=5",
-    "urlSlug": null,
-    "title": "MSC's New Model Says Well-Managed Fisheries are Twice as Valuable",
-    "summary": "",
-    "publishedAt": "2026-10-31T04:32:13.000Z",
-    "categories": [],
-    "guid": "CBMiqgFBVV95cUxPWXp4NW5md2dEaTlqUUNfWjFBNUtxNC1yeWQ2Rk9ldklCUlFDNmZEdDBZdjBDZ3JzRDdVRXdmNy1wNFJHUkQxV1hrZU01aDhqMXROcGRqOEoyS18zX0ctVWw2VnZmVUxzTDJNRkhMZ1NGT3dXNVZYMjNLVUlfdUZyZDVySHp2eG1ERkdBb1hQRldIYzFneGZfY3hXLW5iLWRLNnVnenZZZFJyQQ",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-10-31T12:57:44.671Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "fox10tv.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMWRpMDNGbHg3ZGpKZUZjYTVWU2lUbjd0b2FBekFfZ1JWcXBINHB0WnlXWXRTSWM2VktOUFh2RjlQMU9SSHRqUkctdGVTb2g3b2lPRzQtclljZjhYcTRCWDhqekZkcDNXZE1lS3pRRkJSQ0NVMzlobXgxLXhVNXVxUWV3bXlpQ2o3X2FwZw?oc=5",
-    "urlSlug": null,
-    "title": "Blue Angel Homecoming Airshow is next week",
-    "summary": "",
-    "publishedAt": "2026-10-30T20:32:00.000Z",
-    "categories": [],
-    "guid": "CBMijAFBVV95cUxOMWRpMDNGbHg3ZGpKZUZjYTVWU2lUbjd0b2FBekFfZ1JWcXBINHB0WnlXWXRTSWM2VktOUFh2RjlQMU9SSHRqUkctdGVTb2g3b2lPRzQtclljZjhYcTRCWDhqekZkcDNXZE1lS3pRRkJSQ0NVMzlobXgxLXhVNXVxUWV3bXlpQ2o3X2FwZw",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-10-31T12:57:44.671Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Seafoodnews",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTl4c2JVb2t1SjdwSk16ZXNmWW4zcF9Qai1KdFJWT1UwWmktZHlSbzc4czZKM2RaVmMycU80ZFktb1NrRWYxdS1FV3hGTDZYUmE5eS1uSGtxNEttRzViMzFpcG5obUlJdXpyS3JyenRzOVpvNXhxcVU5ZEVrclBTZFptUzNsNnRLR3dSN2pfX0tGNGJlbnZCYkpTNmxlcVhCeGZYLXpNZ0NDZ2RU?oc=5",
-    "urlSlug": null,
-    "title": "ASC Honors Sainsbury’s, MOWI and Seafood Suppliers at 2026 UK Awards",
-    "summary": "",
-    "publishedAt": "2026-10-30T13:22:18.000Z",
-    "categories": [],
-    "guid": "CBMirAFBVV95cUxOcTl4c2JVb2t1SjdwSk16ZXNmWW4zcF9Qai1KdFJWT1UwWmktZHlSbzc4czZKM2RaVmMycU80ZFktb1NrRWYxdS1FV3hGTDZYUmE5eS1uSGtxNEttRzViMzFpcG5obUlJdXpyS3JyenRzOVpvNXhxcVU5ZEVrclBTZFptUzNsNnRLR3dSN2pfX0tGNGJlbnZCYkpTNmxlcVhCeGZYLXpNZ0NDZ2RU",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-10-31T12:57:44.671Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Seafoodnews",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUJIekZMa05zRHJZYjM1NXZUM056VHJxdkk5QWhUOE15NVh1VkwyYlpydHkybm5Yb3VhZERNSEdRcWZCVXhOenN3WVJUa2hGMy0ydElYSXEzZUVuOVlqNWs5a01FU1VLU012TjFUOXdtazRfUi1UaWd2T0MzRC15WHFjUzZFdENlQ3FZY2wzekZ1ck1iZVhRSEJKUDlJTmItU1Z0eGFfOVF3ZkxjaXBjczhBbm1WNTN2OUVfUnhvZ09BMUI3UEtjVDNCeTVTZkhk?oc=5",
-    "urlSlug": null,
-    "title": "Blue Crab Emergency: Friend of the Sea and WSF Launch an Initiative to Support Italian Fishers",
-    "summary": "",
-    "publishedAt": "2026-10-30T13:15:43.000Z",
-    "categories": [],
-    "guid": "CBMi0AFBVV95cUxNcUJIekZMa05zRHJZYjM1NXZUM056VHJxdkk5QWhUOE15NVh1VkwyYlpydHkybm5Yb3VhZERNSEdRcWZCVXhOenN3WVJUa2hGMy0ydElYSXEzZUVuOVlqNWs5a01FU1VLU012TjFUOXdtazRfUi1UaWd2T0MzRC15WHFjUzZFdENlQ3FZY2wzekZ1ck1iZVhRSEJKUDlJTmItU1Z0eGFfOVF3ZkxjaXBjczhBbm1WNTN2OUVfUnhvZ09BMUI3UEtjVDNCeTVTZkhk",
-    "searchedLabel": "friend-of-the-sea",
-    "matches": [
-      {
-        "labelId": "friend-of-the-sea",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Friend of the Sea"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Bdaily",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmxiOTBxS25na0FyNk02QVFKQVAwYzItNHU3Ni1aeUJlRVU2ZzNCYVBCZFp6V2RyVjRKVkdrczVnb2pOUDlVUTFHekMyOXRtZGpKZ2NpZ3pxb194dnVrcEFlVVpTTjB1ZFU4MTJtR3BrR3hxUWI0cC1oQXdsdVV4ZkVLQUJjWk9nVXFNbEhxSFlMZFJlN3NOSA?oc=5",
-    "urlSlug": null,
-    "title": "Engineering firm targets growth after B Corp success",
-    "summary": "",
-    "publishedAt": "2026-10-30T13:11:42.000Z",
-    "categories": [],
-    "guid": "CBMimAFBVV95cUxPNmxiOTBxS25na0FyNk02QVFKQVAwYzItNHU3Ni1aeUJlRVU2ZzNCYVBCZFp6V2RyVjRKVkdrczVnb2pOUDlVUTFHekMyOXRtZGpKZ2NpZ3pxb194dnVrcEFlVVpTTjB1ZFU4MTJtR3BrR3hxUWI0cC1oQXdsdVV4ZkVLQUJjWk9nVXFNbEhxSFlMZFJlN3NOSA",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "ANTARA News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYV9JRURKR05rSDNZM1p2d2o2UjdHNjNmbzNfTXJSd3Rfa0E5R1llZlB3elhScGsycTluUHEyTkxXcjkxRERJa1RzRHBrdUgxa1FxOHd5bHRnaGlMeUpBa2tuc21RTmNoNk5XLXREejJvNUw2ZkN2blUyMnAyUWdwZFZYcEJ1T3M5QVNISk53anhPYmJ2bDB2WF8zS0EwRy1MM0lMbEZJUGd2TlNuRkhRVnpxQ29xVk5ja3RPcmthTUFUUlNHR0Vob3NxMjB3ckHSAdQBQVVfeXFMUE54R3B6RkdFNzc1OHV6N3lJOU9sOVI5QXI4RlYyODNsQVROZWF0TlY5UmJxZWZFN0FYTUdBRWRKaDdYeXluQzRsVU5YN04wNHY5NmRlMkVpUXFPUUUzVDhrejgyTDRRbkhUMTdpMVdOazJmeTl6cm9vM0hoQTJyMHBNejVETWhjLXA1NVFhUTliTU5nX3JTa1VHcGlEZVVRUUpUUVFVTkhaSlRfcllmYkl6c2ZBSHZic3JpSnk2U1k4S1BoWkVqYXJqSDhrRVZ3bFhlQUo?oc=5",
-    "urlSlug": null,
-    "title": "The Ritz-Carlton, Bali Advances Its Commitment to Responsible Luxury with Green Key Certification",
-    "summary": "",
-    "publishedAt": "2026-10-30T12:39:33.000Z",
-    "categories": [],
-    "guid": "CBMizwFBVV95cUxNYV9JRURKR05rSDNZM1p2d2o2UjdHNjNmbzNfTXJSd3Rfa0E5R1llZlB3elhScGsycTluUHEyTkxXcjkxRERJa1RzRHBrdUgxa1FxOHd5bHRnaGlMeUpBa2tuc21RTmNoNk5XLXREejJvNUw2ZkN2blUyMnAyUWdwZFZYcEJ1T3M5QVNISk53anhPYmJ2bDB2WF8zS0EwRy1MM0lMbEZJUGd2TlNuRkhRVnpxQ29xVk5ja3RPcmthTUFUUlNHR0Vob3NxMjB3ckHSAdQBQVVfeXFMUE54R3B6RkdFNzc1OHV6N3lJOU9sOVI5QXI4RlYyODNsQVROZWF0TlY5UmJxZWZFN0FYTUdBRWRKaDdYeXluQzRsVU5YN04wNHY5NmRlMkVpUXFPUUUzVDhrejgyTDRRbkhUMTdpMVdOazJmeTl6cm9vM0hoQTJyMHBNejVETWhjLXA1NVFhUTliTU5nX3JTa1VHcGlEZVVRUUpUUVFVTkhaSlRfcllmYkl6c2ZBSHZic3JpSnk2U1k4S1BoWkVqYXJqSDhrRVZ3bFhlQUo",
-    "searchedLabel": "green-key",
-    "matches": [
-      {
-        "labelId": "green-key",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Key"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Larder Magazine",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmI0Vncxd0paRlhlUlF3djVkZ2FycW1INV9tMGFFRUNaUzNxV2R5cGEyMTN5QkNYV2w1dkdLV1ZJWjhGZWk5NHFSQXdTVWt1bnVmemJpbXFVVkNyZjA2NmU3bjNLSW5xUEl2NTBuYTVYYWczT3dZR2pEMmE3RnRLbkhMampkY2FhN2g4aElhdWtLYnRK?oc=5",
-    "urlSlug": null,
-    "title": "Scottish-founded hospitality group meets tougher B Corp standards",
-    "summary": "",
-    "publishedAt": "2026-10-30T10:53:00.000Z",
-    "categories": [],
-    "guid": "CBMilAFBVV95cUxPWmI0Vncxd0paRlhlUlF3djVkZ2FycW1INV9tMGFFRUNaUzNxV2R5cGEyMTN5QkNYV2w1dkdLV1ZJWjhGZWk5NHFSQXdTVWt1bnVmemJpbXFVVkNyZjA2NmU3bjNLSW5xUEl2NTBuYTVYYWczT3dZR2pEMmE3RnRLbkhMampkY2FhN2g4aElhdWtLYnRK",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-10-30T13:20:08.545Z"
   }
 ]
