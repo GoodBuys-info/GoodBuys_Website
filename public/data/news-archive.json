@@ -1,6 +1,52 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Seafoodnews",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEpzSlNCN2oyT0ZzUjNLRUZXYXNuZHZLaVR4UFQ5THh1TXhOVl9BTGFFb3NkU0hpVDJvR28xZmVjWFZnSzVWdHJQTGlFdWdjbzNxLTc1V1dwQV80dWpTSjJYSHNiS0l3aWVMaU1icjBVOGtudmkzMGNlNFlOaE15bThXVnRpdTJzYUtsOVEwMmhXZHkyZWhjOVF0VnV5b2EzUXVhbXNHQ0VvdTVpMGwzcTF6TQ?oc=5",
+    "urlSlug": null,
+    "title": "Iceland Completes ASC Certification Across Own-Label Farmed Prawn Range",
+    "summary": "",
+    "publishedAt": "2026-12-15T14:12:29.000Z",
+    "categories": [],
+    "guid": "CBMiswFBVV95cUxOWEpzSlNCN2oyT0ZzUjNLRUZXYXNuZHZLaVR4UFQ5THh1TXhOVl9BTGFFb3NkU0hpVDJvR28xZmVjWFZnSzVWdHJQTGlFdWdjbzNxLTc1V1dwQV80dWpTSjJYSHNiS0l3aWVMaU1icjBVOGtudmkzMGNlNFlOaE15bThXVnRpdTJzYUtsOVEwMmhXZHkyZWhjOVF0VnV5b2EzUXVhbXNHQ0VvdTVpMGwzcTF6TQ",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-16T02:33:38.850Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Grocery Gazette",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNE56YXJXQzJ3UmxLd0R4MDByWTBNWldZLXRuanJfN1BwX3Azc01xcmJRQnE0MldrMmVKMktWcm4yLWRHLUxKTkZUNEtsOUp6aUZxME5tNFBqdkpocW5yRUpnZEU4WFBYeGhDakdkU01sVjVoRVE2VnRpemQ3bFR0NWlkdFNRWFhqQXc0dHlxMGRQQ2xnTHlyMU5oZ19DV0wxNFl0NWZZN1RNVzJYRWticTF3?oc=5",
+    "urlSlug": null,
+    "title": "Iceland adds ASC label to entire own-label whole farmed prawn range",
+    "summary": "",
+    "publishedAt": "2026-12-15T08:23:09.000Z",
+    "categories": [],
+    "guid": "CBMisgFBVV95cUxQNE56YXJXQzJ3UmxLd0R4MDByWTBNWldZLXRuanJfN1BwX3Azc01xcmJRQnE0MldrMmVKMktWcm4yLWRHLUxKTkZUNEtsOUp6aUZxME5tNFBqdkpocW5yRUpnZEU4WFBYeGhDakdkU01sVjVoRVE2VnRpemQ3bFR0NWlkdFNRWFhqQXc0dHlxMGRQQ2xnTHlyMU5oZ19DV0wxNFl0NWZZN1RNVzJYRWticTF3",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-16T02:33:38.850Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Wood Central",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aY0x6SmFyelZCc2RtZThWblY2NFdpajZldHJjdDg4X0FMa1BPcGM5WWU1RElKSXltdmlHYTdBQV9wQTVWSGhoRmo1TUExSFJOZlM2Q29pdkV0cEdPTUVmbC1qbEgtbkhjbkJNOFNR?oc=5",
@@ -205,6 +251,29 @@
       }
     ],
     "fetchedAt": "2026-12-12T22:37:11.228Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Lokmat Times",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNTZrRjdkZllzQ2luZVBQdWd0dG41SFVHQjFQY1I1RWRzcnlPQ1NsaU5kalEwMjI3ZmNFclhMNTRnX2lkQUd5M2lNeEZTZm8zaEU3QktSZXRMV2oySV9INDFTaFpycTlBVEY2R2JSVmJsUFRzWGU3UDdoRW93Z3dSSU5FUEU4NDQ2VGpCdmtaM09kU2s0d2RJdWxtX3J6S0hlaVlzTGc3dXNFSmo2T1UyNmZZVHdCUzg5SHA3UExwZVRuRE80UndBQ1g1NDl2b1phZnFXLTdHdlpLaXlkRVZTWHAwRVAzYVdMMjhyZkRlM1lqY2Y2ZXfSAfYBQVVfeXFMTTU2a0Y3ZGZZc0NpbmVQUHVndHRuNUhVR0IxUGNSNUVkc3J5T0NTbGlOZGpRMDIyN2ZjRXJYTDU0Z19pZEFHeTNpTXhGU2ZvM2hFN0JLUmV0TFdqMklfSDQxU2hacnE5QVRGNkdiUlZibFBUc1hlN1A3aEVvd2d3UklORVBFODQ0NlRqQnZrWjNPZFNrNHdkSXVsbV9yektIZWlZc0xnN3VzRUpqNk9VMjZmWVR3QlM4OUhwN1BMcGVUbkRPNFJ3QUNYNTQ5dm9aYWZxVy03R3ZaS2l5ZEVWU1hwMEVQM2FXTDI4cmZEZTNZamNmNmV3?oc=5",
+    "urlSlug": null,
+    "title": "Over 4,000 runners gather at Puri Blue Flag Beach for bib collection ahead of India's first road-sand marathon",
+    "summary": "",
+    "publishedAt": "2026-12-12T08:02:22.000Z",
+    "categories": [],
+    "guid": "CBMi9gFBVV95cUxNNTZrRjdkZllzQ2luZVBQdWd0dG41SFVHQjFQY1I1RWRzcnlPQ1NsaU5kalEwMjI3ZmNFclhMNTRnX2lkQUd5M2lNeEZTZm8zaEU3QktSZXRMV2oySV9INDFTaFpycTlBVEY2R2JSVmJsUFRzWGU3UDdoRW93Z3dSSU5FUEU4NDQ2VGpCdmtaM09kU2s0d2RJdWxtX3J6S0hlaVlzTGc3dXNFSmo2T1UyNmZZVHdCUzg5SHA3UExwZVRuRE80UndBQ1g1NDl2b1phZnFXLTdHdlpLaXlkRVZTWHAwRVAzYVdMMjhyZkRlM1lqY2Y2ZXfSAfYBQVVfeXFMTTU2a0Y3ZGZZc0NpbmVQUHVndHRuNUhVR0IxUGNSNUVkc3J5T0NTbGlOZGpRMDIyN2ZjRXJYTDU0Z19pZEFHeTNpTXhGU2ZvM2hFN0JLUmV0TFdqMklfSDQxU2hacnE5QVRGNkdiUlZibFBUc1hlN1A3aEVvd2d3UklORVBFODQ0NlRqQnZrWjNPZFNrNHdkSXVsbV9yektIZWlZc0xnN3VzRUpqNk9VMjZmWVR3QlM4OUhwN1BMcGVUbkRPNFJ3QUNYNTQ5dm9aYWZxVy03R3ZaS2l5ZEVWU1hwMEVQM2FXTDI4cmZEZTNZamNmNmV3",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-16T02:33:38.850Z"
   },
   {
     "outletId": "google-news",
@@ -9253,74 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-02T16:28:48.732Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Fishing Daily",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFVyQ2laS1RiYzBqak9UNFR1WkdQMUxfcVRIajJBX1B2NVlzWllYUmN5YUhjV201NVJ3blh4VmY2VUdjc3FHYmthT2t2b2xybXp6QkwwekJ5bFYyaDlLOUQzRGpGbUdnRFdhR1BfY0FEZXdfbk4tbFZsVmkxYVR1UVFSVzB2ZXNkeUtUamxyOHJtekY3RmFxZGQ4NVNTZXBqaXB2eHVveHQxUmVKT0p6WG9NYkdyLTA?oc=5",
-    "urlSlug": null,
-    "title": "Shetland Shellfish Fishery Wins Top MSC Leadership Award",
-    "summary": "",
-    "publishedAt": "2026-11-02T08:00:00.000Z",
-    "categories": [],
-    "guid": "CBMitwFBVV95cUxQTFVyQ2laS1RiYzBqak9UNFR1WkdQMUxfcVRIajJBX1B2NVlzWllYUmN5YUhjV201NVJ3blh4VmY2VUdjc3FHYmthT2t2b2xybXp6QkwwekJ5bFYyaDlLOUQzRGpGbUdnRFdhR1BfY0FEZXdfbk4tbFZsVmkxYVR1UVFSVzB2ZXNkeUtUamxyOHJtekY3RmFxZGQ4NVNTZXBqaXB2eHVveHQxUmVKT0p6WG9NYkdyLTA",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Travel Daily Media",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWJkZHV0Rnk1ZTJOOEZEVGZBa1dDZjBVSjRHX2hIN0RhVHJpdjZDZkZYdXpObFNwb3RDTTk1T1Vxa2puendVVC1aT192b3JOU0pEal93LThpd1FJd09GUWhpdzdWXzNYY1NMWUFHTTdWZ0R2RVMwR0ZZLWVkSUpJM2NyN3VYTzBvREp1UE1B?oc=5",
-    "urlSlug": null,
-    "title": "The Ritz-Carlton Bali earns Green Key certification",
-    "summary": "",
-    "publishedAt": "2026-11-01T23:02:09.000Z",
-    "categories": [],
-    "guid": "CBMijgFBVV95cUxOSWJkZHV0Rnk1ZTJOOEZEVGZBa1dDZjBVSjRHX2hIN0RhVHJpdjZDZkZYdXpObFNwb3RDTTk1T1Vxa2puendVVC1aT192b3JOU0pEal93LThpd1FJd09GUWhpdzdWXzNYY1NMWUFHTTdWZ0R2RVMwR0ZZLWVkSUpJM2NyN3VYTzBvREp1UE1B",
-    "searchedLabel": "green-key",
-    "matches": [
-      {
-        "labelId": "green-key",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Key"
-      }
-    ],
-    "fetchedAt": "2026-11-02T16:28:48.732Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "almotawwer.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0UWhUcy1LLWNTSktlVlJsT0hYNUJLQ1ktYzF6VGxIbzB5TXU4U0tiMXRVdWh3dllVME83YlI1U0kzRFZZUWh5RW1JRmZuVjA?oc=5",
-    "urlSlug": null,
-    "title": "MIDAR Strengthens Its Leadership in Sustainable Urban Development as Its Headquarters Receives International LEED Certification",
-    "summary": "",
-    "publishedAt": "2026-11-01T13:02:37.000Z",
-    "categories": [],
-    "guid": "CBMiT0FVX3lxTFA0UWhUcy1LLWNTSktlVlJsT0hYNUJLQ1ktYzF6VGxIbzB5TXU4U0tiMXRVdWh3dllVME83YlI1U0kzRFZZUWh5RW1JRmZuVjA",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-01T13:43:22.792Z"
   }
 ]
