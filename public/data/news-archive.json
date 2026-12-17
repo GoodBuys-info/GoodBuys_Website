@@ -1,6 +1,75 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "WWD",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXk1VDFCZ0xUMnJqam45bnA0TlF2ZWVaTFdFbGJtY1pDekh3RkNhUGlMUnhIVHBIeGRyZ2lMWld2TFNwelNSQVZVYU94d1hoR2lQNW5hNmxsblI2aHpiUjc0X3VvemctOWNBbUl3RHBIMlVxYndpX1g4dS14ejdGMTVoV3RROEozMTJQaGxzYXBRNHg1ZV9yYUJNX21iNk5TSVhsUk9vR2J5Y0JueldwRWd5X0IwQQ?oc=5",
+    "urlSlug": null,
+    "title": "Better Cotton’s First Africa Conference ‘Starts With Farmers’",
+    "summary": "",
+    "publishedAt": "2026-12-17T13:00:51.000Z",
+    "categories": [],
+    "guid": "CBMitgFBVV95cUxOdXk1VDFCZ0xUMnJqam45bnA0TlF2ZWVaTFdFbGJtY1pDekh3RkNhUGlMUnhIVHBIeGRyZ2lMWld2TFNwelNSQVZVYU94d1hoR2lQNW5hNmxsblI2aHpiUjc0X3VvemctOWNBbUl3RHBIMlVxYndpX1g4dS14ejdGMTVoV3RROEozMTJQaGxzYXBRNHg1ZV9yYUJNX21iNk5TSVhsUk9vR2J5Y0JueldwRWd5X0IwQQ",
+    "searchedLabel": "better-cotton",
+    "matches": [
+      {
+        "labelId": "better-cotton",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Better Cotton"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Travel Pulse",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajhOWnE1ak02VWRmMTRGaUtZYjVHdm9XbkFWMEFhZm5IdW9rWDhTUjlHNzFjbHBlVnZSMGR4dlEwcUdqLWhzZllxVFdkU1l2SDFmUEN4cHdrdmRqc2FBbVBlZUJ6ME1ma0xpdngxSm96YU9pZUdkRlcxaGVDRXpsSXZvMXBVN3Rsclp4dmJ3YThINmxQWTc5N0s0VWU?oc=5",
+    "urlSlug": null,
+    "title": "Israeli Hotels Achieve Green Key Eco-Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T02:00:00.000Z",
+    "categories": [],
+    "guid": "CBMinAFBVV95cUxOajhOWnE1ak02VWRmMTRGaUtZYjVHdm9XbkFWMEFhZm5IdW9rWDhTUjlHNzFjbHBlVnZSMGR4dlEwcUdqLWhzZllxVFdkU1l2SDFmUEN4cHdrdmRqc2FBbVBlZUJ6ME1ma0xpdngxSm96YU9pZUdkRlcxaGVDRXpsSXZvMXBVN3Rsclp4dmJ3YThINmxQWTc5N0s0VWU",
+    "searchedLabel": "green-key",
+    "matches": [
+      {
+        "labelId": "green-key",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Key"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Paris Select Book",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVQ5NmY2MmJXaXVYY0J3Ulh4MHRfMHEtNG9IcnRhRm5EcFp2RnRqRXd4NlBsZ0c0SkVFSUtQLTJKR2cwR05ublhTQXRQWWlsemF4clItOXlzU0lvY2RrS3ZITUszbVVrMmRhOC02NFRYOWJpYjQwRjgtbjgtaVAwNmxxTlltSV9IUlZBYjhEdUpqTmJDV25uZlZlLTlzU3NrUXdtRzJjMElVdVJNYVJ0OXpoYlZ5M1RlQUcwRWVCQ3g5S0h4TVRaRjBB?oc=5",
+    "urlSlug": null,
+    "title": "In the 14th Arrondissement, Five Charming Hotels, One of Them Bearing the EU Ecolabel",
+    "summary": "",
+    "publishedAt": "2026-12-16T19:39:59.000Z",
+    "categories": [],
+    "guid": "CBMiygFBVV95cUxNeVQ5NmY2MmJXaXVYY0J3Ulh4MHRfMHEtNG9IcnRhRm5EcFp2RnRqRXd4NlBsZ0c0SkVFSUtQLTJKR2cwR05ublhTQXRQWWlsemF4clItOXlzU0lvY2RrS3ZITUszbVVrMmRhOC02NFRYOWJpYjQwRjgtbjgtaVAwNmxxTlltSV9IUlZBYjhEdUpqTmJDV25uZlZlLTlzU3NrUXdtRzJjMElVdVJNYVJ0OXpoYlZ5M1RlQUcwRWVCQ3g5S0h4TVRaRjBB",
+    "searchedLabel": "eu-ecolabel",
+    "matches": [
+      {
+        "labelId": "eu-ecolabel",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "EU Ecolabel"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Wood Business",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmpOMVBlRGZua0E3dnJoRTZaQ3hQUEo3LU4xdUMybFBfRko3WGlUZ18tSEVWbjIxbkN4S2xjTUhGRUNfekQ0S1pxNW5zX25rcGRPekZRRng4RmhsODRHMVkzZUtrSFpSMTQ1bVZfcXU1STJDbkNhaWEydVJOVWlaaEdoNUpFMVR4Nnk4bmJ3bDZjNnBoVWRFTXVB?oc=5",
@@ -67,6 +136,29 @@
       }
     ],
     "fetchedAt": "2026-12-16T17:30:01.332Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "www.marketscreener.com",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTFhuTVVxUVZueERDQUNpWDMxWktVVl9oZUYwZENnRThmODF4dUUtQzRzbVZVTzJxX3hpblMzU0xCbm80Xzh5bVdpa2VWMnZDRy1RRmZtS3I0U3lxeklKVmZka2VQbmItWWx6QWQ2dVhISjhVM18zUHUtX1dmeUtfQTUtYTE1TmlTQ0t1aDVBYzlTZ0ZhbHQyb1o2cFBSR0hkX3YtUGZIUU9zQ2I0aGVTd0xmYzFna1ZHWTQ1MXp0ZEVqWGZWTkNBS1N5NnpHdVk?oc=5",
+    "urlSlug": null,
+    "title": "Ekopak reviews 2026 project deliveries and service activity, BREEAM Outstanding HQ",
+    "summary": "",
+    "publishedAt": "2026-12-16T11:23:09.000Z",
+    "categories": [],
+    "guid": "CBMizwFBVV95cUxPTFhuTVVxUVZueERDQUNpWDMxWktVVl9oZUYwZENnRThmODF4dUUtQzRzbVZVTzJxX3hpblMzU0xCbm80Xzh5bVdpa2VWMnZDRy1RRmZtS3I0U3lxeklKVmZka2VQbmItWWx6QWQ2dVhISjhVM18zUHUtX1dmeUtfQTUtYTE1TmlTQ0t1aDVBYzlTZ0ZhbHQyb1o2cFBSR0hkX3YtUGZIUU9zQ2I0aGVTd0xmYzFna1ZHWTQ1MXp0ZEVqWGZWTkNBS1N5NnpHdVk",
+    "searchedLabel": "breeam",
+    "matches": [
+      {
+        "labelId": "breeam",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "BREEAM"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
   },
   {
     "outletId": "google-news",
@@ -783,6 +875,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "Kitsap Sun",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYXF5OC1zZS12TVd4aWpoYXp0ZGIweXU4eGdJSmN4SkZ1ZkhpbFo3cWk0d2VIb0J0aVU2ODNQeWs4TDhTM1B2WVc3WHlRS0t1YVZtM1pxNk9hRlNVRUpiaWJFMTVnZE5iMlFXQUs1ZGZBNVhydmhmMmV0aTdENWxVSjA4aHA1SkMwZEVIU3kxT09IQjZhV2p5T013clZyT1o0MmZ2YXRaZkthTzBJTzBDM1FYbkpvM1ZRR1NWWDB3WGJQbkoxMlJSNXc0eGxJaFNCSUlaOWZwMDZxMUFF?oc=5",
+    "urlSlug": null,
+    "title": "Wattsipper by Summit Appliance Earns ENERGY STAR Certification On 120V Battery-Free Ranges",
+    "summary": "",
+    "publishedAt": "2026-12-10T15:45:11.000Z",
+    "categories": [],
+    "guid": "CBMi3AFBVV95cUxQYXF5OC1zZS12TVd4aWpoYXp0ZGIweXU4eGdJSmN4SkZ1ZkhpbFo3cWk0d2VIb0J0aVU2ODNQeWs4TDhTM1B2WVc3WHlRS0t1YVZtM1pxNk9hRlNVRUpiaWJFMTVnZE5iMlFXQUs1ZGZBNVhydmhmMmV0aTdENWxVSjA4aHA1SkMwZEVIU3kxT09IQjZhV2p5T013clZyT1o0MmZ2YXRaZkthTzBJTzBDM1FYbkpvM1ZRR1NWWDB3WGJQbkoxMlJSNXc0eGxJaFNCSUlaOWZwMDZxMUFF",
+    "searchedLabel": "energy-star",
+    "matches": [
+      {
+        "labelId": "energy-star",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ENERGY STAR"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Florida Today",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSE1wZTNjdlZEN3lVNzdvb1otbVZlbkxjV3BmbXFBNWxiSWxoNkx3Ny1lN1hhOW1SZE1oaUI1bFhMZU8zX2xUT3YtanRnTTJZem8xV1hwVjktMkNRNDQwdnVrWjVyOVFGZDNTVGJTRHRUYmpJRDJWWk1KSVZrWVlCamRnNjlDNi04UU9GekY0ZWFUX2t1Uzl1VW1QX1pNWkZITzFxWXZrbGgzbWV4RjFaQ3JpbGZUMnMwTVBLdGZram54ck9rQzFhd3NaeHExZFVLaFJISU5EeFdDaThPdnI3WA?oc=5",
@@ -1240,6 +1355,29 @@
       }
     ],
     "fetchedAt": "2026-12-16T17:30:01.332Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Desert Sun",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWURfWFp5RlRscHA5RXc5cDFsQURiWU1INmcxU2hKYjdyWWpOZlpZTDk3RGM2LWl2Nk8xa0xVNDNsZkhXblVYVzlvXzhjdVJxc3J5elVXNHVFaGZ1NXVWQ3dxSTZoWHFwcndjdG5LTjVhN01OakhpZ0JlT3ZDRmlONzg3Y1VoUkpGN2U2MHNkSUlySEVhZk5nUVdhb01kRlhDNm82SE94Y0NLZjhtOG8wdUxvS3ZvQjg?oc=5",
+    "urlSlug": null,
+    "title": "Spice Island Beach Resort achieves Green Globe Platinum status",
+    "summary": "",
+    "publishedAt": "2026-12-09T07:47:21.000Z",
+    "categories": [],
+    "guid": "CBMitwFBVV95cUxOWURfWFp5RlRscHA5RXc5cDFsQURiWU1INmcxU2hKYjdyWWpOZlpZTDk3RGM2LWl2Nk8xa0xVNDNsZkhXblVYVzlvXzhjdVJxc3J5elVXNHVFaGZ1NXVWQ3dxSTZoWHFwcndjdG5LTjVhN01OakhpZ0JlT3ZDRmlONzg3Y1VoUkpGN2U2MHNkSUlySEVhZk5nUVdhb01kRlhDNm82SE94Y0NLZjhtOG8wdUxvS3ZvQjg",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
   },
   {
     "outletId": "google-news",
@@ -2174,6 +2312,29 @@
       }
     ],
     "fetchedAt": "2026-12-05T15:53:12.109Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Tennessean",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSWRqR3Zlb2VxT1pvUkU2bjNGal9LZElYWkNLekMzVGp6SW44ckNpVlFDamdNUUs4Y1VrYkZaTTZnQ2hvcUFGMkV3NnFCdl9CQnZnb250dmlrZFFZeWoyVnZmdktSM2lkUGQyaVBDVmZ4aFo2UW44NjNNSXdhMk92NXlvaW5PMFlKTGxKdk03NzZrTUhjTVFkVEd5OEdzN0RBZk9QSWV0SlpiZ3BQYXhPMGtXZGpkVDRheEFQbGZQQ2J5ckROVmZPUWNxRkNBT3p0bW5CdTY2UWdHUnFtQ2twRDBlQU9nX0pTeUNsazR1c0xfVTg3ZmlsT1Z2MENxUQ?oc=5",
+    "urlSlug": null,
+    "title": "Fairmont Mara Safari Club Achieves Green Globe Recertification, Strengthening Its Commitment to Responsible Tourism",
+    "summary": "",
+    "publishedAt": "2026-12-04T15:29:10.000Z",
+    "categories": [],
+    "guid": "CBMi_gFBVV95cUxPSWRqR3Zlb2VxT1pvUkU2bjNGal9LZElYWkNLekMzVGp6SW44ckNpVlFDamdNUUs4Y1VrYkZaTTZnQ2hvcUFGMkV3NnFCdl9CQnZnb250dmlrZFFZeWoyVnZmdktSM2lkUGQyaVBDVmZ4aFo2UW44NjNNSXdhMk92NXlvaW5PMFlKTGxKdk03NzZrTUhjTVFkVEd5OEdzN0RBZk9QSWV0SlpiZ3BQYXhPMGtXZGpkVDRheEFQbGZQQ2J5ckROVmZPUWNxRkNBT3p0bW5CdTY2UWdHUnFtQ2twRDBlQU9nX0pTeUNsazR1c0xfVTg3ZmlsT1Z2MENxUQ",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-17T13:39:26.701Z"
   },
   {
     "outletId": "google-news",
@@ -9161,166 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "PR Newswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOUGkwMUNNNDFRcl9feFF6bExyd3N1LTN1VXMxNXNrd0pQR1NLY1BHbFlIWDVIMjMzc0tOdnVsQWVpRjk5eUh1YnZ2TWJoNDN4UWpaX05KazhnOU0xWEtGd3pLWnBJb2UzZHgxX3ByQTVvOXlPdTNCd2p6V1Q1bWpNYWNMOXpCYy1ULWplSG1iTGhHLXA3Vi1sN0JpQ1FjS2dKc1BES3BQSU05UHdjVUc5cHZWSEtFOFF5VU80MkVzbmRfV2J6ZkpRNWRmUkRpcUN1N3Q3QWhYUFRpY0E4ZDFnOGpBdldQcFJpaGYzSmZ0SXpHbHUwVDAxNEUxc29aa0hvQ0F5OFFrYkcweU9neXBySEpZQmxaQlgzMUFnZml1RlQ4dWhKajh1TUUzVFVMWERWOFhJZS1R?oc=5",
-    "urlSlug": null,
-    "title": "Crocs™ Achieves Cradle to Cradle Certified® Circularity Gold for the Classic Clog, Marking a New Milestone in Circular Design and Recycled Material Innovation",
-    "summary": "",
-    "publishedAt": "2026-11-04T14:30:00.000Z",
-    "categories": [],
-    "guid": "CBMitgJBVV95cUxOUGkwMUNNNDFRcl9feFF6bExyd3N1LTN1VXMxNXNrd0pQR1NLY1BHbFlIWDVIMjMzc0tOdnVsQWVpRjk5eUh1YnZ2TWJoNDN4UWpaX05KazhnOU0xWEtGd3pLWnBJb2UzZHgxX3ByQTVvOXlPdTNCd2p6V1Q1bWpNYWNMOXpCYy1ULWplSG1iTGhHLXA3Vi1sN0JpQ1FjS2dKc1BES3BQSU05UHdjVUc5cHZWSEtFOFF5VU80MkVzbmRfV2J6ZkpRNWRmUkRpcUN1N3Q3QWhYUFRpY0E4ZDFnOGpBdldQcFJpaGYzSmZ0SXpHbHUwVDAxNEUxc29aa0hvQ0F5OFFrYkcweU9neXBySEpZQmxaQlgzMUFnZml1RlQ4dWhKajh1TUUzVFVMWERWOFhJZS1R",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forest Stewardship Council (FSC)",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEpmQUtFTDZDUEJWd0FzTlZ6dll4VTF0dnB1Y2xjbjBlbmRsNl9ZWHpraHFVMHdRb3g0anowLVVSd0RCTXVQZ3NsN3BFbGh0VDRqQ3hYSXN6RVZsaVRnWTR0MTB0WFdtQzFjQk5HXzJIakdjcXh6V1Q2R3R4dHRNQlR5a3EwNXZPV2lFQURmcFB2eEhITnFab0ZB?oc=5",
-    "urlSlug": null,
-    "title": "FSC statement on Greenpeace Nordic report concerning Swedish forestry practices",
-    "summary": "",
-    "publishedAt": "2026-11-04T10:18:45.000Z",
-    "categories": [],
-    "guid": "CBMimgFBVV95cUxNSEpmQUtFTDZDUEJWd0FzTlZ6dll4VTF0dnB1Y2xjbjBlbmRsNl9ZWHpraHFVMHdRb3g0anowLVVSd0RCTXVQZ3NsN3BFbGh0VDRqQ3hYSXN6RVZsaVRnWTR0MTB0WFdtQzFjQk5HXzJIakdjcXh6V1Q2R3R4dHRNQlR5a3EwNXZPV2lFQURmcFB2eEhITnFab0ZB",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Trend Hunter",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85ZHJUX0RMYlFORWc3cHJGX2ViTnFyVE5Uak92bW1aY0dHbF80M2pmMlhuTWFpXzcyS2xpX1ZvS3cyeWlGcVdlSDY1dk1VQjM3TDhYb0pxZU8zUnlGOTR6OEl4S2pQOXZNYjkwbA?oc=5",
-    "urlSlug": null,
-    "title": "Daytime Aromatherapy Oils: HIQILI Pushes USDA Organic Lavender Beyond the Bedtime Routine",
-    "summary": "",
-    "publishedAt": "2026-11-04T08:46:25.000Z",
-    "categories": [],
-    "guid": "CBMibEFVX3lxTE85ZHJUX0RMYlFORWc3cHJGX2ViTnFyVE5Uak92bW1aY0dHbF80M2pmMlhuTWFpXzcyS2xpX1ZvS3cyeWlGcVdlSDY1dk1VQjM3TDhYb0pxZU8zUnlGOTR6OEl4S2pQOXZNYjkwbA",
-    "searchedLabel": "usda-organic",
-    "matches": [
-      {
-        "labelId": "usda-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "USDA Organic"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The National Law Review",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlBFNGdpanQwWnJ2SDlhRmt0dHhZM2FxUWhNa2d3V254V1ZjclAzbGxFUjZORDdjTXNiaU5iRWoxX09OWDJ1ZFlKbG1aczlodUpWSVBLdzFpZ2tEblBfTXBoWFlLN1lhLW1PcmEyVEVuR1lYNjlWWGFVYjVPM2d1S19RaHhmZ0oyemU5LURQaTFVX1Y1VFJVQndnUUd4cWtQQWxLc08xMExXeUI4VDE2b24tSQ?oc=5",
-    "urlSlug": null,
-    "title": "FSC Certified Excellence: Twist-HD Redefines Standards as a Professional Coffee Bag Tin Ties Company",
-    "summary": "",
-    "publishedAt": "2026-11-04T06:28:28.000Z",
-    "categories": [],
-    "guid": "CBMiswFBVV95cUxPTlBFNGdpanQwWnJ2SDlhRmt0dHhZM2FxUWhNa2d3V254V1ZjclAzbGxFUjZORDdjTXNiaU5iRWoxX09OWDJ1ZFlKbG1aczlodUpWSVBLdzFpZ2tEblBfTXBoWFlLN1lhLW1PcmEyVEVuR1lYNjlWWGFVYjVPM2d1S19RaHhmZ0oyemU5LURQaTFVX1Y1VFJVQndnUUd4cWtQQWxLc08xMExXeUI4VDE2b24tSQ",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "PR Newswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPanNmb01GbHJudU9FdnlKbFMwNWN6QkJXZm14QzVDT1lhY0xjUEFaa05ndTZpX01UeVBaSE1oZFB4bHNXT1JKUVRqT2E1aFZ4cFJHbno4dGV4dFdGcEdHQ21jc3BlLTgxN0tCNllzTWZaR0JvMGp4bTBjZC12eGIyT0J2cV82OE5GWnNFNHFuMHpTcjktSXF3Slh2anBnaUVzNF9ZSmpXUzlKWGxqWVBzX1VSbE01RFFaTVc2MW5ZNXdndzRVUkxJcnM4X0ROTzZLX3dpQnNjdnhqdGZwVmNHTlFlVDREb29nZnc?oc=5",
-    "urlSlug": null,
-    "title": "Experience Sustainable Hospitality at Pullman Danang Beach Resort, Proudly Green Key-Certified",
-    "summary": "",
-    "publishedAt": "2026-11-04T05:50:09.000Z",
-    "categories": [],
-    "guid": "CBMi6gFBVV95cUxPanNmb01GbHJudU9FdnlKbFMwNWN6QkJXZm14QzVDT1lhY0xjUEFaa05ndTZpX01UeVBaSE1oZFB4bHNXT1JKUVRqT2E1aFZ4cFJHbno4dGV4dFdGcEdHQ21jc3BlLTgxN0tCNllzTWZaR0JvMGp4bTBjZC12eGIyT0J2cV82OE5GWnNFNHFuMHpTcjktSXF3Slh2anBnaUVzNF9ZSmpXUzlKWGxqWVBzX1VSbE01RFFaTVc2MW5ZNXdndzRVUkxJcnM4X0ROTzZLX3dpQnNjdnhqdGZwVmNHTlFlVDREb29nZnc",
-    "searchedLabel": "green-key",
-    "matches": [
-      {
-        "labelId": "green-key",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Key"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Comunicaffe International",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmY2MXNYVnlaTDdlQUVVYnVmVnNRZmZpX2ozRDV0UlJxd1c4Y2RXVEJYb1FXZnBudGNTYmhtYUUyUU9BWDJ5dVBseDA5XzhZaGVTRXpUWElIZEtkLXVXSUpXT1U3N1hHV0ItQ1dMU2pfOHRiYzZ1bm1CZ3lGMGJ5V1k2d01UbFhmMENrV1l4ZVdWLWNIWGcyLXNfbVZWVnZrMFVpenpmZDJsTlQyZU1URWtNNDFtTXdQd3Nr?oc=5",
-    "urlSlug": null,
-    "title": "New Rainforest Alliance Report helps producers turn EUDR readiness into market opportunity",
-    "summary": "",
-    "publishedAt": "2026-11-03T23:40:58.000Z",
-    "categories": [],
-    "guid": "CBMiuwFBVV95cUxQUmY2MXNYVnlaTDdlQUVVYnVmVnNRZmZpX2ozRDV0UlJxd1c4Y2RXVEJYb1FXZnBudGNTYmhtYUUyUU9BWDJ5dVBseDA5XzhZaGVTRXpUWElIZEtkLXVXSUpXT1U3N1hHV0ItQ1dMU2pfOHRiYzZ1bm1CZ3lGMGJ5V1k2d01UbFhmMENrV1l4ZVdWLWNIWGcyLXNfbVZWVnZrMFVpenpmZDJsTlQyZU1URWtNNDFtTXdQd3Nr",
-    "searchedLabel": "rainforest-alliance",
-    "matches": [
-      {
-        "labelId": "rainforest-alliance",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Rainforest Alliance"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forest Stewardship Council (FSC)",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85cnF5WVZFRWtYaktQbkhGQW1ER0ZUb3hmQkdaTU95Z3pFM0ppOFE0ZjV1czVNZHd2LU1BWW9qenBDQlpabUIyVi1JNHU?oc=5",
-    "urlSlug": null,
-    "title": "All Belarussian FSC certificates will have to be terminated",
-    "summary": "",
-    "publishedAt": "2026-11-03T18:28:15.000Z",
-    "categories": [],
-    "guid": "CBMiTEFVX3lxTE85cnF5WVZFRWtYaktQbkhGQW1ER0ZUb3hmQkdaTU95Z3pFM0ppOFE0ZjV1czVNZHd2LU1BWW9qenBDQlpabUIyVi1JNHU",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-15T14:14:02.984Z"
   }
 ]
