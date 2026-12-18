@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "The Citizen",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0owUVJQUGJsenVlckVnaXE3dEg4VmlMdHk4aHhITVhmNkpuRkRFSE1nZ05WY29MM0l3XzNQWDBsY19CSGwxeWxON1FTYXkyci1yMTdJZTJxX1ZOc0xwR3JScl9yeVExQWhQTGNrSnBwNTdoTEhhcFFsb3p2aGVaVk9nd3hmQUd3R1EyTkpLZU9NS1VFeFV4T01QRjNBeDMyelRZMThpaFI3SXhLbTFQTHdVQmxHdFpIT3RZaWpkTXh2cHdqdUE?oc=5",
+    "urlSlug": null,
+    "title": "Blue Flag beaches explained: What the flag means – and what happens after rain - LNN - Network News",
+    "summary": "",
+    "publishedAt": "2026-12-18T12:32:27.000Z",
+    "categories": [],
+    "guid": "CBMixgFBVV95cUxQX0owUVJQUGJsenVlckVnaXE3dEg4VmlMdHk4aHhITVhmNkpuRkRFSE1nZ05WY29MM0l3XzNQWDBsY19CSGwxeWxON1FTYXkyci1yMTdJZTJxX1ZOc0xwR3JScl9yeVExQWhQTGNrSnBwNTdoTEhhcFFsb3p2aGVaVk9nd3hmQUd3R1EyTkpLZU9NS1VFeFV4T01QRjNBeDMyelRZMThpaFI3SXhLbTFQTHdVQmxHdFpIT3RZaWpkTXh2cHdqdUE",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Inventiva",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFdsZXZpeFFoTlplOHZzd2hndXdzdmR1dkJGTTUxVTUtdE1wY2xYb1F4aG9idm5pWGVHVjZRcnhuU3pQZWs3QWxFX2VaR1RsT0dzRVBCV3Z6Z1ZGVUhlTmVaUXVYSU1VS1gya2xWcWxOMjl6aXU1dEctRVZxdGFIbkNtNjBLWXVBSzhNa2NCTVlJQURG?oc=5",
+    "urlSlug": null,
+    "title": "Top 10 Best LEED Consulting Companies In India In 2027",
+    "summary": "",
+    "publishedAt": "2026-12-18T11:22:56.000Z",
+    "categories": [],
+    "guid": "CBMilAFBVV95cUxOTFdsZXZpeFFoTlplOHZzd2hndXdzdmR1dkJGTTUxVTUtdE1wY2xYb1F4aG9idm5pWGVHVjZRcnhuU3pQZWs3QWxFX2VaR1RsT0dzRVBCV3Z6Z1ZGVUhlTmVaUXVYSU1VS1gya2xWcWxOMjl6aXU1dEctRVZxdGFIbkNtNjBLWXVBSzhNa2NCTVlJQURG",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Data Portuaria",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlI0NDB2OHhxTEhfczdpa29uVG9LTHhNTHR2Nm9tZWRNN3NyXzZrT1pQeDd2UjNRM1M2M2Fkd3ZmSG10b2Nvb2V0ZEpVQ0dwaWw1aThtamp5cVp0dmE4cHlPTkVlbGdBQU9Mb3NMNGdYRUc4bGxrcjE1TzQweTNBZjFqUEE0VWNnS3UwUXBGUERGaXJMdV84WWNnZDdCcFFLVzQxLVRJTkdPR1hlWm1sVVJMa0lER3ExY1hKUThON0NLUE92am5YLVBPMWlkekdIdExvUEppLTZjc2hLQ0pXUzhsVGh5WVZ6Qk80Y2pn?oc=5",
+    "urlSlug": null,
+    "title": "New building connecting two offices in Aalst achieves BREEAM Excellent certification",
+    "summary": "",
+    "publishedAt": "2026-12-18T10:50:06.000Z",
+    "categories": [],
+    "guid": "CBMi7gFBVV95cUxQUlI0NDB2OHhxTEhfczdpa29uVG9LTHhNTHR2Nm9tZWRNN3NyXzZrT1pQeDd2UjNRM1M2M2Fkd3ZmSG10b2Nvb2V0ZEpVQ0dwaWw1aThtamp5cVp0dmE4cHlPTkVlbGdBQU9Mb3NMNGdYRUc4bGxrcjE1TzQweTNBZjFqUEE0VWNnS3UwUXBGUERGaXJMdV84WWNnZDdCcFFLVzQxLVRJTkdPR1hlWm1sVVJMa0lER3ExY1hKUThON0NLUE92am5YLVBPMWlkekdIdExvUEppLTZjc2hLQ0pXUzhsVGh5WVZ6Qk80Y2pn",
+    "searchedLabel": "breeam",
+    "matches": [
+      {
+        "labelId": "breeam",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "BREEAM"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Robot Report",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHQxc2ZOekJ1YkVwMXpwY1dBS01IbVJzTGxEWjYzbWxvSU9ieFY2VHZfbjNpLUpKZlFPSVNsX3NzajgtYUhDUFFPLUl0MC1QMjlfUjE1N2doVHRkQ3hPbXNhTnd1T0dKd3RlT0phejh6NVF6ZUFmblpEckpaeDhYdnY0WjNWSHRlZThnWTNVTG9oREsxSk5LVTh0dzJqUDVI?oc=5",
+    "urlSlug": null,
+    "title": "Dematic’s Multishuttle 2 earns Cradle to Cradle Bronze certification",
+    "summary": "",
+    "publishedAt": "2026-12-18T02:34:36.000Z",
+    "categories": [],
+    "guid": "CBMioAFBVV95cUxNMHQxc2ZOekJ1YkVwMXpwY1dBS01IbVJzTGxEWjYzbWxvSU9ieFY2VHZfbjNpLUpKZlFPSVNsX3NzajgtYUhDUFFPLUl0MC1QMjlfUjE1N2doVHRkQ3hPbXNhTnd1T0dKd3RlT0phejh6NVF6ZUFmblpEckpaeDhYdnY0WjNWSHRlZThnWTNVTG9oREsxSk5LVTh0dzJqUDVI",
+    "searchedLabel": "cradle-to-cradle",
+    "matches": [
+      {
+        "labelId": "cradle-to-cradle",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Cradle to Cradle"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "U.S. Green Building Council (USGBC)",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQk1aUy1JbVV5SkdweGpnUl8zbGlqQ0VxcHJuQVo5OE56NmtFLU5xRGVtVlZGT2lqQnRhT00xZnhDejktMDF2Qk9rRVJRTk12aHlnRmlMTEVhZF8zdGZBLWV2UzZpZFFxMHFtTUlrY2lScEVmLUZqTmcwOGJNN1I4MVBBdFF3M1ZQcnRyc1B2RHZSN2NpRmFOZ3hqYXl6ZWZ1OTc0RjR0OFpaUQ?oc=5",
+    "urlSlug": null,
+    "title": "USGBC headquarters earns triple Platinum recertification in LEED, TRUE and WELL",
+    "summary": "",
+    "publishedAt": "2026-12-17T16:07:41.000Z",
+    "categories": [],
+    "guid": "CBMiqgFBVV95cUxPQk1aUy1JbVV5SkdweGpnUl8zbGlqQ0VxcHJuQVo5OE56NmtFLU5xRGVtVlZGT2lqQnRhT00xZnhDejktMDF2Qk9rRVJRTk12aHlnRmlMTEVhZF8zdGZBLWV2UzZpZFFxMHFtTUlrY2lScEVmLUZqTmcwOGJNN1I4MVBBdFF3M1ZQcnRyc1B2RHZSN2NpRmFOZ3hqYXl6ZWZ1OTc0RjR0OFpaUQ",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Milwaukee Journal Sentinel",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3QxdWxBQ09oYU5qeV9KbDhQNHFFaUoteXlGd09TOHNRVHo5MWl6ZElCZnM1Q2hFV1NiZWxEMmcxb0dQZFhRVHZCYlRNX3c3cFBKbFc0N0hMTXh5VnFXc25fUDJST2dnVTNpbklwcFViMG85U2xTazhUSGt3NEV2NUMxcG0yN1pIcnJsSTljeFZxTFo5STNVdU9lckJaOEZzdnEtNlNhQnkzU0pzdVF6SEItNVpRUkYzWWVjcWFBMGp3dUhrUnBwZ3dGc2piV05WZEpNcGR2bnhOSEowb2c?oc=5",
+    "urlSlug": null,
+    "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T14:44:25.000Z",
+    "categories": [],
+    "guid": "CBMi3gFBVV95cUxNb3QxdWxBQ09oYU5qeV9KbDhQNHFFaUoteXlGd09TOHNRVHo5MWl6ZElCZnM1Q2hFV1NiZWxEMmcxb0dQZFhRVHZCYlRNX3c3cFBKbFc0N0hMTXh5VnFXc25fUDJST2dnVTNpbklwcFViMG85U2xTazhUSGt3NEV2NUMxcG0yN1pIcnJsSTljeFZxTFo5STNVdU9lckJaOEZzdnEtNlNhQnkzU0pzdVF6SEItNVpRUkYzWWVjcWFBMGp3dUhrUnBwZ3dGc2piV05WZEpNcGR2bnhOSEowb2c",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "WWD",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXk1VDFCZ0xUMnJqam45bnA0TlF2ZWVaTFdFbGJtY1pDekh3RkNhUGlMUnhIVHBIeGRyZ2lMWld2TFNwelNSQVZVYU94d1hoR2lQNW5hNmxsblI2aHpiUjc0X3VvemctOWNBbUl3RHBIMlVxYndpX1g4dS14ejdGMTVoV3RROEozMTJQaGxzYXBRNHg1ZV9yYUJNX21iNk5TSVhsUk9vR2J5Y0JueldwRWd5X0IwQQ?oc=5",
@@ -21,6 +159,29 @@
       }
     ],
     "fetchedAt": "2026-12-17T13:39:26.701Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Bio Eco Actual",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdERvSUdGZXlFNDNPVW5senBndHhsQlNJSzZJaldmcXFGVDdGMjJuNzU4NTcteEJBM2ZGeVhqODN3ekttMUNjcjN6Z19rUkkzWWhNRVVlQ2Y0RTBiZm1oMDM3WGRKRTRYN2NraDNKaUJBbEJDOXg0S3dKQ1pSM3h4cg?oc=5",
+    "urlSlug": null,
+    "title": "UK: Weleda introduces three NATRUE-certified sheet masks with plant-based exosomes",
+    "summary": "",
+    "publishedAt": "2026-12-17T07:12:33.000Z",
+    "categories": [],
+    "guid": "CBMigAFBVV95cUxPdERvSUdGZXlFNDNPVW5senBndHhsQlNJSzZJaldmcXFGVDdGMjJuNzU4NTcteEJBM2ZGeVhqODN3ekttMUNjcjN6Z19rUkkzWWhNRVVlQ2Y0RTBiZm1oMDM3WGRKRTRYN2NraDNKaUJBbEJDOXg0S3dKQ1pSM3h4cg",
+    "searchedLabel": "natrue",
+    "matches": [
+      {
+        "labelId": "natrue",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "NaTrue"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
   },
   {
     "outletId": "google-news",
@@ -205,6 +366,29 @@
       }
     ],
     "fetchedAt": "2026-12-16T17:30:01.332Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Forest Stewardship Council (FSC)",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT1BUS1kxRXJWOWxPY0RteUpoNDhabTYzZVB6MmxKdWZpUkhBVDZycGtfQzlKbnhON213aGlhb3JxX1B0M2k2NDU3eEVoWHhrNzJGWDZkTTh0MmlodWhLLVhJT2w3dHdzUjEtcnNYNlJxb1ZOUFlZbi13N1gzWW9DenpZN2I4SWdMY2NVaEk4dmtuazJo?oc=5",
+    "urlSlug": null,
+    "title": "Lidl & Kaufland Asia and FSC announce partnership to support forest protection in Vietnam",
+    "summary": "",
+    "publishedAt": "2026-12-16T09:34:35.000Z",
+    "categories": [],
+    "guid": "CBMilAFBVV95cUxPT1BUS1kxRXJWOWxPY0RteUpoNDhabTYzZVB6MmxKdWZpUkhBVDZycGtfQzlKbnhON213aGlhb3JxX1B0M2k2NDU3eEVoWHhrNzJGWDZkTTh0MmlodWhLLVhJT2w3dHdzUjEtcnNYNlJxb1ZOUFlZbi13N1gzWW9DenpZN2I4SWdMY2NVaEk4dmtuazJo",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
   },
   {
     "outletId": "google-news",
@@ -412,6 +596,29 @@
       }
     ],
     "fetchedAt": "2026-12-13T22:05:51.925Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "New Age BD",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BVFI0SzVCeWRFREZPQVFFWFZGSEd0aVhUbzk0bXhOb1c4aEJmUDJfRl9oZVBLbDZfVXhNTHA2RWNIaUgxU3BsbW5DMDBFOVJ2Q0JvUW4zbzRvWVlYYm9WYjNtdW9sTmxIbHNuYW1BaVVMSEY1?oc=5",
+    "urlSlug": null,
+    "title": "3 more factories obtain LEED certificates",
+    "summary": "",
+    "publishedAt": "2026-12-12T15:33:00.000Z",
+    "categories": [],
+    "guid": "CBMidEFVX3lxTE1BVFI0SzVCeWRFREZPQVFFWFZGSEd0aVhUbzk0bXhOb1c4aEJmUDJfRl9oZVBLbDZfVXhNTHA2RWNIaUgxU3BsbW5DMDBFOVJ2Q0JvUW4zbzRvWVlYYm9WYjNtdW9sTmxIbHNuYW1BaVVMSEY1",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
   },
   {
     "outletId": "google-news",
@@ -872,6 +1079,29 @@
       }
     ],
     "fetchedAt": "2026-12-16T17:30:01.332Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Cincinnati Enquirer",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUzNTd20zLS1uTUdGQmcyMjhEX2ktZ0pkZm5yMExIM2lsUlF0R21qU1BGcFNzYjh3NHJjdFc3Tk5pU3hlclRUN0V2QW5fbE4wUWxfRnFDYVZpaG5iZFZEaWFHQk9MWUxPRktxaFA5blFKTXVVa2VJRk9yZjJWaWFER2JkWUtPWW1CTEkwaDktLWJnV05hUkhVdy0wOVk3U2NJWFh3cXRlSXc0cWQtWHRCMzNQNkhvTTFPTGhpbTlCWXdXN1VGWS00NVpyVjJYdXlzb1I4RGFCTE1Pd1pKdHc?oc=5",
+    "urlSlug": null,
+    "title": "Wattsipper by Summit Appliance Earns ENERGY STAR Certification On 120V Battery-Free Ranges",
+    "summary": "",
+    "publishedAt": "2026-12-10T15:46:40.000Z",
+    "categories": [],
+    "guid": "CBMi3gFBVV95cUxOUzNTd20zLS1uTUdGQmcyMjhEX2ktZ0pkZm5yMExIM2lsUlF0R21qU1BGcFNzYjh3NHJjdFc3Tk5pU3hlclRUN0V2QW5fbE4wUWxfRnFDYVZpaG5iZFZEaWFHQk9MWUxPRktxaFA5blFKTXVVa2VJRk9yZjJWaWFER2JkWUtPWW1CTEkwaDktLWJnV05hUkhVdy0wOVk3U2NJWFh3cXRlSXc0cWQtWHRCMzNQNkhvTTFPTGhpbTlCWXdXN1VGWS00NVpyVjJYdXlzb1I4RGFCTE1Pd1pKdHc",
+    "searchedLabel": "energy-star",
+    "matches": [
+      {
+        "labelId": "energy-star",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ENERGY STAR"
+      }
+    ],
+    "fetchedAt": "2026-12-18T13:12:35.931Z"
   },
   {
     "outletId": "google-news",
@@ -9092,235 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-16T16:16:56.441Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Irish Examiner",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50TDNVbDgtY1pxSUFOeTBLUUdaNGpUdEo0V0hJdVhHVVJkMHJpbUZiN0drUzU2RGNOdlJZbTg4Skk1c0RtaEpNaHRrQ19QUFFzWmh1aEhabGxlX2RsV0hIbGRPQW11cHRoTEszVkxXYlY0WlVKcXc?oc=5",
-    "urlSlug": null,
-    "title": "Dairy brand Glenisk achieves B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-11-05T07:35:00.000Z",
-    "categories": [],
-    "guid": "CBMidkFVX3lxTE50TDNVbDgtY1pxSUFOeTBLUUdaNGpUdEo0V0hJdVhHVVJkMHJpbUZiN0drUzU2RGNOdlJZbTg4Skk1c0RtaEpNaHRrQ19QUFFzWmh1aEhabGxlX2RsV0hIbGRPQW11cHRoTEszVkxXYlY0WlVKcXc",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Shropshire Star",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnZLSFgwOWNSc0IyOGpvTmptbWZPM0RLaEpsajI5N0NQMVhTNEFtOGdUeUNrMUt0Rmc1RjZTMUczeUlQU1VxUHNrUUxNU1UtdVhmRnRFUkd1aFM1bUd0ZzN1SG5sX3ptRUtUeGdqQ3BYM2ZkVnZBemxXckhVWDlhY3JuYTRyeEY3S3NTZE5VTWlHUlF4c3JZc1NpZ0U?oc=5",
-    "urlSlug": null,
-    "title": "Shrewsbury-based law firm achieves B Corp status",
-    "summary": "",
-    "publishedAt": "2026-11-05T02:00:00.000Z",
-    "categories": [],
-    "guid": "CBMinAFBVV95cUxPWnZLSFgwOWNSc0IyOGpvTmptbWZPM0RLaEpsajI5N0NQMVhTNEFtOGdUeUNrMUt0Rmc1RjZTMUczeUlQU1VxUHNrUUxNU1UtdVhmRnRFUkd1aFM1bUd0ZzN1SG5sX3ptRUtUeGdqQ3BYM2ZkVnZBemxXckhVWDlhY3JuYTRyeEY3S3NTZE5VTWlHUlF4c3JZc1NpZ0U",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "travelweekly.com.au",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDIyUGcxSnF5bnRoU1UwdVdhZ0drRUloNUR0X3BmYkR1NTN2NDF2a1ItcjdIcjZDNV9yb19tMElUN1B2bUlieFNFQmN4UERCd3lLVjQ4aXdCQ1ZielVQVEdfend1WGJ4TVFraVFVUFVTem03YzZvQXBFaE5Dd0hHWnppZ1VpRTIzUGtUU1owYXp5RlN3LV8xVTg1X25KYzhBNGdwMzVHd1Bwdw?oc=5",
-    "urlSlug": null,
-    "title": "Reflections becomes first Australian holiday park group to earn B Corp status",
-    "summary": "",
-    "publishedAt": "2026-11-05T00:57:15.000Z",
-    "categories": [],
-    "guid": "CBMiqgFBVV95cUxPUDIyUGcxSnF5bnRoU1UwdVdhZ0drRUloNUR0X3BmYkR1NTN2NDF2a1ItcjdIcjZDNV9yb19tMElUN1B2bUlieFNFQmN4UERCd3lLVjQ4aXdCQ1ZielVQVEdfend1WGJ4TVFraVFVUFVTem03YzZvQXBFaE5Dd0hHWnppZ1VpRTIzUGtUU1owYXp5RlN3LV8xVTg1X25KYzhBNGdwMzVHd1Bwdw",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Medianet News Hub",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1RPaFBMRWRBNWgyZmxxS3lwclBBdlhvUFpCSTdLRzhOUW1HODJFcjFMYldhQThNamcyQkpMRHJ2YS11M29wWlBZXzRCTW9lZFp5RjFhbFhlX1NVRlQ1NVZMbjFUeXB5ejRfSTAzVDRqRnBhbC15SWFUVVBHd1ZFWkx2Y29tZ1l2QzJPd0RCMDJQOGZHTWtfLWU1Z2RZcDVULWVRcXJWQ2U3WEUtOXVqemhiZ21Wb0cyY2F4OVFn?oc=5",
-    "urlSlug": null,
-    "title": "Reflections the first holiday park group in Australia to make B Corp list",
-    "summary": "",
-    "publishedAt": "2026-11-04T19:15:08.000Z",
-    "categories": [],
-    "guid": "CBMivgFBVV95cUxNN1RPaFBMRWRBNWgyZmxxS3lwclBBdlhvUFpCSTdLRzhOUW1HODJFcjFMYldhQThNamcyQkpMRHJ2YS11M29wWlBZXzRCTW9lZFp5RjFhbFhlX1NVRlQ1NVZMbjFUeXB5ejRfSTAzVDRqRnBhbC15SWFUVVBHd1ZFWkx2Y29tZ1l2QzJPd0RCMDJQOGZHTWtfLWU1Z2RZcDVULWVRcXJWQ2U3WEUtOXVqemhiZ21Wb0cyY2F4OVFn",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Breaking Travel News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlFXbERGRHk1Rnp4aHVNbFNCd3FlclRKQ3ZtaHFkSzVrZlV0eDhHTHRwb2xJZXlrSS10TFE5djRzNFcwWVlWRlFuYUdBQWJLRzlsakZCcG5lak5yNUVmbDNPSnRlRnZkWFBjRzFjM0F4X2VObjVka1F4WC1QajVBak9DYjlMcXNybWZONExpeHViMUw1TFdR?oc=5",
-    "urlSlug": null,
-    "title": "Brazil Increases Blue Flag Beach Certifications News",
-    "summary": "",
-    "publishedAt": "2026-11-04T19:00:35.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxQdlFXbERGRHk1Rnp4aHVNbFNCd3FlclRKQ3ZtaHFkSzVrZlV0eDhHTHRwb2xJZXlrSS10TFE5djRzNFcwWVlWRlFuYUdBQWJLRzlsakZCcG5lak5yNUVmbDNPSnRlRnZkWFBjRzFjM0F4X2VObjVka1F4WC1QajVBak9DYjlMcXNybWZONExpeHViMUw1TFdR",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Golf Wire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXdjhyaUZtUmJON1JiTjc1R0JVWnFQTjlRdDNkNUJ3dGNVVnRkanF1bTFZWXhUYkVNdHRUaS0tc2xWdWROSjRSd1hHVm5zSWZ4dUloc2V5VXBJOWxEM0JtNzlmaFp2UTZxNEFLazFqVQ?oc=5",
-    "urlSlug": null,
-    "title": "Audubon International Adds Golf Tech Hotline, Field Notes Newsletter to Member Support Program",
-    "summary": "",
-    "publishedAt": "2026-11-04T19:00:22.000Z",
-    "categories": [],
-    "guid": "CBMib0FVX3lxTFBXdjhyaUZtUmJON1JiTjc1R0JVWnFQTjlRdDNkNUJ3dGNVVnRkanF1bTFZWXhUYkVNdHRUaS0tc2xWdWROSjRSd1hHVm5zSWZ4dUloc2V5VXBJOWxEM0JtNzlmaFp2UTZxNEFLazFqVQ",
-    "searchedLabel": "audubon-international",
-    "matches": [
-      {
-        "labelId": "audubon-international",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Audubon International"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "GuruFocus",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMzQxQVE0RDBYdWJfbi1OTzg2TlQ3OGtuODY2TUFBcGJMWVNpaXBHcmFweWVpWlIweE1mYmY2a3pwT1ZTSUpiVVpKZU0zNkNYQmd3QnVEenZzOTg0MXA5QWJObTVmdVpGQlZWcjlxcTJaTkQwYlhJWFZJVVB2Q0M2V1ZNQXBzU2ZmcDhvSWxkSDJ3UkZsVkVsVmNxZTZyM1ktdTZzRmFVR2QzNFQwVHgzbXFjdHBpLW9uZVNfREpoMlB1S3o0dU1wM2tMZ3NqXzZ6S1Mtay14bjdpOWdTRzBHUHR5ai1yV0loSm8zdEZ1RkplbS1rYW9laVBDMncxck43eTZ6QWE5UTlleUJUaThPRFpkZUhkRnpzRG5TaWh6cw?oc=5",
-    "urlSlug": null,
-    "title": "Crocs™ Achieves Cradle to Cradle Certified® Circularity Gold for",
-    "summary": "",
-    "publishedAt": "2026-11-04T16:34:23.000Z",
-    "categories": [],
-    "guid": "CBMinwJBVV95cUxNMzQxQVE0RDBYdWJfbi1OTzg2TlQ3OGtuODY2TUFBcGJMWVNpaXBHcmFweWVpWlIweE1mYmY2a3pwT1ZTSUpiVVpKZU0zNkNYQmd3QnVEenZzOTg0MXA5QWJObTVmdVpGQlZWcjlxcTJaTkQwYlhJWFZJVVB2Q0M2V1ZNQXBzU2ZmcDhvSWxkSDJ3UkZsVkVsVmNxZTZyM1ktdTZzRmFVR2QzNFQwVHgzbXFjdHBpLW9uZVNfREpoMlB1S3o0dU1wM2tMZ3NqXzZ6S1Mtay14bjdpOWdTRzBHUHR5ai1yV0loSm8zdEZ1RkplbS1rYW9laVBDMncxck43eTZ6QWE5UTlleUJUaThPRFpkZUhkRnpzRG5TaWh6cw",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Retail Times",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkZKOVJSRzhqUGVzd1llbVZpUnNSTHlTYVFFaXVXUERuVjNqWktodC00TjllWURldTJhczVUdEdZU29MRXRDdWNWSC1rR3Nha2owaERVOFY2dmNDUWF4TDBhNEVqSGgtcEZfTDlidzlUdkRvNzJDN1IwcW1aRU5sYnU4akFzSmRIYVRkemZTUW8xY2RCMXptUFhHdDdUb3p3WHc?oc=5",
-    "urlSlug": null,
-    "title": "Welcome Break’s Rotherham MSA facility achieves LEED v4 Gold Certification",
-    "summary": "",
-    "publishedAt": "2026-11-04T16:28:56.000Z",
-    "categories": [],
-    "guid": "CBMiogFBVV95cUxNYkZKOVJSRzhqUGVzd1llbVZpUnNSTHlTYVFFaXVXUERuVjNqWktodC00TjllWURldTJhczVUdEdZU29MRXRDdWNWSC1rR3Nha2owaERVOFY2dmNDUWF4TDBhNEVqSGgtcEZfTDlidzlUdkRvNzJDN1IwcW1aRU5sYnU4akFzSmRIYVRkemZTUW8xY2RCMXptUFhHdDdUb3p3WHc",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Golf Course Industry",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFJ2WHdPVWVQZDFiX3RkcXZxWlVpQnRHM1FXU3plZm51LThPbnNodnZLVnVHeXF3NS1HeXF2VUhUSnVlMGpsb2VINHZTekdXLXJOT1FNQVJ1QnYtYkF0N01rSGlWc0pONVNpbF9PZkhLbm9KR3dZQXNMcXpCbHFLeVBSVlNOY2k0Ukw5RVY2cXE?oc=5",
-    "urlSlug": null,
-    "title": "Saadiyat Beach Golf Club retains Audubon International certification",
-    "summary": "",
-    "publishedAt": "2026-11-04T15:59:00.000Z",
-    "categories": [],
-    "guid": "CBMikAFBVV95cUxNUFJ2WHdPVWVQZDFiX3RkcXZxWlVpQnRHM1FXU3plZm51LThPbnNodnZLVnVHeXF3NS1HeXF2VUhUSnVlMGpsb2VINHZTekdXLXJOT1FNQVJ1QnYtYkF0N01rSGlWc0pONVNpbF9PZkhLbm9KR3dZQXNMcXpCbHFLeVBSVlNOY2k0Ukw5RVY2cXE",
-    "searchedLabel": "audubon-international",
-    "matches": [
-      {
-        "labelId": "audubon-international",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Audubon International"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Pluang",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1pGdVVCTHBHbG1XZlF2cE1EOWxfOWtvZUhmQ0ZiVzkzX1RMZ3pSa1Utcks2eGpNYzB4YUlscW43R3RFWkREOGFmMVN5NFJqTl9mbGNJMGNYQnJsWG42Ui1CQS1rdjhFbHRqRmI1TkNrNWxlM2xSdVBwOVJ0bF9LVDF3ZWZzU2Q3M05ldndFX3JiaW5SbGRPR0JnQ0tmS2VOWnhtbndkdzNPcHc?oc=5",
-    "urlSlug": null,
-    "title": "Crocs' Classic Clog earns Cradle to Cradle Gold certification for circular design with up to 42% recycled material.",
-    "summary": "",
-    "publishedAt": "2026-11-04T14:44:15.000Z",
-    "categories": [],
-    "guid": "CBMiqwFBVV95cUxNS1pGdVVCTHBHbG1XZlF2cE1EOWxfOWtvZUhmQ0ZiVzkzX1RMZ3pSa1Utcks2eGpNYzB4YUlscW43R3RFWkREOGFmMVN5NFJqTl9mbGNJMGNYQnJsWG42Ui1CQS1rdjhFbHRqRmI1TkNrNWxlM2xSdVBwOVJ0bF9LVDF3ZWZzU2Q3M05ldndFX3JiaW5SbGRPR0JnQ0tmS2VOWnhtbndkdzNPcHc",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-04T14:48:22.715Z"
   }
 ]
