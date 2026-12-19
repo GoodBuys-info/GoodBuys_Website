@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "The Nature Conservancy",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o1ZkxyVDdmWDdXXzZfY3I5S3VUZ2o1OExuWEdZTnc0Sk1aaDgyUnlRbFRFenN1YVdmbEJNaW04M1hIWmhOWi1rSHlyOFhOLTRzYklhVUhtRlpoWkNXRDhUM0ZQcnFRTXIwUFNzQWV6V3RwT3c5b1lVajNmSnhpX1BVQUVyYlk?oc=5",
+    "urlSlug": null,
+    "title": "TNC Responds to MSC Fisheries Program Revision",
+    "summary": "",
+    "publishedAt": "2026-12-19T07:08:58.000Z",
+    "categories": [],
+    "guid": "CBMihwFBVV95cUxOT2o1ZkxyVDdmWDdXXzZfY3I5S3VUZ2o1OExuWEdZTnc0Sk1aaDgyUnlRbFRFenN1YVdmbEJNaW04M1hIWmhOWi1rSHlyOFhOLTRzYklhVUhtRlpoWkNXRDhUM0ZQcnFRTXIwUFNzQWV6V3RwT3c5b1lVajNmSnhpX1BVQUVyYlk",
+    "searchedLabel": "msc",
+    "matches": [
+      {
+        "labelId": "msc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "MSC"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Produce Business",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVV3NWQ0UDdvMDJaX3ZNeDNIUEJMUFlUajA0dmhfN0xEUTJNRzE4cnFFRmpkSlotU0JlRkpUUzdXa2FQUHhNa09ub1RTMVNBY3N5ZHZlYlhPbzZUSEVyNElJTUxvTmQ1SzdLWGdYTXY2azhHWTZwRDNSdGtvUWNKclY4c1dEeUg1eUEyeDFtRmdxeHlCR1dDN3g3bGJhMkxxMXhlTg?oc=5",
+    "urlSlug": null,
+    "title": "IMG Citrus Becomes Florida’s First Fair Trade Certified Citrus Grower",
+    "summary": "",
+    "publishedAt": "2026-12-19T02:19:01.000Z",
+    "categories": [],
+    "guid": "CBMipAFBVV95cUxNNVV3NWQ0UDdvMDJaX3ZNeDNIUEJMUFlUajA0dmhfN0xEUTJNRzE4cnFFRmpkSlotU0JlRkpUUzdXa2FQUHhNa09ub1RTMVNBY3N5ZHZlYlhPbzZUSEVyNElJTUxvTmQ1SzdLWGdYTXY2azhHWTZwRDNSdGtvUWNKclY4c1dEeUg1eUEyeDFtRmdxeHlCR1dDN3g3bGJhMkxxMXhlTg",
+    "searchedLabel": "fair-trade",
+    "matches": [
+      {
+        "labelId": "fair-trade",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Fair Trade Certified"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Forest Stewardship Council (FSC)",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanlaV0pQQnNOVzE5ejctRlNha0VuMVdkM3FTSVhOQU5BLUFFMlpWOUhCUG1qbGJQdWh5ZUEzczNlaXBIVHlVal8tTjF1emVDT3dtdkk0QnRBelhPdDJkSXlKM010LTNTN1ViT0tiQ25CNnFZLUlYcTJnZHRvNmhXaENEVkhoSDJNVzBUVlJvZEZCWkduU192ZkFNRTFrVFJVQUE?oc=5",
+    "urlSlug": null,
+    "title": "Peru celebrates FSC group forest management certification for 7.38 million hectares of Amazonian protected areas",
+    "summary": "",
+    "publishedAt": "2026-12-18T18:55:49.000Z",
+    "categories": [],
+    "guid": "CBMiogFBVV95cUxPanlaV0pQQnNOVzE5ejctRlNha0VuMVdkM3FTSVhOQU5BLUFFMlpWOUhCUG1qbGJQdWh5ZUEzczNlaXBIVHlVal8tTjF1emVDT3dtdkk0QnRBelhPdDJkSXlKM010LTNTN1ViT0tiQ25CNnFZLUlYcTJnZHRvNmhXaENEVkhoSDJNVzBUVlJvZEZCWkduU192ZkFNRTFrVFJVQUE",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Journal News | lohud.com",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTJCbU5DaVpsVHdwTUwzMDQteXpVd1h5LWRPR3BMQ2R1aFhwUUpRb2ozTGJkMG9hd3IwdGUwOGNVSnJKeFlxV2h6OXZxV0xfODVPT1FsNnVGZm13MU5KSDB6MUtLQVVueGlKcC1wSmtNTjBWeWJKc3FGQ01UbmpLSWJlb1ROZ3Q5WTM3d2k2eXpSLWpNMlhQSkdLY2t2Sng2aW14VVVIVEoyWXJ6UkxzSzYxNGphOTNWX1VEOGZibHJqeEs3UDVDOVc3dXV0QjlTdFI0MUxLZWM3Zw?oc=5",
+    "urlSlug": null,
+    "title": "Swissôtel Marianske Lazne: First Hotel in Czech Republic to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-18T15:25:44.000Z",
+    "categories": [],
+    "guid": "CBMi2gFBVV95cUxOTTJCbU5DaVpsVHdwTUwzMDQteXpVd1h5LWRPR3BMQ2R1aFhwUUpRb2ozTGJkMG9hd3IwdGUwOGNVSnJKeFlxV2h6OXZxV0xfODVPT1FsNnVGZm13MU5KSDB6MUtLQVVueGlKcC1wSmtNTjBWeWJKc3FGQ01UbmpLSWJlb1ROZ3Q5WTM3d2k2eXpSLWpNMlhQSkdLY2t2Sng2aW14VVVIVEoyWXJ6UkxzSzYxNGphOTNWX1VEOGZibHJqeEs3UDVDOVc3dXV0QjlTdFI0MUxLZWM3Zw",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Professional Jeweller",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0Tll4ZjBYLTNhVmRsc0ZnN2FVNnpZeF9vWmNVNHFJSDFXbl9sdnBiVzM4TWlmNWs0ZEZfd3dUQkw2YzBUMmpTeGhfbUNMZUp5WlBUZnhrNWJzZ0I3aUlib2o5cU5iYjM0WGc4c05ubVEyV19HejFtQjNsMGc?oc=5",
+    "urlSlug": null,
+    "title": "TLKE achieves B Corp certification",
+    "summary": "",
+    "publishedAt": "2026-12-18T14:45:46.000Z",
+    "categories": [],
+    "guid": "CBMifEFVX3lxTFB0Tll4ZjBYLTNhVmRsc0ZnN2FVNnpZeF9vWmNVNHFJSDFXbl9sdnBiVzM4TWlmNWs0ZEZfd3dUQkw2YzBUMmpTeGhfbUNMZUp5WlBUZnhrNWJzZ0I3aUlib2o5cU5iYjM0WGc4c05ubVEyV19HejFtQjNsMGc",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp Certification"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Akron Beacon Journal",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVGVpRHJJNEtHaGZHSDAxT0ZrWW1ZYXhCdXFDOE1vTHh6S2RyejBQME41RDJyQ0gxd3Jqb2l1bDJTb1pTV25qdEs0OE1JdXNYWFNyenhTSjRGWEkxNjZGS2FMcUVuZndFbm52eDlRNGU3d05neWxQZERweUFhdkN1VmRDX1IxQy1IRVkyMU9ZYVRUQUpQZUh2R2NKbDNJNTFmOHgwZjV4bmNDZDc3NlNqd1RqSHhhQ0w2c0gybENvOEhnTkpHNU5NZlVEM2RnNWxtZ25uaUJzWjFYR0FuZmktQXU1d3NSNC1P?oc=5",
+    "urlSlug": null,
+    "title": "Fairmont Hanoi Earns Green Globe Certification, Reaffirming Its Commitment to Responsible Luxury",
+    "summary": "",
+    "publishedAt": "2026-12-18T14:40:14.000Z",
+    "categories": [],
+    "guid": "CBMi6AFBVV95cUxOVGVpRHJJNEtHaGZHSDAxT0ZrWW1ZYXhCdXFDOE1vTHh6S2RyejBQME41RDJyQ0gxd3Jqb2l1bDJTb1pTV25qdEs0OE1JdXNYWFNyenhTSjRGWEkxNjZGS2FMcUVuZndFbm52eDlRNGU3d05neWxQZERweUFhdkN1VmRDX1IxQy1IRVkyMU9ZYVRUQUpQZUh2R2NKbDNJNTFmOHgwZjV4bmNDZDc3NlNqd1RqSHhhQ0w2c0gybENvOEhnTkpHNU5NZlVEM2RnNWxtZ25uaUJzWjFYR0FuZmktQXU1d3NSNC1P",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "The Citizen",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0owUVJQUGJsenVlckVnaXE3dEg4VmlMdHk4aHhITVhmNkpuRkRFSE1nZ05WY29MM0l3XzNQWDBsY19CSGwxeWxON1FTYXkyci1yMTdJZTJxX1ZOc0xwR3JScl9yeVExQWhQTGNrSnBwNTdoTEhhcFFsb3p2aGVaVk9nd3hmQUd3R1EyTkpLZU9NS1VFeFV4T01QRjNBeDMyelRZMThpaFI3SXhLbTFQTHdVQmxHdFpIT3RZaWpkTXh2cHdqdUE?oc=5",
@@ -136,6 +274,29 @@
       }
     ],
     "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Bergen Record",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2lCU2g3Ti1aR2xJUlpiWmFxWXBpbE5vVlAxN2k0UXdwZ2FZV0dfTHJrNHR6M1hKUGd2WFFTcUFmN3A1SHdDYk00OU9kT2pwQnhndjRJek9GLVI0SGxCOHZxUjNSMDA2OTNXVDhvbGpnQzB6WG9VNHdMdWZOeVZFWXhXSklwLXNtV1I0MWVuXzRhLTNHakFwemVzZEotN3BJdG1rbUY1MXoydm5lTGpaZlB3aU1KRFdRemhOYkxpUlFtQWlfNm1PZ0NSVG1Dc0p5VTdtaGpJSVpHaXlYSXBCbm1B?oc=5",
+    "urlSlug": null,
+    "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T14:34:50.000Z",
+    "categories": [],
+    "guid": "CBMi4gFBVV95cUxQN2lCU2g3Ti1aR2xJUlpiWmFxWXBpbE5vVlAxN2k0UXdwZ2FZV0dfTHJrNHR6M1hKUGd2WFFTcUFmN3A1SHdDYk00OU9kT2pwQnhndjRJek9GLVI0SGxCOHZxUjNSMDA2OTNXVDhvbGpnQzB6WG9VNHdMdWZOeVZFWXhXSklwLXNtV1I0MWVuXzRhLTNHakFwemVzZEotN3BJdG1rbUY1MXoydm5lTGpaZlB3aU1KRFdRemhOYkxpUlFtQWlfNm1PZ0NSVG1Dc0p5VTdtaGpJSVpHaXlYSXBCbm1B",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
   },
   {
     "outletId": "google-news",
@@ -1562,6 +1723,29 @@
       }
     ],
     "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "MetroWest Daily News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXVOR2tOODFOVW9yRzdzZ3FGNmVTcHZISGRlWUtDVTBPeEhUeXd4Z0NWS0tfQ0N3MGNpOHQ3MGdUYnd0LVU3Y2dRcEQ0djlZdEFrbjRMWDlTc29uNVFyaFViRWJ1ak11RWVOR3Y0dGx1SDVWMXUyeFVyclExeFhJbW50Zk9STzR6ZWtpRTQ0SGI1RFF3VmpoTF9oNmppTk1URjhjQzhTSVFaVEdGdnFXazZFMFYxRmdiNjQzNjNvMFV1Rms?oc=5",
+    "urlSlug": null,
+    "title": "Spice Island Beach Resort achieves Green Globe Platinum status",
+    "summary": "",
+    "publishedAt": "2026-12-09T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiwwFBVV95cUxQWXVOR2tOODFOVW9yRzdzZ3FGNmVTcHZISGRlWUtDVTBPeEhUeXd4Z0NWS0tfQ0N3MGNpOHQ3MGdUYnd0LVU3Y2dRcEQ0djlZdEFrbjRMWDlTc29uNVFyaFViRWJ1ak11RWVOR3Y0dGx1SDVWMXUyeFVyclExeFhJbW50Zk9STzR6ZWtpRTQ0SGI1RFF3VmpoTF9oNmppTk1URjhjQzhTSVFaVEdGdnFXazZFMFYxRmdiNjQzNjNvMFV1Rms",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-19T12:40:13.467Z"
   },
   {
     "outletId": "google-news",
@@ -9138,189 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Costain",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHh6OEUxOUNoVWxUR01STGdUM1hCUlg5Mnh1WnpxejE2bW9GU2FLMGQ3RS10THlQTVd6dDdtamVmQ195NFgxMTNOSUd3M3BDMzlFUUtrMnlkR21LYU1SZV82RDlydGtMSXo2V1F6LUJwM1RDWEFNaHJCOEhueDJPZXFXNGFUOEtKMGVZeFp4cDBaeGVDVW1iWVd3bG9tVlc0TXpoaFJjSC12NlU?oc=5",
-    "urlSlug": null,
-    "title": "Delivering BREEAM Infrastructure Excellence for Babcock at Devonport",
-    "summary": "",
-    "publishedAt": "2026-11-05T14:37:26.000Z",
-    "categories": [],
-    "guid": "CBMiqwFBVV95cUxNMHh6OEUxOUNoVWxUR01STGdUM1hCUlg5Mnh1WnpxejE2bW9GU2FLMGQ3RS10THlQTVd6dDdtamVmQ195NFgxMTNOSUd3M3BDMzlFUUtrMnlkR21LYU1SZV82RDlydGtMSXo2V1F6LUJwM1RDWEFNaHJCOEhueDJPZXFXNGFUOEtKMGVZeFp4cDBaeGVDVW1iWVd3bG9tVlc0TXpoaFJjSC12NlU",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Hiru News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPRlR6TGRnQ2pXX0J6cnFUU0tlSGpXOGxWRUxXaERuOUpINUhPcXc1TG5ydmp1VjFJTTR2X212UGZYSGFieVl0ektTM3dBc1kzTUpybXdJeTBDb0NNZnh6Z050SFloRUw2TmEybGg1Um0zV0N1MFhnQmFjQkFvMEprZGdDYVpPVzVnQ1Y1RzYyQ3hqd1h5NzJCVnVNanBZTnBWdzBISlFsdFBIeXZ2cnpBMXBheWdQb3FLeXdGZ0Q3NS1rcDFxN0dqM25kek15NEpTM2YyZ2pBUjh4eFNTOEJUYXFXTm83cERzeWtyZWtPVzAxbzNFZHRrRUtHZ0RYb3N2aC1WZHkwMk55b0d0YXh4WEZJNjY0SE1kc1dHcWQ3ZzluQWNkUl8xWEhCblR2N0lySFRMbVlPcTI3cUJfbzd3cjl4RnowNEtMSmRIaHNFTXc2WEE?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lanka’s North-Western blue swimming crab fishery secures south Asia’s first MSC certification",
-    "summary": "",
-    "publishedAt": "2026-11-05T13:31:01.000Z",
-    "categories": [],
-    "guid": "CBMi0wJBVV95cUxPRlR6TGRnQ2pXX0J6cnFUU0tlSGpXOGxWRUxXaERuOUpINUhPcXc1TG5ydmp1VjFJTTR2X212UGZYSGFieVl0ektTM3dBc1kzTUpybXdJeTBDb0NNZnh6Z050SFloRUw2TmEybGg1Um0zV0N1MFhnQmFjQkFvMEprZGdDYVpPVzVnQ1Y1RzYyQ3hqd1h5NzJCVnVNanBZTnBWdzBISlFsdFBIeXZ2cnpBMXBheWdQb3FLeXdGZ0Q3NS1rcDFxN0dqM25kek15NEpTM2YyZ2pBUjh4eFNTOEJUYXFXTm83cERzeWtyZWtPVzAxbzNFZHRrRUtHZ0RYb3N2aC1WZHkwMk55b0d0YXh4WEZJNjY0SE1kc1dHcWQ3ZzluQWNkUl8xWEhCblR2N0lySFRMbVlPcTI3cUJfbzd3cjl4RnowNEtMSmRIaHNFTXc2WEE",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Hiru News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUI0VDg2XzJ2OXk3czR6cE1UV0lIVUg1eF9EV3B6YTRISWd2MTl4ZVUzQmNUVktvZ3ZLM2w0Wmg0b1VuTXU4amdYVHBzSnVsTkNkRHBNbTVMRjdMbWFHRms0cXpxdUx2OGNBSjgzY1g3QlFsZHhzOXFmZW5USVpfM3VyYW5DdG5aTWM5bkFVUFlwbGdsdUZHcnd4b01SV2hZaFhWNHA1eGptSWtEakF2b3VVNm5IdjNSZllZdTRTUUlfMk0yRXBOQTk1Wk5rZw?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lanka’s North-Western blue swimming crab fishery secures south Asia’s first MSC certification",
-    "summary": "",
-    "publishedAt": "2026-11-05T13:22:57.000Z",
-    "categories": [],
-    "guid": "CBMizgFBVV95cUxPWUI0VDg2XzJ2OXk3czR6cE1UV0lIVUg1eF9EV3B6YTRISWd2MTl4ZVUzQmNUVktvZ3ZLM2w0Wmg0b1VuTXU4amdYVHBzSnVsTkNkRHBNbTVMRjdMbWFHRms0cXpxdUx2OGNBSjgzY1g3QlFsZHhzOXFmZW5USVpfM3VyYW5DdG5aTWM5bkFVUFlwbGdsdUZHcnd4b01SV2hZaFhWNHA1eGptSWtEakF2b3VVNm5IdjNSZllZdTRTUUlfMk0yRXBOQTk1Wk5rZw",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Newswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1ZYNFY2TXA0Q2Zwa3J3LThfbWVaS1FQUVlXaWt5TjZ2TVRHek00N05aM2thTU1wMHlGRkNMVEZic3RiRDdON1BCN2t4X1RBc0xNek9oQWdoSko4X3NOU3VOUG1KVXQxODdFY2pwTmdnajBEdWlOb1lxVXB3V01PN2UxOGpMT19VZ19xV1BLLUp5RENiYVNrWnlfekQxZkNOWERCVmRIUWdGTU5ZVldBUGpn?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lanka’s blue swimming crab becomes the country’s first MSC-certified fishery",
-    "summary": "",
-    "publishedAt": "2026-11-05T12:15:54.000Z",
-    "categories": [],
-    "guid": "CBMisgFBVV95cUxPZ1ZYNFY2TXA0Q2Zwa3J3LThfbWVaS1FQUVlXaWt5TjZ2TVRHek00N05aM2thTU1wMHlGRkNMVEZic3RiRDdON1BCN2t4X1RBc0xNek9oQWdoSko4X3NOU3VOUG1KVXQxODdFY2pwTmdnajBEdWlOb1lxVXB3V01PN2UxOGpMT19VZ19xV1BLLUp5RENiYVNrWnlfekQxZkNOWERCVmRIUWdGTU5ZVldBUGpn",
-    "searchedLabel": "bap",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Outsmart Out of Home Ltd",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS1BqYWhFVUhRT3pKeE1BMHNMMDlyY0hOQWNrc25pZ3FNMUVCSVFrNElWM29COFZoR0NxMnZpWTQ1SUxYTnJwN1d4YnFpOFZlYUJOZ01PZnNfV3lBcVJFTldGSmxIYmhEbHNqeFNUM0hXa1N5b01manJ2dXhMT2liWndhZC1BUEhkcEV4QUJPMENheFlxT25KU1dlWHlLYUU4SG9Na1lIcjJEMy1YalZQRDlxYy1hWUk0X0syR25yUHJIQQ?oc=5",
-    "urlSlug": null,
-    "title": "Open Media Launches Exclusive B:Match Fund for Certified B Corp Brands",
-    "summary": "",
-    "publishedAt": "2026-11-05T11:44:22.000Z",
-    "categories": [],
-    "guid": "CBMiwgFBVV95cUxQS1BqYWhFVUhRT3pKeE1BMHNMMDlyY0hOQWNrc25pZ3FNMUVCSVFrNElWM29COFZoR0NxMnZpWTQ1SUxYTnJwN1d4YnFpOFZlYUJOZ01PZnNfV3lBcVJFTldGSmxIYmhEbHNqeFNUM0hXa1N5b01manJ2dXhMT2liWndhZC1BUEhkcEV4QUJPMENheFlxT25KU1dlWHlLYUU4SG9Na1lIcjJEMy1YalZQRDlxYy1hWUk0X0syR25yUHJIQQ",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Green Prophet",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWmI0UFg4VHY3NHBrSDlEUEFPR2hOYmZmU1YxOVRwNkNvM0xpczFOd3pxd1JyUDg1ZGxUVF9sYmRhYTZ4ajJ5R0d0QTJhMFo0MFFnY0RyZEZodWtlaUdiWWp0cjlzcGRTWG5YajlsOWZya3FrOG9ZZGI0a3hiREVzZ1JKZnI0bzAxakU2ZU5yOGJnMHFUTHp2Uk1pLTJYRFZLZzhXZTlYZVlBY24wSDhVMDFvTEhhR0E?oc=5",
-    "urlSlug": null,
-    "title": "Crocs goes Cradle to Cradle, but who is responsible for all those plastic shoes?",
-    "summary": "",
-    "publishedAt": "2026-11-05T11:14:27.000Z",
-    "categories": [],
-    "guid": "CBMitwFBVV95cUxNWmI0UFg4VHY3NHBrSDlEUEFPR2hOYmZmU1YxOVRwNkNvM0xpczFOd3pxd1JyUDg1ZGxUVF9sYmRhYTZ4ajJ5R0d0QTJhMFo0MFFnY0RyZEZodWtlaUdiWWp0cjlzcGRTWG5YajlsOWZya3FrOG9ZZGI0a3hiREVzZ1JKZnI0bzAxakU2ZU5yOGJnMHFUTHp2Uk1pLTJYRFZLZzhXZTlYZVlBY24wSDhVMDFvTEhhR0E",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Pam Insight",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmQ3Y3J3aF9yV1NsRUhoT21HWjcyLXhDZHJCOU5pTUw4LVZUNGZjUmRYa2E2b2VHNGlUekZjZ3A0bjBIMDAxVXpwMWRSMTBOTHFXOFJ0cVZLWDBuVm9wdzhydWl1SGNSTV84SXhUSWhJemJkSXhQODJVeVVYN1ZhWF9xYlJCUV9RR3dVQUpB?oc=5",
-    "urlSlug": null,
-    "title": "EPrivateClient - Blick Rothenberg achieves B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-11-05T09:15:19.000Z",
-    "categories": [],
-    "guid": "CBMijgFBVV95cUxQMmQ3Y3J3aF9yV1NsRUhoT21HWjcyLXhDZHJCOU5pTUw4LVZUNGZjUmRYa2E2b2VHNGlUekZjZ3A0bjBIMDAxVXpwMWRSMTBOTHFXOFJ0cVZLWDBuVm9wdzhydWl1SGNSTV84SXhUSWhJemJkSXhQODJVeVVYN1ZhWF9xYlJCUV9RR3dVQUpB",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-05T14:53:23.682Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Hiru News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWwzOFBhSm8wWmx3RjFZTWRCc0UzS2UyLUtVendxVmpuQk9LcFhPU0dhZm9IYzVCSDNPNzlidFFrbTd0TEZYX1JtVmdpSHFQcTkzRUtHV1ZnbDVhbklJU0kxaHlkaG5ZTjJXV25sV0JJQ3JZbTQ3Z2dhVllqRm52SmdhTFl2NjRtNzZKVjAtT3BjcXdRaFlaem1FRUd1ZGxuOHZMWFdiZXoyODVWUGdMSk9wekwxRlk1aUpqQ243RTZfWUJaU0ZQUWhR?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lanka’s North-Western blue swimming crab fishery secures south Asia’s first MSC certification",
-    "summary": "",
-    "publishedAt": "2026-11-05T08:00:00.000Z",
-    "categories": [],
-    "guid": "CBMiygFBVV95cUxNZWwzOFBhSm8wWmx3RjFZTWRCc0UzS2UyLUtVendxVmpuQk9LcFhPU0dhZm9IYzVCSDNPNzlidFFrbTd0TEZYX1JtVmdpSHFQcTkzRUtHV1ZnbDVhbklJU0kxaHlkaG5ZTjJXV25sV0JJQ3JZbTQ3Z2dhVllqRm52SmdhTFl2NjRtNzZKVjAtT3BjcXdRaFlaem1FRUd1ZGxuOHZMWFdiZXoyODVWUGdMSk9wekwxRlk1aUpqQ243RTZfWUJaU0ZQUWhR",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-16T16:16:56.441Z"
   }
 ]
