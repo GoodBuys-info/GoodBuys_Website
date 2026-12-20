@@ -254,6 +254,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "The Tennessean",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbFNZdXVUTzNleUtDcTB0RWUtOFNJdmEtMTNxU1UzT3MyY2lUWnZGaHk5YVNuQzJKQXRkNVR4Q0JyWkZRdWM3Q3NwSmdTeU9qZU9DLUZUNl9QWWpKSE5aNDhtMVJOLXUxYm5rMmd6dUt3OXpVME1yNGdMbnhmUjV6MTE4WG9ZX0E4c0pyeXZERXVWRXZsdFdTOTRKdjhwdzE2dk91SFh3SHRiWGd1SHBSLXFHZHREVjVyMUh5V1dnSFhqa0F1ZHdfV2dOZ1g1OXRyZHdnNFN2RGZJaUpEMWw1Sg?oc=5",
+    "urlSlug": null,
+    "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T14:53:58.000Z",
+    "categories": [],
+    "guid": "CBMi4AFBVV95cUxPbFNZdXVUTzNleUtDcTB0RWUtOFNJdmEtMTNxU1UzT3MyY2lUWnZGaHk5YVNuQzJKQXRkNVR4Q0JyWkZRdWM3Q3NwSmdTeU9qZU9DLUZUNl9QWWpKSE5aNDhtMVJOLXUxYm5rMmd6dUt3OXpVME1yNGdMbnhmUjV6MTE4WG9ZX0E4c0pyeXZERXVWRXZsdFdTOTRKdjhwdzE2dk91SFh3SHRiWGd1SHBSLXFHZHREVjVyMUh5V1dnSFhqa0F1ZHdfV2dOZ1g1OXRyZHdnNFN2RGZJaUpEMWw1Sg",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-20T12:46:10.740Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Milwaukee Journal Sentinel",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3QxdWxBQ09oYU5qeV9KbDhQNHFFaUoteXlGd09TOHNRVHo5MWl6ZElCZnM1Q2hFV1NiZWxEMmcxb0dQZFhRVHZCYlRNX3c3cFBKbFc0N0hMTXh5VnFXc25fUDJST2dnVTNpbklwcFViMG85U2xTazhUSGt3NEV2NUMxcG0yN1pIcnJsSTljeFZxTFo5STNVdU9lckJaOEZzdnEtNlNhQnkzU0pzdVF6SEItNVpRUkYzWWVjcWFBMGp3dUhrUnBwZ3dGc2piV05WZEpNcGR2bnhOSEowb2c?oc=5",
@@ -734,6 +757,52 @@
       }
     ],
     "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "New Age BD",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYU04V2ZIRDNwLUx2S2xvTGRUd3pRellpZ0dUZzRZc3dhNlFtR05CMlpyQ2pPaHFTUm00TXFfYXJ3cXFTZ3RFb3dfazh2bllma0Nod1BjLTJ5NzhfTUwtV0NjbF9PeHViSHl6SURsVmJmZ0pTR1ZVSE5RMXJ1bmpDOWd0VmktU1JKZzgwMC1B?oc=5",
+    "urlSlug": null,
+    "title": "12 RMG units earn LEED certification in 5 months, taking tally to 218",
+    "summary": "",
+    "publishedAt": "2026-12-13T18:00:00.000Z",
+    "categories": [],
+    "guid": "CBMijgFBVV95cUxQYU04V2ZIRDNwLUx2S2xvTGRUd3pRellpZ0dUZzRZc3dhNlFtR05CMlpyQ2pPaHFTUm00TXFfYXJ3cXFTZ3RFb3dfazh2bllma0Nod1BjLTJ5NzhfTUwtV0NjbF9PeHViSHl6SURsVmJmZ0pTR1ZVSE5RMXJ1bmpDOWd0VmktU1JKZzgwMC1B",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-20T12:46:10.740Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "New Age BD",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXl5VjlMYXJyUVhBMkJ2Y2NtNVFCTUlKWDd3TE5jODlVSFhxU0lzUXdZWS1JU0NteTNOeDlkMVNVZW5CQkduS3kwYWpZT21SdnI1TmFLYkowRFdDWmd1eG45ZlRFQWFHSEktRXYxXzc3S1BtYkZzRjA4R0dPZVQyaVhyR3dIcXRXRnc?oc=5",
+    "urlSlug": null,
+    "title": "Total number of LEED-certified RMG factories now 284",
+    "summary": "",
+    "publishedAt": "2026-12-13T18:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiigFBVV95cUxPLXl5VjlMYXJyUVhBMkJ2Y2NtNVFCTUlKWDd3TE5jODlVSFhxU0lzUXdZWS1JU0NteTNOeDlkMVNVZW5CQkduS3kwYWpZT21SdnI1TmFLYkowRFdDWmd1eG45ZlRFQWFHSEktRXYxXzc3S1BtYkZzRjA4R0dPZVQyaVhyR3dIcXRXRnc",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-20T12:46:10.740Z"
   },
   {
     "outletId": "google-news",
@@ -2266,6 +2335,29 @@
       }
     ],
     "fetchedAt": "2026-12-08T18:57:53.660Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "NDTV",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYVFubmhnLW0xYndJVXVfaFlmU3NZTVg2U1BxQzVaVW9zMmtTdlVobUJETURIYWNMYXk1OVBUUmNqd1NMWWtkLVlXSi1JT2o3R2NiZzdmOFVzMERzTHVIaGxhWldfblRQTHJmdmltSnFkT252U2NSNTBaa3FEWWZmS2NIbGU2a0F1Wm5oSjNoNDRYS241Y04weTFhQ2xJUFRtS0RRcGpRRVBzdUJtX0tOV2pfbW1TYXVFem5YQXNtbUhQSXBt?oc=5",
+    "urlSlug": null,
+    "title": "Navi Mumbai Airport Gets LEED Gold Certification For Sustainable Design",
+    "summary": "",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMixAFBVV95cUxNYVFubmhnLW0xYndJVXVfaFlmU3NZTVg2U1BxQzVaVW9zMmtTdlVobUJETURIYWNMYXk1OVBUUmNqd1NMWWtkLVlXSi1JT2o3R2NiZzdmOFVzMERzTHVIaGxhWldfblRQTHJmdmltSnFkT252U2NSNTBaa3FEWWZmS2NIbGU2a0F1Wm5oSjNoNDRYS241Y04weTFhQ2xJUFRtS0RRcGpRRVBzdUJtX0tOV2pfbW1TYXVFem5YQXNtbUhQSXBt",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-20T12:46:10.740Z"
   },
   {
     "outletId": "google-news",
@@ -9230,97 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-13T14:49:38.464Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EurobuildCEE",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmd5LUJ0VEFjaDRpMVJUVWYyd0R5SDNMYXNrNDhQUzhLNUpIX2ZneVVVZmNuSHU1TnMtRTNWNkktUXVhZDN1UGV0SzNNTFVMTzdaVW00d0pyeWJjLUY5MzVneFFsdVNPTjhkelNCbzRzZk96MU11RzV3VDNKVHhJMlN6amtRelVCOEtvcnc5WkNxMzZTelFEanNuQ2IxLXRUbDdWQWJVSkg1V3VXdVFEV0RhcHlESHZG?oc=5",
-    "urlSlug": null,
-    "title": "CTPark Warsaw Nowy Konik achieves BREEAM Excellent certification for 35,400 sqm",
-    "summary": "",
-    "publishedAt": "2026-11-05T21:33:50.000Z",
-    "categories": [],
-    "guid": "CBMiuAFBVV95cUxQbmd5LUJ0VEFjaDRpMVJUVWYyd0R5SDNMYXNrNDhQUzhLNUpIX2ZneVVVZmNuSHU1TnMtRTNWNkktUXVhZDN1UGV0SzNNTFVMTzdaVW00d0pyeWJjLUY5MzVneFFsdVNPTjhkelNCbzRzZk96MU11RzV3VDNKVHhJMlN6amtRelVCOEtvcnc5WkNxMzZTelFEanNuQ2IxLXRUbDdWQWJVSkg1V3VXdVFEV0RhcHlESHZG",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "AFAR",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHVOVXdhYWNTc3lUMU5mcGZSMUZ0cnVSU0ZvaTBsYzVZN3FpZTRSdG1WajhDNnI1ZnE4cVJaai1Uam1RaHUwRjJoQ0Y1RDVKYVE3SzEwbGZudjN4MlFBRV83TENlcVB1WkJFVG1zb2VMdmxLTFZBdzY5ejF4VEt5Zzh0bVZ0MUk?oc=5",
-    "urlSlug": null,
-    "title": "With These B Corp Companies, More Responsible Travel Can Look Like Wild Swimming and Inn-to-Inn Walks",
-    "summary": "",
-    "publishedAt": "2026-11-05T21:32:08.000Z",
-    "categories": [],
-    "guid": "CBMihwFBVV95cUxOaHVOVXdhYWNTc3lUMU5mcGZSMUZ0cnVSU0ZvaTBsYzVZN3FpZTRSdG1WajhDNnI1ZnE4cVJaai1Uam1RaHUwRjJoQ0Y1RDVKYVE3SzEwbGZudjN4MlFBRV83TENlcVB1WkJFVG1zb2VMdmxLTFZBdzY5ejF4VEt5Zzh0bVZ0MUk",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Undercurrent News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOai1DMi01WHdvUVdadzJ3OFV2LVFsSGNWZ2JzZHRxZUMzOUxmR3hxbmlMRWIxNXlOS2JTcF9IeFRwRkp5bThLN21iZ2N6WXd4aW1RZ2t4Wnk1VkptYjZNUkZQM0l3LXlNbFlxSDZxNjlJRlNmSzNydTNGMlcwM3NOLW9VeHdoQWxtQnUxYVAwZkg1ZTRjb3FtcG9JbFhpSWhWVnNOUi14WWstVGcyakxlcHYtNzRuRjhYbXhoVE15cV9yQ2hLRzktbG1B?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lanka blue swimming crab fishery secures Marine Stewardship Council certification",
-    "summary": "",
-    "publishedAt": "2026-11-05T20:36:00.000Z",
-    "categories": [],
-    "guid": "CBMiygFBVV95cUxOai1DMi01WHdvUVdadzJ3OFV2LVFsSGNWZ2JzZHRxZUMzOUxmR3hxbmlMRWIxNXlOS2JTcF9IeFRwRkp5bThLN21iZ2N6WXd4aW1RZ2t4Wnk1VkptYjZNUkZQM0l3LXlNbFlxSDZxNjlJRlNmSzNydTNGMlcwM3NOLW9VeHdoQWxtQnUxYVAwZkg1ZTRjb3FtcG9JbFhpSWhWVnNOUi14WWstVGcyakxlcHYtNzRuRjhYbXhoVE15cV9yQ2hLRzktbG1B",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Marine Stewardship Council"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Golf Course Industry",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanVmUnFxM3Q4SF9WQm8wb0xSSUZnN0xxVGk4UUNYS2R6T0NqRXJDdWgwaVJhRDM5MmczSE1RQ2JSYVFmT0J3WWJFQkNiVUNBOGhzajQtbUEtQ3NPZEdqdmlLY2tGajJjVTRqMU1TXzBtdk9GOV81bU8yc3kycXVpTXN0YjBaaWk4?oc=5",
-    "urlSlug": null,
-    "title": "Audubon International adds hotline and newsletter",
-    "summary": "",
-    "publishedAt": "2026-11-05T15:36:00.000Z",
-    "categories": [],
-    "guid": "CBMiiAFBVV95cUxPanVmUnFxM3Q4SF9WQm8wb0xSSUZnN0xxVGk4UUNYS2R6T0NqRXJDdWgwaVJhRDM5MmczSE1RQ2JSYVFmT0J3WWJFQkNiVUNBOGhzajQtbUEtQ3NPZEdqdmlLY2tGajJjVTRqMU1TXzBtdk9GOV81bU8yc3kycXVpTXN0YjBaaWk4",
-    "searchedLabel": "audubon-international",
-    "matches": [
-      {
-        "labelId": "audubon-international",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Audubon International"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
   }
 ]
