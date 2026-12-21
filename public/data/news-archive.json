@@ -1,6 +1,190 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Wood Business",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlNSWVFYOU1mdDBTaG11d2lNcWFDRFROT3VUUTZ6SWZNMmtWQ2hnTk5sUW5GZFF2YVFkd2huM1hTMmUxcnNsSFlaRlhxQ3VDQ3l4QllHVXVZd1IxdEpzdHlFWnlPTmpJSzJDOFNOSHlxRmhILTVCUllYVEQ4RXBWaXlTRmRCSHBEZjIxNUtkbHI2VGdUSzRaNnZmSHoxUTN4ZEE?oc=5",
+    "urlSlug": null,
+    "title": "FSC Canada: What Would Success Look Like For Canada's New Forest Strategy?",
+    "summary": "",
+    "publishedAt": "2026-12-21T15:36:42.000Z",
+    "categories": [],
+    "guid": "CBMiogFBVV95cUxPMlNSWVFYOU1mdDBTaG11d2lNcWFDRFROT3VUUTZ6SWZNMmtWQ2hnTk5sUW5GZFF2YVFkd2huM1hTMmUxcnNsSFlaRlhxQ3VDQ3l4QllHVXVZd1IxdEpzdHlFWnlPTmpJSzJDOFNOSHlxRmhILTVCUllYVEQ4RXBWaXlTRmRCSHBEZjIxNUtkbHI2VGdUSzRaNnZmSHoxUTN4ZEE",
+    "searchedLabel": "sfi",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Ecotextile News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMW1BdG9hdzFNNzM4RUVuYnpkdUNVbnZJb2RMSUpBeC0ySFRPY1FYN2dZZnFjeHoxVzVRQzJ1VkxqcmhFa2EzSjVuQ0lRaEhxREthaG1EaEhaS3FCUnNWLWdaakRreWFkLVJIWktsalhlZzYzbVpuQ1I4dFZNQk9QVG5kOE14ZVhDUWl3TDNXeWJJVkVRMXdEb21wREV4NVBpSW1aajRjQlFZOWd1bGZtY2ZpNA?oc=5",
+    "urlSlug": null,
+    "title": "Bluesign adds third-party certification to Bluepass",
+    "summary": "",
+    "publishedAt": "2026-12-21T12:30:44.000Z",
+    "categories": [],
+    "guid": "CBMiswFBVV95cUxOMW1BdG9hdzFNNzM4RUVuYnpkdUNVbnZJb2RMSUpBeC0ySFRPY1FYN2dZZnFjeHoxVzVRQzJ1VkxqcmhFa2EzSjVuQ0lRaEhxREthaG1EaEhaS3FCUnNWLWdaakRreWFkLVJIWktsalhlZzYzbVpuQ1I4dFZNQk9QVG5kOE14ZVhDUWl3TDNXeWJJVkVRMXdEb21wREV4NVBpSW1aajRjQlFZOWd1bGZtY2ZpNA",
+    "searchedLabel": "bluesign",
+    "matches": [
+      {
+        "labelId": "bluesign",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "bluesign"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Bdaily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSE90c0lab1ZXd1dScXcxSlg3a1BzLWlrRnFfV0dHQnNYcGJOamI4SlFOLUt5VEsxTXBqSWxkNVl6aGpWQ3U2a3ZvWXBXWXIzU3p5UmFRbFM5R216aVRfTlNIM042cG5DOWREODdCdVFRVUtYcGx6VlJCYU1UZV9hcXk4REhhTmh4YVluRA?oc=5",
+    "urlSlug": null,
+    "title": "Dental group celebrates global B Corp first",
+    "summary": "",
+    "publishedAt": "2026-12-21T10:35:41.000Z",
+    "categories": [],
+    "guid": "CBMijAFBVV95cUxNSE90c0lab1ZXd1dScXcxSlg3a1BzLWlrRnFfV0dHQnNYcGJOamI4SlFOLUt5VEsxTXBqSWxkNVl6aGpWQ3U2a3ZvWXBXWXIzU3p5UmFRbFM5R216aVRfTlNIM042cG5DOWREODdCdVFRVUtYcGx6VlJCYU1UZV9hcXk4REhhTmh4YVluRA",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Trending Now Infrastructure",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlNBd0Ryd2M3OEVsYmZPLUpUd28xU2ZlZUJnS0RHMGxjUDRGcWtWdlVWc0IwbFB4U2VTZWNpcDlyVVR3VFZyZndwSGlXRktkUldfcUZQYlB3cWFOc0pWbkFreVM4NUVMTjM4RzlINkhzZ0x4aURBWklkNW1BZTkxMC13TlJSNFo5YjJtajRnZUM5YS14M0NtenJ3QmlfWldvSUQ0bWN5Z1o0dl9jQ0JxSnNuOGtQV2pP?oc=5",
+    "urlSlug": null,
+    "title": "Aramco Stadium secures LEED Platinum sustainability certification",
+    "summary": "",
+    "publishedAt": "2026-12-21T09:17:50.000Z",
+    "categories": [],
+    "guid": "CBMiuAFBVV95cUxPZlNBd0Ryd2M3OEVsYmZPLUpUd28xU2ZlZUJnS0RHMGxjUDRGcWtWdlVWc0IwbFB4U2VTZWNpcDlyVVR3VFZyZndwSGlXRktkUldfcUZQYlB3cWFOc0pWbkFreVM4NUVMTjM4RzlINkhzZ0x4aURBWklkNW1BZTkxMC13TlJSNFo5YjJtajRnZUM5YS14M0NtenJ3QmlfWldvSUQ0bWN5Z1o0dl9jQ0JxSnNuOGtQV2pP",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Consumer Goods Forum",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzhlQmJuTGZpdlk4LVN6Wkt6R0JQOEdWREZSTVNxMGNjdENrZ1F3b2pJcS1TTU1tQ09kTzJDMjFuNlZLeDBSSEROVHFhS3VGRzF6aXE0SGJ0QzloVW5yMGVrWlFESkt4SFZYbDdPQ09VbXNqdGc1UG1OMHg2SDJzSWlNTkFsN2xFMGktZVlGVC1wVGo1aGRYTENuOWl3eWN3VnZsd2tOaWVIYURRbmljQlhfT3lveHRMZnc?oc=5",
+    "urlSlug": null,
+    "title": "Fairtrade International achieves dual SSCI social and environmental recognition",
+    "summary": "",
+    "publishedAt": "2026-12-21T06:33:56.000Z",
+    "categories": [],
+    "guid": "CBMiugFBVV95cUxPYzhlQmJuTGZpdlk4LVN6Wkt6R0JQOEdWREZSTVNxMGNjdENrZ1F3b2pJcS1TTU1tQ09kTzJDMjFuNlZLeDBSSEROVHFhS3VGRzF6aXE0SGJ0QzloVW5yMGVrWlFESkt4SFZYbDdPQ09VbXNqdGc1UG1OMHg2SDJzSWlNTkFsN2xFMGktZVlGVC1wVGo1aGRYTENuOWl3eWN3VnZsd2tOaWVIYURRbmljQlhfT3lveHRMZnc",
+    "searchedLabel": "fairtrade-international",
+    "matches": [
+      {
+        "labelId": "fairtrade-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Fairtrade International"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Archiproducts",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS1NTVFlmek1qODRVU0x5VzRlejhvUm1PdWJmZDBBc01velhYUEpESmhvWWVJNUZfVGx0cVd5amNHUG1kbkZrazBhV0FQekVzTDhUMm5MU05RaHBtNEpIY3VhNUp3RnhaU1F3cEpqVndIeXd1My1aQ2hGOUhsVW9KbGRqNWQtaC1R?oc=5",
+    "urlSlug": null,
+    "title": "LAMM Wins the EU Ecolabel Award 2026",
+    "summary": "",
+    "publishedAt": "2026-12-21T06:15:00.000Z",
+    "categories": [],
+    "guid": "CBMiiAFBVV95cUxOS1NTVFlmek1qODRVU0x5VzRlejhvUm1PdWJmZDBBc01velhYUEpESmhvWWVJNUZfVGx0cVd5amNHUG1kbkZrazBhV0FQekVzTDhUMm5MU05RaHBtNEpIY3VhNUp3RnhaU1F3cEpqVndIeXd1My1aQ2hGOUhsVW9KbGRqNWQtaC1R",
+    "searchedLabel": "eu-ecolabel",
+    "matches": [
+      {
+        "labelId": "eu-ecolabel",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "EU Ecolabel"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Travelling for Business",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDgzTl9vdWlWcy1McEZaam1zUXdzSnpHVTJZWDlhR3ZuMHVmYnc2em9reW9qOHdlNDM0cWkxeXd2U2xNQWsxM1J5LWotUWtwT2RldmJDWkZZVU82ZE5jOURiLTFPWl9Bckg0MnRxUUpnLVAzSS10a3daMkE5cGdldV9WRkpWU1E2ZGlvSTNB?oc=5",
+    "urlSlug": null,
+    "title": "Westin Maldives renews its Green Globe status",
+    "summary": "",
+    "publishedAt": "2026-12-20T22:11:10.000Z",
+    "categories": [],
+    "guid": "CBMijgFBVV95cUxPdDgzTl9vdWlWcy1McEZaam1zUXdzSnpHVTJZWDlhR3ZuMHVmYnc2em9reW9qOHdlNDM0cWkxeXd2U2xNQWsxM1J5LWotUWtwT2RldmJDWkZZVU82ZE5jOURiLTFPWl9Bckg0MnRxUUpnLVAzSS10a3daMkE5cGdldV9WRkpWU1E2ZGlvSTNB",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Saudi Gazette",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWkwc281d1FkS3M3UjNaVk0zc0NGcXk4VDhQXzdyQ0dNV3c4Vks3MWNhZ3Boakk5R2p4bHc5VWprRGxfa1NCZXd1ZUxvMEVfQ3BEYU9YSHFqRW9URUtZRWVReXRrUG9BMjJWYkZTUE5sVC01d0tYQUJZelQ5b0JVOWZHdmotMGthVUwtWHBQdHY2TUZjVlVJSHlIV3BqSEJMN3JtQ2VkSTJLc0tZV2lrR09NR1ctSTJkV1FuelB5dGJNbWJodFkw?oc=5",
+    "urlSlug": null,
+    "title": "Aramco Stadium becomes first in Asia to earn LEED Platinum certification",
+    "summary": "",
+    "publishedAt": "2026-12-20T15:53:00.000Z",
+    "categories": [],
+    "guid": "CBMixwFBVV95cUxORWkwc281d1FkS3M3UjNaVk0zc0NGcXk4VDhQXzdyQ0dNV3c4Vks3MWNhZ3Boakk5R2p4bHc5VWprRGxfa1NCZXd1ZUxvMEVfQ3BEYU9YSHFqRW9URUtZRWVReXRrUG9BMjJWYkZTUE5sVC01d0tYQUJZelQ5b0JVOWZHdmotMGthVUwtWHBQdHY2TUZjVlVJSHlIV3BqSEJMN3JtQ2VkSTJLc0tZV2lrR09NR1ctSTJkV1FuelB5dGJNbWJodFkw",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "The Nature Conservancy",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o1ZkxyVDdmWDdXXzZfY3I5S3VUZ2o1OExuWEdZTnc0Sk1aaDgyUnlRbFRFenN1YVdmbEJNaW04M1hIWmhOWi1rSHlyOFhOLTRzYklhVUhtRlpoWkNXRDhUM0ZQcnFRTXIwUFNzQWV6V3RwT3c5b1lVajNmSnhpX1BVQUVyYlk?oc=5",
@@ -1815,6 +1999,29 @@
       }
     ],
     "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Detroit News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUU0bzl1eDdkRU5KVEFvUmI4WWxGV3BlTlNKYVZvWmFzNWVYWGVMVW1YdjRhanFtTG5INDNSQkxMQk9XS194SzY0YkUycHI5ci0zaTdSSnNRMlhrRWJ3VVhxRkhnRTFvMHR6MENKQV84cmk2YmdLbGVNUXZFdkpOeGFUbGVOeS1SMXVpWEs0LXFkZ0JRaFlYMVVVWl9sV3FYS0Z4SXF6NWxjd2tLcTJPZGo1Z0tObXItb2c?oc=5",
+    "urlSlug": null,
+    "title": "Spice Island Beach Resort achieves Green Globe Platinum status",
+    "summary": "",
+    "publishedAt": "2026-12-09T07:52:05.000Z",
+    "categories": [],
+    "guid": "CBMiugFBVV95cUxQRUU0bzl1eDdkRU5KVEFvUmI4WWxGV3BlTlNKYVZvWmFzNWVYWGVMVW1YdjRhanFtTG5INDNSQkxMQk9XS194SzY0YkUycHI5ci0zaTdSSnNRMlhrRWJ3VVhxRkhnRTFvMHR6MENKQV84cmk2YmdLbGVNUXZFdkpOeGFUbGVOeS1SMXVpWEs0LXFkZ0JRaFlYMVVVWl9sV3FYS0Z4SXF6NWxjd2tLcTJPZGo1Z0tObXItb2c",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-21T15:58:20.347Z"
   },
   {
     "outletId": "google-news",
@@ -9115,212 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Colombo Gazette",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZExNcndlbGNOYWU4WjY4YTNMdU1NbjNodTQtdFBxRGlpQUVXU3dBQWM4T3o0YWJDMUExNVIwa1JBZ1JjcGRyNjlUcE5rQWExRUNmbjRaZW5ETUFySmFaS2I1OG1yMGs3TXpFVFQydnNBemViLTVKd3RaTWNLOXdXRnpEM2lXdTE4bmc2di1sMmpncDM0cmdfX1lET0JaSHo4Skp2Q0tIOGkzTnV4VEdQMDVXM1hQQmM5clBkZmcxRWd1Z0oybGpxcVBhZ3RJQmVBWUE?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lankan blue swimming crab fishery achieves MSC certification following decade of collaboration",
-    "summary": "",
-    "publishedAt": "2026-11-06T09:01:19.000Z",
-    "categories": [],
-    "guid": "CBMi0gFBVV95cUxQZExNcndlbGNOYWU4WjY4YTNMdU1NbjNodTQtdFBxRGlpQUVXU3dBQWM4T3o0YWJDMUExNVIwa1JBZ1JjcGRyNjlUcE5rQWExRUNmbjRaZW5ETUFySmFaS2I1OG1yMGs3TXpFVFQydnNBemViLTVKd3RaTWNLOXdXRnpEM2lXdTE4bmc2di1sMmpncDM0cmdfX1lET0JaSHo4Skp2Q0tIOGkzTnV4VEdQMDVXM1hQQmM5clBkZmcxRWd1Z0oybGpxcVBhZ3RJQmVBWUE",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Shropshire Live",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTVNuY3E0TVl4eHVDcnU4SGw5Q3Y0YzZXM01HVE5Yam5CQzFJS2JzNDZXUnYwQllqY1dkdGNwYnA5SlpHdXJ2TXJpX2FVdGRVR0hVTVRFOWNiWnBIcF9KQURneEFDOTVMR1Jzc1RQWjRKVnVPTGstaVhJYUFuWjhvVGRXdFFhbzN5dDhLMjhEdXJ6TldHN3FKNFY0TG80Q1RQanZ2RTU5LTRiTVFjTlU0cUZId2FfSVNiUG9xdmdGaWRXLUFDMll1eFJn?oc=5",
-    "urlSlug": null,
-    "title": "Aaron & Partners joins exclusive group of UK law firms with B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T07:40:37.000Z",
-    "categories": [],
-    "guid": "CBMiygFBVV95cUxPTVNuY3E0TVl4eHVDcnU4SGw5Q3Y0YzZXM01HVE5Yam5CQzFJS2JzNDZXUnYwQllqY1dkdGNwYnA5SlpHdXJ2TXJpX2FVdGRVR0hVTVRFOWNiWnBIcF9KQURneEFDOTVMR1Jzc1RQWjRKVnVPTGstaVhJYUFuWjhvVGRXdFFhbzN5dDhLMjhEdXJ6TldHN3FKNFY0TG80Q1RQanZ2RTU5LTRiTVFjTlU0cUZId2FfSVNiUG9xdmdGaWRXLUFDMll1eFJn",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Ireland Live News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWJXNENvbHlOeE1kdmltNnppanpCSnlyNFk3SFVGUnBBSlQzVXlOWEZJV05PSXdYYUNDWmplc1U4OUF3N0hIUEJ6ZUdqMU1KeTFZc0xDTUdZdS1icGxVcmhqREhQdGJmd1JKZ2NDbFlRUHBPMXFvcjFyWS1aZW9mcmZacTVWTHFZb09lWXhoSTJ6VXNjT21HSE9fNmZScGNCelFBWGx4anhCSzZjci1uWHJtdHZiUEdnQThlZmZB?oc=5",
-    "urlSlug": null,
-    "title": "Offaly organic dairy brand Glenisk achieves B Corp Certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T07:30:00.000Z",
-    "categories": [],
-    "guid": "CBMivgFBVV95cUxPUWJXNENvbHlOeE1kdmltNnppanpCSnlyNFk3SFVGUnBBSlQzVXlOWEZJV05PSXdYYUNDWmplc1U4OUF3N0hIUEJ6ZUdqMU1KeTFZc0xDTUdZdS1icGxVcmhqREhQdGJmd1JKZ2NDbFlRUHBPMXFvcjFyWS1aZW9mcmZacTVWTHFZb09lWXhoSTJ6VXNjT21HSE9fNmZScGNCelFBWGx4anhCSzZjci1uWHJtdHZiUEdnQThlZmZB",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Offaly Live",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3BQTGgzTTZObkY0a0RPaGtsYzhTcWVWaV85OU1PSjV2SWZxT01sZmhFaGNkOUgtdzhxMzdkS2lnTG5YMlZEM2JYMUgwU3VkX3BGWnRIR2EyNzJwelFyZE5qNm9MdUkzRnNMS0dCTWFKbnR1NkxvazBjTk1nWGlsQTAzaVFSeHowM1J0aVhYN1N2dmdqRC1wRWNSWXM2ckVCbl9oR3dhZTRUUjIwdzdnQ1VBbzctUQ?oc=5",
-    "urlSlug": null,
-    "title": "Offaly organic dairy brand Glenisk achieves B Corp Certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T07:30:00.000Z",
-    "categories": [],
-    "guid": "CBMitgFBVV95cUxNU3BQTGgzTTZObkY0a0RPaGtsYzhTcWVWaV85OU1PSjV2SWZxT01sZmhFaGNkOUgtdzhxMzdkS2lnTG5YMlZEM2JYMUgwU3VkX3BGWnRIR2EyNzJwelFyZE5qNm9MdUkzRnNMS0dCTWFKbnR1NkxvazBjTk1nWGlsQTAzaVFSeHowM1J0aVhYN1N2dmdqRC1wRWNSWXM2ckVCbl9oR3dhZTRUUjIwdzdnQ1VBbzctUQ",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-07T13:25:47.182Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Vietnam.vn",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUpaWnZZcGRKb3A1MnZ0VmxvdWpkYXV5WXZnbVAtUWlzeHhmWVB0bllGV3RGQXAzcU1acm5kVWI2Yy1rcGhUVDF4VEFCd01LMnRiWXlOTEJXMGJ3MmkwbmNpS3FLb0ptTkdwREg2LTB2ZmVpSkJIWlREWWJYVGdhenZrLXNBN3hueVdHb3B5VXdYbXRjRmduUVE0N3Qxd2pJ?oc=5",
-    "urlSlug": null,
-    "title": "Connecting forest owners with green financing through the FSC certification model.",
-    "summary": "",
-    "publishedAt": "2026-11-06T05:48:29.000Z",
-    "categories": [],
-    "guid": "CBMioAFBVV95cUxPbUpaWnZZcGRKb3A1MnZ0VmxvdWpkYXV5WXZnbVAtUWlzeHhmWVB0bllGV3RGQXAzcU1acm5kVWI2Yy1rcGhUVDF4VEFCd01LMnRiWXlOTEJXMGJ3MmkwbmNpS3FLb0ptTkdwREg2LTB2ZmVpSkJIWlREWWJYVGdhenZrLXNBN3hueVdHb3B5VXdYbXRjRmduUVE0N3Qxd2pJ",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Daily FT",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0FZOXBZS1B0Z1czWk1qSHo5QkExWWltSG15enR3cmt4cmVtOXpac2FoMDZnM2R2YTlQQkRNaFQwdmthOVpWREVoT3doTUtza2tvY3hZRWxscWpMaTRkODFPVVVRbHZVTnB5emRQNTU1LVRyRUtDU1RSZmt5azhGeTV1U1NLM2NqYUFkN2FTQk1EWHBkZExwSk0zNE8yQUdhTDlrTng3VFpvdXRNcF9XdVQ2a28yNVJJWFRxNzNZNUtwMWdneHNEQk5GODkyQ0hCWmU4?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lankan blue swimming crab fishery achieves MSC certification following decade of collaboration",
-    "summary": "",
-    "publishedAt": "2026-11-06T00:08:42.000Z",
-    "categories": [],
-    "guid": "CBMi0wFBVV95cUxNb0FZOXBZS1B0Z1czWk1qSHo5QkExWWltSG15enR3cmt4cmVtOXpac2FoMDZnM2R2YTlQQkRNaFQwdmthOVpWREVoT3doTUtza2tvY3hZRWxscWpMaTRkODFPVVVRbHZVTnB5emRQNTU1LVRyRUtDU1RSZmt5azhGeTV1U1NLM2NqYUFkN2FTQk1EWHBkZExwSk0zNE8yQUdhTDlrTng3VFpvdXRNcF9XdVQ2a28yNVJJWFRxNzNZNUtwMWdneHNEQk5GODkyQ0hCWmU4",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forestry Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXhIZXh5NlJOTkJhVXpoZ2pqLUd4QXR4YW5lZGJwMHRLT1BKU1lqcGN6SVZRTktsQ3FWYllvWHE2ZWdSM1JkeFFOaTFSTnFWMURSZk1Yd2FSQ1I5VnZyTjZHdkxfdWk2RTgzcExSblVydWNISDhqeEh3Z2dUeThhaGF1RnFCamdjOFpzalYzaHd5bHlXcDItdQ?oc=5",
-    "urlSlug": null,
-    "title": "PEFC rejects certification allegations after ASA complaint",
-    "summary": "",
-    "publishedAt": "2026-11-06T00:01:00.000Z",
-    "categories": [],
-    "guid": "CBMimAFBVV95cUxOWXhIZXh5NlJOTkJhVXpoZ2pqLUd4QXR4YW5lZGJwMHRLT1BKU1lqcGN6SVZRTktsQ3FWYllvWHE2ZWdSM1JkeFFOaTFSTnFWMURSZk1Yd2FSQ1I5VnZyTjZHdkxfdWk2RTgzcExSblVydWNISDhqeEh3Z2dUeThhaGF1RnFCamdjOFpzalYzaHd5bHlXcDItdQ",
-    "searchedLabel": "pefc",
-    "matches": [
-      {
-        "labelId": "pefc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "PEFC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Pensacola News Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVE2ZWFtdE00cmZyeUM0dEEtNkpfOVVKVkIyb3RURFRadlNZaWk5cWdYZTJ4cmJDSl9ZRWJSYjZNSVM3N2k5OUJVUXhWWmxXcFJ0VVMtd1lDRndVczFfbHBjVmFIMjBtZUg3cDdzd2N3N2szQjNJaGtISjlubnBDenBDZUhPWTlKWU1IcHZhSndFb3VxdlVFLVR6S19NZXdlRTRrTWEzX1FmNFBmOXpsMjAwU1lTcGtUdTVDRGxrUkFXcy1xYmNfaTFYaHNzX3hWRE5QcllRcDZtMnVqUHh5RG1uYWt2dFU?oc=5",
-    "urlSlug": null,
-    "title": "Hear Blue Angel Lt. Col. Brandon Wilkins talk NAS Homecoming Air Show",
-    "summary": "",
-    "publishedAt": "2026-11-05T23:25:10.000Z",
-    "categories": [],
-    "guid": "CBMi5wFBVV95cUxQLVE2ZWFtdE00cmZyeUM0dEEtNkpfOVVKVkIyb3RURFRadlNZaWk5cWdYZTJ4cmJDSl9ZRWJSYjZNSVM3N2k5OUJVUXhWWmxXcFJ0VVMtd1lDRndVczFfbHBjVmFIMjBtZUg3cDdzd2N3N2szQjNJaGtISjlubnBDenBDZUhPWTlKWU1IcHZhSndFb3VxdlVFLVR6S19NZXdlRTRrTWEzX1FmNFBmOXpsMjAwU1lTcGtUdTVDRGxrUkFXcy1xYmNfaTFYaHNzX3hWRE5QcllRcDZtMnVqUHh5RG1uYWt2dFU",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Yahoo",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZOTY0YnB1aHYtRVJPM1FvbV9rUng4SExfQXJRb3ZjcUhWQ1lQSjRIczV0LUIxYnB5bHpxMWhWdU10QlM3Ml9TSFRjcE5YWFpmZ3V1dEY1UHk3WFdBSmNYbUVvM29TTVFDbGs2bEN0c2RYMnV1TUNiVTc3NA?oc=5",
-    "urlSlug": null,
-    "title": "Hear Blue Angel Lt. Col. Brandon Wilkins talk NAS Homecoming Air Show",
-    "summary": "",
-    "publishedAt": "2026-11-05T23:15:41.000Z",
-    "categories": [],
-    "guid": "CBMie0FVX3lxTFBZOTY0YnB1aHYtRVJPM1FvbV9rUng4SExfQXJRb3ZjcUhWQ1lQSjRIczV0LUIxYnB5bHpxMWhWdU10QlM3Ml9TSFRjcE5YWFpmZ3V1dEY1UHk3WFdBSmNYbUVvM29TTVFDbGs2bEN0c2RYMnV1TUNiVTc3NA",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-13T14:49:38.464Z"
   }
 ]
