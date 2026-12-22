@@ -1,6 +1,144 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "George Municipality",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2NWdXVHLXNLU2Y3em56OHM2aUlPdjRXZlhIQ0diSnBhdmo1SC1kU1VWUTNZU3h2bzM1c0ZUcFJUTklfdXVWRGhiZEJtYzA1aW5fNWJBVHlSMktUNW8tc3NVelFNd2xxZ0hGUW0teXdJZ2FSLThmZlpTU2FSYkpEdHFLWGFUQzQ?oc=5",
+    "urlSlug": null,
+    "title": "WESSA Praises Management of George’s Blue Flag Beaches",
+    "summary": "",
+    "publishedAt": "2026-12-22T12:35:34.000Z",
+    "categories": [],
+    "guid": "CBMihwFBVV95cUxQV2NWdXVHLXNLU2Y3em56OHM2aUlPdjRXZlhIQ0diSnBhdmo1SC1kU1VWUTNZU3h2bzM1c0ZUcFJUTklfdXVWRGhiZEJtYzA1aW5fNWJBVHlSMktUNW8tc3NVelFNd2xxZ0hGUW0teXdJZ2FSLThmZlpTU2FSYkpEdHFLWGFUQzQ",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "IntraFish",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWR5VlhtUHpIVmNvTEkyM1JJZmN5dldWWnI4dndXYlZEMFFXQ0tEajVIUVlEZTZEOWxHV0dDRlZxM1FvYUNKeHJsU0ltWTRub1g0bk9mRXFVclJJRDMtM3p0dHBKSXQ3akdGazlaUUhiZWhrUkFiMGpVbXduQW1oZkpvZDZUQURiQnRndERQMA?oc=5",
+    "urlSlug": null,
+    "title": "Norcod get its first ASC certification",
+    "summary": "",
+    "publishedAt": "2026-12-22T09:59:05.000Z",
+    "categories": [],
+    "guid": "CBMijwFBVV95cUxNZWR5VlhtUHpIVmNvTEkyM1JJZmN5dldWWnI4dndXYlZEMFFXQ0tEajVIUVlEZTZEOWxHV0dDRlZxM1FvYUNKeHJsU0ltWTRub1g0bk9mRXFVclJJRDMtM3p0dHBKSXQ3akdGazlaUUhiZWhrUkFiMGpVbXduQW1oZkpvZDZUQURiQnRndERQMA",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "TradingView",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcldLVm0xZElHcFZLQnVCb3A2c1lPQmRiR29EZE1XbkJmRUg5cm1xRlRvcDNOTnVRVVB4Yzg0OUE4MEFZSGR3RUg5YzBmSnpMdi1ucmZQMDFvMTFJWk52dXJDX0x5VnhXUld0eWlaU3FpV2xVYk85OEczRWNDNzVNNlFxWF9raWoteFp1WUZtb2hUaTktQ1lfWUJLaDlHZ1g0M0Rwa19iRWpiX2VhUXJqMWpJOGFkT2dvaGdB?oc=5",
+    "urlSlug": null,
+    "title": "Norcod earns first ASC certification for its Snow Cod",
+    "summary": "",
+    "publishedAt": "2026-12-22T06:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiuwFBVV95cUxQcldLVm0xZElHcFZLQnVCb3A2c1lPQmRiR29EZE1XbkJmRUg5cm1xRlRvcDNOTnVRVVB4Yzg0OUE4MEFZSGR3RUg5YzBmSnpMdi1ucmZQMDFvMTFJWk52dXJDX0x5VnhXUld0eWlaU3FpV2xVYk85OEczRWNDNzVNNlFxWF9raWoteFp1WUZtb2hUaTktQ1lfWUJLaDlHZ1g0M0Rwa19iRWpiX2VhUXJqMWpJOGFkT2dvaGdB",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Vietnam.vn",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cnM2SFQtTm5NOVlTVTFNM3FBbGl0ckxKQnBNMlg1NWVwejlZQWVEQ3BHMEpZU29XLWVPTWpULXNoeUtlYTVOQTYydEd4LWhwdDROTWd6dFVlVFhET3dWd2wxeFlhbm1majgyNjdnUVhERmsyZGhrUnU1MXQzVUk?oc=5",
+    "urlSlug": null,
+    "title": "FSC-certified forests provide new impetus for the forestry economy.",
+    "summary": "",
+    "publishedAt": "2026-12-22T04:16:10.000Z",
+    "categories": [],
+    "guid": "CBMif0FVX3lxTE02cnM2SFQtTm5NOVlTVTFNM3FBbGl0ckxKQnBNMlg1NWVwejlZQWVEQ3BHMEpZU29XLWVPTWpULXNoeUtlYTVOQTYydEd4LWhwdDROTWd6dFVlVFhET3dWd2wxeFlhbm1majgyNjdnUVhERmsyZGhrUnU1MXQzVUk",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Textile Today",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzhmUjhJRV85NktWSHQ5ck1IVTUyX3BKX21oYjIzbmJSZVlSZ09SVEFmMEl4OWYtemVxZnNGUUFkOTcxWjVhWVJxSnFzVTJGSktLUVV3S1ljcHYzWTZ5dWttTV9EYzlWNWxkN1NoMkY5bVpRUmg2dmxKczhGTkQxejd0XzJudDVWMF85V19ldDRfWWQtWTlGdTc1RHBfckdkNFE?oc=5",
+    "urlSlug": null,
+    "title": "bluesign introduces independent certification for the Bluepass label",
+    "summary": "",
+    "publishedAt": "2026-12-22T04:06:33.000Z",
+    "categories": [],
+    "guid": "CBMiogFBVV95cUxPXzhmUjhJRV85NktWSHQ5ck1IVTUyX3BKX21oYjIzbmJSZVlSZ09SVEFmMEl4OWYtemVxZnNGUUFkOTcxWjVhWVJxSnFzVTJGSktLUVV3S1ljcHYzWTZ5dWttTV9EYzlWNWxkN1NoMkY5bVpRUmg2dmxKczhGTkQxejd0XzJudDVWMF85V19ldDRfWWQtWTlGdTc1RHBfckdkNFE",
+    "searchedLabel": "bluesign",
+    "matches": [
+      {
+        "labelId": "bluesign",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "bluesign"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "SeafoodSource",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORU1CbHl1MUVEYm11UzFSRWt3UFFKdDBqVnhuWEZJUlNJSmNXY2REazNvck5TWm9NUnk1RjZreVZ0YWd4YVg3MU9LS1U5MDlLZ2pkclNyaTlnd2tqWW1WczI3ZUQxN2FrRXBwLW5KclRDZkJKd3B3WHFtZDI5bnRuUG1UeS0wNFlfQjUwTlFqNVUzS2Znb0VCYjdfbmMtbG1Xc3VFd052SDhSVl9zUDd1X2dBTQ?oc=5",
+    "urlSlug": null,
+    "title": "Iceland Foods highlighting ASC-certified King Prawn Cocktail Ring for holidays",
+    "summary": "",
+    "publishedAt": "2026-12-21T19:13:35.000Z",
+    "categories": [],
+    "guid": "CBMiswFBVV95cUxORU1CbHl1MUVEYm11UzFSRWt3UFFKdDBqVnhuWEZJUlNJSmNXY2REazNvck5TWm9NUnk1RjZreVZ0YWd4YVg3MU9LS1U5MDlLZ2pkclNyaTlnd2tqWW1WczI3ZUQxN2FrRXBwLW5KclRDZkJKd3B3WHFtZDI5bnRuUG1UeS0wNFlfQjUwTlFqNVUzS2Znb0VCYjdfbmMtbG1Xc3VFd052SDhSVl9zUDd1X2dBTQ",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Wood Business",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlNSWVFYOU1mdDBTaG11d2lNcWFDRFROT3VUUTZ6SWZNMmtWQ2hnTk5sUW5GZFF2YVFkd2huM1hTMmUxcnNsSFlaRlhxQ3VDQ3l4QllHVXVZd1IxdEpzdHlFWnlPTmpJSzJDOFNOSHlxRmhILTVCUllYVEQ4RXBWaXlTRmRCSHBEZjIxNUtkbHI2VGdUSzRaNnZmSHoxUTN4ZEE?oc=5",
@@ -90,6 +228,52 @@
       }
     ],
     "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Middle East Construction News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbFgtZUlrdnBtcnVLVzJWUXhiTEJxVnlEWVVNZFN3Q1I4VzFwSmFpblVGemp5d0xtSXJobnJCUmt4aHlpdTE5bUctNEk2SUl1NmJabHE3MVJMcWNuYm9TNkNURmFlc2NucVBmRTBsejdjMC1FU2NPR3lrbmNNWTNSYjhDRjZWNkxLOURiVWZpVkprUmllejNqVVZRVTV1TGNtSzlCRw?oc=5",
+    "urlSlug": null,
+    "title": "Aramco Stadium secures LEED Platinum sustainability certification",
+    "summary": "",
+    "publishedAt": "2026-12-21T08:23:29.000Z",
+    "categories": [],
+    "guid": "CBMipAFBVV95cUxQbFgtZUlrdnBtcnVLVzJWUXhiTEJxVnlEWVVNZFN3Q1I4VzFwSmFpblVGemp5d0xtSXJobnJCUmt4aHlpdTE5bUctNEk2SUl1NmJabHE3MVJMcWNuYm9TNkNURmFlc2NucVBmRTBsejdjMC1FU2NPR3lrbmNNWTNSYjhDRjZWNkxLOURiVWZpVkprUmllejNqVVZRVTV1TGNtSzlCRw",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Home Textiles Today",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1ZKODRSd2w1cF9ESEItWFU5cFRHeXpwR3VrSUtoQllhYjg1VzNhY0M2NC1kWGJUT2JuSVRpOExJQmFzTWZnOXc4MTdCbDlnZ0MwWFVGRVRSWGs2ZkpIWXpiQ2xTdVcxY25mckFmd1VhVlBxRmtid25NOFB4QXRHcGhtN0dCTWs?oc=5",
+    "urlSlug": null,
+    "title": "Traceable BCI cotton volume jumps",
+    "summary": "",
+    "publishedAt": "2026-12-21T06:39:41.000Z",
+    "categories": [],
+    "guid": "CBMihwFBVV95cUxOZ1ZKODRSd2w1cF9ESEItWFU5cFRHeXpwR3VrSUtoQllhYjg1VzNhY0M2NC1kWGJUT2JuSVRpOExJQmFzTWZnOXc4MTdCbDlnZ0MwWFVGRVRSWGs2ZkpIWXpiQ2xTdVcxY25mckFmd1VhVlBxRmtid25NOFB4QXRHcGhtN0dCTWs",
+    "searchedLabel": "better-cotton",
+    "matches": [
+      {
+        "labelId": "better-cotton",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "BCI"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
   },
   {
     "outletId": "google-news",
@@ -251,6 +435,29 @@
       }
     ],
     "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Courier-Journal",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZU5EOUpROUxTMnhSNW9WZE5aXzRKTWc2bG1XcHhldVVSaXBmX2lPNVo4ZEdnT3FSMnZtYnJBWTEyT0psb01YRUJfUVRjQ2VSbm00SXBJSlNvZUN0UjNaeHU3eVhsbTlMWmc1dzRoT1JUUkdhRlkza1VZU3VlT0sycWpOZWtBc051Y0VETjdZaXRnQnBsQ001UHFwdUltRU9ZcmFJYkRkd1dpa1FVel9tdE5sMldrQ2lUUlU3NC1wUzV3TVhFZm5VNFVETkVnNVNJZzE1dmUyMUNsSmxBWkN5Wm80V0QySE0?oc=5",
+    "urlSlug": null,
+    "title": "Swissôtel Marianske Lazne: First Hotel in Czech Republic to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-18T15:39:48.000Z",
+    "categories": [],
+    "guid": "CBMi5wFBVV95cUxNZU5EOUpROUxTMnhSNW9WZE5aXzRKTWc2bG1XcHhldVVSaXBmX2lPNVo4ZEdnT3FSMnZtYnJBWTEyT0psb01YRUJfUVRjQ2VSbm00SXBJSlNvZUN0UjNaeHU3eVhsbTlMWmc1dzRoT1JUUkdhRlkza1VZU3VlT0sycWpOZWtBc051Y0VETjdZaXRnQnBsQ001UHFwdUltRU9ZcmFJYkRkd1dpa1FVel9tdE5sMldrQ2lUUlU3NC1wUzV3TVhFZm5VNFVETkVnNVNJZzE1dmUyMUNsSmxBWkN5Wm80V0QySE0",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
   },
   {
     "outletId": "google-news",
@@ -1013,6 +1220,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "yespress.io",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xMkdFbU1rSmNEOXNNSGFLcUI5akVsN2w2OE8wWW10bUt6MXZxeVVFQmk0d2VvTzlqOG1aNXRhRXpyYzhkSVhVeHZ3OFFrdGltZm9Weg?oc=5",
+    "urlSlug": null,
+    "title": "L’OCCITANE Group (B Corp) - Global Premium Beauty Group",
+    "summary": "",
+    "publishedAt": "2026-12-13T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiVEFVX3lxTE4xMkdFbU1rSmNEOXNNSGFLcUI5akVsN2w2OE8wWW10bUt6MXZxeVVFQmk0d2VvTzlqOG1aNXRhRXpyYzhkSVhVeHZ3OFFrdGltZm9Weg",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "New Age BD",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BVFI0SzVCeWRFREZPQVFFWFZGSEd0aVhUbzk0bXhOb1c4aEJmUDJfRl9oZVBLbDZfVXhNTHA2RWNIaUgxU3BsbW5DMDBFOVJ2Q0JvUW4zbzRvWVlYYm9WYjNtdW9sTmxIbHNuYW1BaVVMSEY1?oc=5",
@@ -1749,6 +1979,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "Canton Repository",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc3Fwem9FN01aeDlCRXVkOFoxM0ptemJjelhySHJrVmE3OS1hUERKTV9heWtUejZ0R1QwVnhKQXo0ZlBNRWxESDBhdFl6NmZnYXpTb2tuZk4zYlNuczVRRTlqSGQ3X0h0ZEpLZnJ5R2pGWGY5OGl4WEJocm8xX09MT19ZZUVJTXFVWGxDOWZOdUZfeVBHWG1WX1pDQWVNb1U0S0FYNlZPSlJYTklicWdqaW9Sa1U3VVVxMDctdncyZGNMeUVSTUJmaTkzcXpQT1pkS19Fa3VFLTlCOEJT?oc=5",
+    "urlSlug": null,
+    "title": "Wattsipper by Summit Appliance Earns ENERGY STAR Certification On 120V Battery-Free Ranges",
+    "summary": "",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMi3AFBVV95cUxPc3Fwem9FN01aeDlCRXVkOFoxM0ptemJjelhySHJrVmE3OS1hUERKTV9heWtUejZ0R1QwVnhKQXo0ZlBNRWxESDBhdFl6NmZnYXpTb2tuZk4zYlNuczVRRTlqSGQ3X0h0ZEpLZnJ5R2pGWGY5OGl4WEJocm8xX09MT19ZZUVJTXFVWGxDOWZOdUZfeVBHWG1WX1pDQWVNb1U0S0FYNlZPSlJYTklicWdqaW9Sa1U3VVVxMDctdncyZGNMeUVSTUJmaTkzcXpQT1pkS19Fa3VFLTlCOEJT",
+    "searchedLabel": "energy-star",
+    "matches": [
+      {
+        "labelId": "energy-star",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ENERGY STAR"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Times News Group",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGtKaTdvREJrb3kxMUVieXVNMUpJYkRhdFJVUzh0UXRSNnd4bV95aXVNUGJEMkx4N3o0d3hkbk9sWllBbk95R0hfS0h3bEpheGtUYWk4ckhYOHVNRnNvOFB0V3djamc3ODVCSF9ZZkoxaUZrRlUyWjU1TlgyV1g2ZFd4Q2lGTWNmeG52TE04UDFtbG9TQlIxQ1lXb0tkQzdfV3dXRGROamgyOHc?oc=5",
@@ -2229,6 +2482,29 @@
       }
     ],
     "fetchedAt": "2026-12-09T21:33:11.446Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Canadian Biomass Magazine",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakdiSnZVdVlHcUpsZFR3bG1FLWpLcFhjVFNfREhJTllMUEU5Mm11SlNXR1oyeV9pUDY0UzBqU0puVmZhZHFSS0N0VjFvY0FkQThkeTlzdTdiMjh0TktSNGpOdXVrOUJvVHhTdHJjWU1TMXM2R0c0anpBYmVPVF91WU5PRkpGR19hdUpJb0dOVlp4UDQ?oc=5",
+    "urlSlug": null,
+    "title": "SFI Included In The EUDR Certification Repository",
+    "summary": "",
+    "publishedAt": "2026-12-08T19:05:47.000Z",
+    "categories": [],
+    "guid": "CBMikwFBVV95cUxPakdiSnZVdVlHcUpsZFR3bG1FLWpLcFhjVFNfREhJTllMUEU5Mm11SlNXR1oyeV9pUDY0UzBqU0puVmZhZHFSS0N0VjFvY0FkQThkeTlzdTdiMjh0TktSNGpOdXVrOUJvVHhTdHJjWU1TMXM2R0c0anpBYmVPVF91WU5PRkpGR19hdUpJb0dOVlp4UDQ",
+    "searchedLabel": "sfi",
+    "matches": [
+      {
+        "labelId": "sfi",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "SFI"
+      }
+    ],
+    "fetchedAt": "2026-12-22T14:30:34.207Z"
   },
   {
     "outletId": "google-news",
@@ -9046,281 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Yahoo",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WVk91LUlVQWdTZUlQcjZoRVhGWkFzMkpVVm55dXdwS2FMdGp6S1IyYnU3ZHNkMjEwSFBNNl9xcjZJc095N2k0T1dqNDVncWw5YjdZRU5jQlc5dGQ3R0FkRDlhcUxTT3MyUU85NXAxWXJ3Z08wOHdGZQ?oc=5",
-    "urlSlug": null,
-    "title": "Hear Blue Angel No. 4 explain what comes after Homecoming Air Show",
-    "summary": "",
-    "publishedAt": "2026-11-08T10:03:53.000Z",
-    "categories": [],
-    "guid": "CBMieEFVX3lxTE5WVk91LUlVQWdTZUlQcjZoRVhGWkFzMkpVVm55dXdwS2FMdGp6S1IyYnU3ZHNkMjEwSFBNNl9xcjZJc095N2k0T1dqNDVncWw5YjdZRU5jQlc5dGQ3R0FkRDlhcUxTT3MyUU85NXAxWXJ3Z08wOHdGZQ",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-08T13:46:13.848Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Pensacola News Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONmlzMEVOUmRXV1cxVXhKVVJBZVlqVHJwZzEwUkpKaW5yTnhnVEc5Z2hWdS1fSUR6ZWhGbWFKVjRLR0REeGlGVUlwbjhzSjdYd3djZnQ3QzA3bVpQcG9ISFB6bVZLOHR3NnU1ZjJCalhiZFhhOFJCWGxLaGhLSmNTWFFSNjRnekNwZTBRYmJpYUtpUzczN0FGLVAyNkRyS0xhUlNxcTVwVjRsWEdDTzZoN2Nmc1J5UU9LVFNCUmdwQUxrRWZ3Sk9pR1hQbHRDLUJDekJXTnpLRTRyS3hRMTFrOG0zSQ?oc=5",
-    "urlSlug": null,
-    "title": "Blue Angel pilot Scott Laux cut from team for not upholding standards",
-    "summary": "",
-    "publishedAt": "2026-11-07T00:12:14.000Z",
-    "categories": [],
-    "guid": "CBMi4wFBVV95cUxONmlzMEVOUmRXV1cxVXhKVVJBZVlqVHJwZzEwUkpKaW5yTnhnVEc5Z2hWdS1fSUR6ZWhGbWFKVjRLR0REeGlGVUlwbjhzSjdYd3djZnQ3QzA3bVpQcG9ISFB6bVZLOHR3NnU1ZjJCalhiZFhhOFJCWGxLaGhLSmNTWFFSNjRnekNwZTBRYmJpYUtpUzczN0FGLVAyNkRyS0xhUlNxcTVwVjRsWEdDTzZoN2Nmc1J5UU9LVFNCUmdwQUxrRWZ3Sk9pR1hQbHRDLUJDekJXTnpLRTRyS3hRMTFrOG0zSQ",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-08T13:46:13.848Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Yahoo",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVNzZFRQMUJWWnlqX0xqSEpqVnlPYmlpT3QxTW1JWjFuc3ZLbnJfWmJCUUliTFFEQXVPTEVzNlc2cUp4MFM1cjNaTG5oaHE0VjhEZmoxNzZ5eC1PUmFENV84NmFiUnFqZVZMendzY2pxSlFleXd6c28zeFNRVmxmZkV3?oc=5",
-    "urlSlug": null,
-    "title": "Blue Angel pilot Scott Laux cut from team for not upholding standards",
-    "summary": "",
-    "publishedAt": "2026-11-07T00:12:00.000Z",
-    "categories": [],
-    "guid": "CBMiggFBVV95cUxNVVNzZFRQMUJWWnlqX0xqSEpqVnlPYmlpT3QxTW1JWjFuc3ZLbnJfWmJCUUliTFFEQXVPTEVzNlc2cUp4MFM1cjNaTG5oaHE0VjhEZmoxNzZ5eC1PUmFENV84NmFiUnFqZVZMendzY2pxSlFleXd6c28zeFNRVmxmZkV3",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-07T13:25:47.182Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Seafoodnews",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjVfTmNqQmNiNFlvQ21wZmFHU3dxSzlhVC02X01wWEF1V29wbGxmQ0RaRlYzY3JreWFaMW5tblMtRGNCWjhiWmhhaC1Db2MyZ19KRVFpX3o3elNVZjZBRTd0SUNGT2ZVOHFkYVZoQV9DR3o5MGpDUG0zYWVKUkZNVWt4bGFHVU5aOUo5eE5QTVM2TXJqT3dNbk5jT0I0cW1UZlZjZnBzTXdOQlZpOTNUajhQSlRMOG16ZVdCcEpNQlp5UQ?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lankan Blue Swimming Crab Fishery Earns MSC Certification After Decade of Work",
-    "summary": "",
-    "publishedAt": "2026-11-06T19:24:44.000Z",
-    "categories": [],
-    "guid": "CBMiwgFBVV95cUxPNjVfTmNqQmNiNFlvQ21wZmFHU3dxSzlhVC02X01wWEF1V29wbGxmQ0RaRlYzY3JreWFaMW5tblMtRGNCWjhiWmhhaC1Db2MyZ19KRVFpX3o3elNVZjZBRTd0SUNGT2ZVOHFkYVZoQV9DR3o5MGpDUG0zYWVKUkZNVWt4bGFHVU5aOUo5eE5QTVM2TXJqT3dNbk5jT0I0cW1UZlZjZnBzTXdOQlZpOTNUajhQSlRMOG16ZVdCcEpNQlp5UQ",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-07T13:25:47.182Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Bergen Record",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUlhJOWNRWlBfMHBta3RqSC1oVmYwWm5kSU5KWUxWc0U3dFNWdGNUdkxJcllaSDY2YUhmMDhhLThfaG5zakVXOFRkR19CRGQyVUxsN21KTF83Y1l4TTh2SmZJUmpOa1dtZE14b00td2UzMmMxYmFvU0FWZlhndmhoSW42LTZqUVZXZWRXZWxxU0QxQkxqQVNpOVhqNXlJdGxOOFlWYW11ZEF6RGlpMWExcUFqYkhLd3JEYXVVeXZzekhNXzJJV1I2eENwSUlkR0NuR2UxLXIxeHVTYUNLanVKdnFRdWYybEE?oc=5",
-    "urlSlug": null,
-    "title": "Mövenpick Hotel Centaurus Islamabad: First Hotel in Pakistan to Achieve Green Globe Certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T17:56:30.000Z",
-    "categories": [],
-    "guid": "CBMi5wFBVV95cUxQUlhJOWNRWlBfMHBta3RqSC1oVmYwWm5kSU5KWUxWc0U3dFNWdGNUdkxJcllaSDY2YUhmMDhhLThfaG5zakVXOFRkR19CRGQyVUxsN21KTF83Y1l4TTh2SmZJUmpOa1dtZE14b00td2UzMmMxYmFvU0FWZlhndmhoSW42LTZqUVZXZWRXZWxxU0QxQkxqQVNpOVhqNXlJdGxOOFlWYW11ZEF6RGlpMWExcUFqYkhLd3JEYXVVeXZzekhNXzJJV1I2eENwSUlkR0NuR2UxLXIxeHVTYUNLanVKdnFRdWYybEE",
-    "searchedLabel": "green-globe",
-    "matches": [
-      {
-        "labelId": "green-globe",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Globe"
-      }
-    ],
-    "fetchedAt": "2026-11-13T14:49:38.464Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Detroit News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdmF1RlVZeUpMVTRIV1pscGEyTm9CdTRtY1BldkZ1bS1tdXNkS3dEcE40czhmWHZhUXk0dzJPVjhLbExEaVYyY2hud3BYcWM2d2ktelRhd0ZwR0xMWFo3UFpvd004MDlVbjNpMWJaMC12N3RNd2NtV0hDaGxucWVUWDYzbjh0MG1DMFIyNVNHMjZCQXhpMWVrMFl4eXJVa2xMcW1qd3VCZ1ZfcDlrb2pQZHhfWnJxTWdzVEVMUmhWQVptX1o1ZlRiLXZpeXFGX0pUX1Zlc18wUW9scXpTbmh1Ukl0aXNBSUE?oc=5",
-    "urlSlug": null,
-    "title": "Mövenpick Hotel Centaurus Islamabad: First Hotel in Pakistan to Achieve Green Globe Certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T17:33:06.000Z",
-    "categories": [],
-    "guid": "CBMi5wFBVV95cUxOdmF1RlVZeUpMVTRIV1pscGEyTm9CdTRtY1BldkZ1bS1tdXNkS3dEcE40czhmWHZhUXk0dzJPVjhLbExEaVYyY2hud3BYcWM2d2ktelRhd0ZwR0xMWFo3UFpvd004MDlVbjNpMWJaMC12N3RNd2NtV0hDaGxucWVUWDYzbjh0MG1DMFIyNVNHMjZCQXhpMWVrMFl4eXJVa2xMcW1qd3VCZ1ZfcDlrb2pQZHhfWnJxTWdzVEVMUmhWQVptX1o1ZlRiLXZpeXFGX0pUX1Zlc18wUW9scXpTbmh1Ukl0aXNBSUE",
-    "searchedLabel": "green-globe",
-    "matches": [
-      {
-        "labelId": "green-globe",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Globe"
-      }
-    ],
-    "fetchedAt": "2026-11-07T13:25:47.182Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Wood Business",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcm8tbnpZSnlXZHROZGEySkFlRV9tMlNMY1RhLUxrd2ZNdlh2TkFPN0lKMXotWVNZZUVDRWxMa3lxNmxmV01tRUdoazNtYTBGVXBDYll4aGl6UUdnRXhRVnBla2hncEF5Q1ZFNWphdi1KcnlWMDJKdkFxZ20xLXFwbFh0bXhuZnFwNkNVdjk0SnRiaWJsUnRBMlhkWQ?oc=5",
-    "urlSlug": null,
-    "title": "Advance Lumber & Pallet Achieves PEFC Chain Of Custody Certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T15:23:28.000Z",
-    "categories": [],
-    "guid": "CBMimwFBVV95cUxPcm8tbnpZSnlXZHROZGEySkFlRV9tMlNMY1RhLUxrd2ZNdlh2TkFPN0lKMXotWVNZZUVDRWxMa3lxNmxmV01tRUdoazNtYTBGVXBDYll4aGl6UUdnRXhRVnBla2hncEF5Q1ZFNWphdi1KcnlWMDJKdkFxZ20xLXFwbFh0bXhuZnFwNkNVdjk0SnRiaWJsUnRBMlhkWQ",
-    "searchedLabel": "pefc",
-    "matches": [
-      {
-        "labelId": "pefc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "PEFC"
-      }
-    ],
-    "fetchedAt": "2026-11-07T13:25:47.182Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EIN News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb3YyaHpUeTZXZDZNeDZfRGFHcFdVN1RMcDlIYWtTeTZuTXRCVEJiUkU0TDFReTFtbVIzb0V0NzZSZDRCZzcyV1Z6R2NGRVVoQldFeEh6TG9pOFRiNzNTMXhWdVlvUkZENGtYOER3NzRLczZaX0Eyc1htQ0ZtVUZHVlJwQV9veW56emVmNVJxUHNRWXEyR2g3UkJxbVJTQm9ta0ZIa3J2aWhNam9wVjBCbzJROUhrdmN4ZEFZTmxWNGM1TTU0S2MwV3lNZUMzNTd2S1pLQg?oc=5",
-    "urlSlug": null,
-    "title": "Mövenpick Hotel Centaurus Islamabad: First Hotel in Pakistan to Achieve Green Globe Certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T14:00:00.000Z",
-    "categories": [],
-    "guid": "CBMi1AFBVV95cUxPb3YyaHpUeTZXZDZNeDZfRGFHcFdVN1RMcDlIYWtTeTZuTXRCVEJiUkU0TDFReTFtbVIzb0V0NzZSZDRCZzcyV1Z6R2NGRVVoQldFeEh6TG9pOFRiNzNTMXhWdVlvUkZENGtYOER3NzRLczZaX0Eyc1htQ0ZtVUZHVlJwQV9veW56emVmNVJxUHNRWXEyR2g3UkJxbVJTQm9ta0ZIa3J2aWhNam9wVjBCbzJROUhrdmN4ZEFZTmxWNGM1TTU0S2MwV3lNZUMzNTd2S1pLQg",
-    "searchedLabel": "green-globe",
-    "matches": [
-      {
-        "labelId": "green-globe",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Globe"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Wood Central",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTXNlSE5sSUlMVXUyWWVoWEs1bW56N2VKT1RXaS14QmlVNjl2cVpuSVQxazR2bjFHZGdzQTlMUXhCa2NYOVJrU1psWC1rbmdsQkZ6S1IzcDBxb3J3VVlpWVgwblJ6ZUdxT2lYYUR2S0xRbGlQdFE?oc=5",
-    "urlSlug": null,
-    "title": "PEFC-Recognised Course Opens Forest Auditing to the World",
-    "summary": "",
-    "publishedAt": "2026-11-06T11:44:30.000Z",
-    "categories": [],
-    "guid": "CBMidkFVX3lxTE5sTXNlSE5sSUlMVXUyWWVoWEs1bW56N2VKT1RXaS14QmlVNjl2cVpuSVQxazR2bjFHZGdzQTlMUXhCa2NYOVJrU1psWC1rbmdsQkZ6S1IzcDBxb3J3VVlpWVgwblJ6ZUdxT2lYYUR2S0xRbGlQdFE",
-    "searchedLabel": "pefc",
-    "matches": [
-      {
-        "labelId": "pefc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "PEFC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Wood Central",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQXUxQkctR2tnT09kUTRQOVh6WFE2ZUxiTE1sRDl1N2k3UExsVzQxUzI5ZUphYVVqQUlNMEJEazBEYUhER3ota2tRbkI2akdLaFVKOUIxRkM2WVhqZjdPU05fd2Y?oc=5",
-    "urlSlug": null,
-    "title": "FSC Webinar to Put More Certified Cork in Your Home and Wine",
-    "summary": "",
-    "publishedAt": "2026-11-06T10:55:35.000Z",
-    "categories": [],
-    "guid": "CBMiZEFVX3lxTE9TQXUxQkctR2tnT09kUTRQOVh6WFE2ZUxiTE1sRDl1N2k3UExsVzQxUzI5ZUphYVVqQUlNMEJEazBEYUhER3ota2tRbkI2akdLaFVKOUIxRkM2WVhqZjdPU05fd2Y",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "SeafoodSource",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDIwRVE4akJyR3AwOWx1ZHRqVjVxcGsyMWZyLUY3R2tyR2wyQ1RuT3Z6MVI0VlRLZjBBSkRQckszWDB3LXlTRURSUlhaSkdpclRKZlZtdkxkWHl4WDE2S0JaMHcybmluLW9JbFpvYWJZWFl4WUlCRUtqSDNpeGpCZGdJMGNWNkhjY0J5dV9nRV9nNEd1RmFiVHdXQmxJbU5kMEpBZ0dSMFFYUFNTZTIxX1Mtak9jSVJBcFVxQnduYW0taHc?oc=5",
-    "urlSlug": null,
-    "title": "Sri Lankan blue swimming crab becomes country’s first fishery to achieve MSC certification",
-    "summary": "",
-    "publishedAt": "2026-11-06T10:00:00.000Z",
-    "categories": [],
-    "guid": "CBMiwwFBVV95cUxPaDIwRVE4akJyR3AwOWx1ZHRqVjVxcGsyMWZyLUY3R2tyR2wyQ1RuT3Z6MVI0VlRLZjBBSkRQckszWDB3LXlTRURSUlhaSkdpclRKZlZtdkxkWHl4WDE2S0JaMHcybmluLW9JbFpvYWJZWFl4WUlCRUtqSDNpeGpCZGdJMGNWNkhjY0J5dV9nRV9nNEd1RmFiVHdXQmxJbU5kMEpBZ0dSMFFYUFNTZTIxX1Mtak9jSVJBcFVxQnduYW0taHc",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Bdaily",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbEVvdnVGTjlvOTFNYVhWMjFwcGdrRDBENUxvV1NxaEYzZ1Vxc3ZUMEpWNjdMcXhsLXZ0SEtnaGxWYnE0eTJ6WFBjWmFmVGM0WHMxN18xUTVBejVPVm5UazlBaUtiVm9XN0pXYzlJaUM2ZjRMTkptR2JpM1NxMnlNc0RYcmItd0VuampuSw?oc=5",
-    "urlSlug": null,
-    "title": "Cheshire law firm achieves B Corp milestone",
-    "summary": "",
-    "publishedAt": "2026-11-06T09:16:30.000Z",
-    "categories": [],
-    "guid": "CBMijAFBVV95cUxPbEVvdnVGTjlvOTFNYVhWMjFwcGdrRDBENUxvV1NxaEYzZ1Vxc3ZUMEpWNjdMcXhsLXZ0SEtnaGxWYnE0eTJ6WFBjWmFmVGM0WHMxN18xUTVBejVPVm5UazlBaUtiVm9XN0pXYzlJaUM2ZjRMTkptR2JpM1NxMnlNc0RYcmItd0VuampuSw",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-06T14:32:08.813Z"
   }
 ]
