@@ -1,6 +1,121 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Seafoodnews",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzFZc2x3T3BISzhkMFZyYVQ0NWhCMUt5RnFDenMxQmN3REQ5VkU2VlF6bkdrRUM0WDZ4YXMycXBCNjJpRjV3eVlBWjBpU1VmQ0JFLXp2MWoxRGZRUERqTi1IZHlrZU1BSnB2WmU0Z0NhZE5NTXJ5UTdVUm5QN3ZOcnNWeUVyOXJpLU05RWtHTWtZZjJKZzVUVEo4ODliN3BlWG5yRkt6cw?oc=5",
+    "urlSlug": null,
+    "title": "Norcod Secures First ASC Certification for Snow Cod Production",
+    "summary": "",
+    "publishedAt": "2026-12-23T13:21:08.000Z",
+    "categories": [],
+    "guid": "CBMipwFBVV95cUxQSzFZc2x3T3BISzhkMFZyYVQ0NWhCMUt5RnFDenMxQmN3REQ5VkU2VlF6bkdrRUM0WDZ4YXMycXBCNjJpRjV3eVlBWjBpU1VmQ0JFLXp2MWoxRGZRUERqTi1IZHlrZU1BSnB2WmU0Z0NhZE5NTXJ5UTdVUm5QN3ZOcnNWeUVyOXJpLU05RWtHTWtZZjJKZzVUVEo4ODliN3BlWG5yRkt6cw",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Perishable News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZTlKY19pUFhlSkdZVElkV3lydVdXVy1Jam1YMEU1ZVMyYWVxTHl4eU5wbEpvX0dTY0F1VHg4RXBYX3Fick9XV3BfMUQzUUphLVR6bHp3TUluSWVZME95R2UtTzZfakhoUGtTSUVmRUJSU0MtUHRzVGRpVjRqd2dyejFNY0s3QmZicC1aMGN6MzBtZlFQb1E?oc=5",
+    "urlSlug": null,
+    "title": "ASC Looks Back on a Year of Transformation and Progress",
+    "summary": "",
+    "publishedAt": "2026-12-23T10:00:00.000Z",
+    "categories": [],
+    "guid": "CBMilgFBVV95cUxOZTlKY19pUFhlSkdZVElkV3lydVdXVy1Jam1YMEU1ZVMyYWVxTHl4eU5wbEpvX0dTY0F1VHg4RXBYX3Fick9XV3BfMUQzUUphLVR6bHp3TUluSWVZME95R2UtTzZfakhoUGtTSUVmRUJSU0MtUHRzVGRpVjRqd2dyejFNY0s3QmZicC1aMGN6MzBtZlFQb1E",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Fish Farmer",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uREd1d0ZhUkNQZnREdzBsZGFXNk1nbGx6VTA4ek80ZGtIanMyQ0syN0tGUk1nd0tzUm1FQ3RXVnNqcFc3MnJ3eFktNnJZOW93QmpkZzVNbFhOemFxZ1FwdEttY0ZmdXBoTEJrVnpvNktNTnM?oc=5",
+    "urlSlug": null,
+    "title": "News - Iceland Foods completes ASC prawn labelling rollout",
+    "summary": "",
+    "publishedAt": "2026-12-23T09:45:07.000Z",
+    "categories": [],
+    "guid": "CBMic0FVX3lxTE5uREd1d0ZhUkNQZnREdzBsZGFXNk1nbGx6VTA4ek80ZGtIanMyQ0syN0tGUk1nd0tzUm1FQ3RXVnNqcFc3MnJ3eFktNnJZOW93QmpkZzVNbFhOemFxZ1FwdEttY0ZmdXBoTEJrVnpvNktNTnM",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Hampshire Chronicle",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTk1vWXVFUzJRa3ZQZUpuZ1BQZ3VpZkdBWGVoNk1kc0ZOMTk2c3ZMazl4c3dON29XRExQVUd0MmZKdDVPU0wyX0VGNHFIOTVZVWRoVmhOR24wcG1BcUhvc1FjS1VVbGpBYUMyZEpWbVdHRVptVERoZTlfaUdHaFlxTWRpbXgxcVhtaVdHUEtKbmtBNXUxTUhqZlcxWmM2VlBCSWtzMWh0NHZMUQ?oc=5",
+    "urlSlug": null,
+    "title": "Dental group renews B Corp certification under new standards",
+    "summary": "",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiqgFBVV95cUxQTk1vWXVFUzJRa3ZQZUpuZ1BQZ3VpZkdBWGVoNk1kc0ZOMTk2c3ZMazl4c3dON29XRExQVUd0MmZKdDVPU0wyX0VGNHFIOTVZVWRoVmhOR24wcG1BcUhvc1FjS1VVbGpBYUMyZEpWbVdHRVptVERoZTlfaUdHaFlxTWRpbXgxcVhtaVdHUEtKbmtBNXUxTUhqZlcxWmM2VlBCSWtzMWh0NHZMUQ",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp Certification"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Region Canberra",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2JWdkRHbUNXME9mSUlZMFJEQVI4U2E2UVhOR296ZzkxbldaTUdvUkFBYnl4YU51YVowTnBqOW1rT1JrYWRXNmNOWC1nMDN5dDRndEwzbVJXUWVWMVo4Y29pN0tMY2VBR3J6ODZlS181dDJ3LVBXZkxRREk4WFQ4Q3hHeExLWmdoZnhJTW9sR25HZUk?oc=5",
+    "urlSlug": null,
+    "title": "Hot Summer Nights: The Blue Angel + Blue Angel and Dr Wiedemann",
+    "summary": "",
+    "publishedAt": "2026-12-23T01:25:22.000Z",
+    "categories": [],
+    "guid": "CBMikwFBVV95cUxOQ2JWdkRHbUNXME9mSUlZMFJEQVI4U2E2UVhOR296ZzkxbldaTUdvUkFBYnl4YU51YVowTnBqOW1rT1JrYWRXNmNOWC1nMDN5dDRndEwzbVJXUWVWMVo4Y29pN0tMY2VBR3J6ODZlS181dDJ3LVBXZkxRREk4WFQ4Q3hHeExLWmdoZnhJTW9sR25HZUk",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "George Municipality",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2NWdXVHLXNLU2Y3em56OHM2aUlPdjRXZlhIQ0diSnBhdmo1SC1kU1VWUTNZU3h2bzM1c0ZUcFJUTklfdXVWRGhiZEJtYzA1aW5fNWJBVHlSMktUNW8tc3NVelFNd2xxZ0hGUW0teXdJZ2FSLThmZlpTU2FSYkpEdHFLWGFUQzQ?oc=5",
@@ -484,6 +599,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "The Desert Sun",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdl9Cby1zYU93cEJuTG5zaVVfMER6SkRGaE5nUXlRRTRYc2FiX2syODhwb0lGTjUwZEJzSmRUZ1lFeWV5N2JYZDVwV1Y1NG8xTWc2djlwcW1aUVNzWTAtQXlVendUbDd1cVNVUEljUkEtVE1qa3lZS0xCUWlWX01ydTJLTFVvYW9FWnk0dzBCdnBCLUZsSzlMd0h6SThjN0RlWlJBUXdvQkNuRW0tak9ISVVUem5vdEFDS1ZKRGVNVG1MdURJdTBLMTY2aFNkUzdxWXZndDNLYlplX0Z4MjN6Vg?oc=5",
+    "urlSlug": null,
+    "title": "Swissôtel Marianske Lazne: First Hotel in Czech Republic to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-18T15:19:45.000Z",
+    "categories": [],
+    "guid": "CBMi4AFBVV95cUxPdl9Cby1zYU93cEJuTG5zaVVfMER6SkRGaE5nUXlRRTRYc2FiX2syODhwb0lGTjUwZEJzSmRUZ1lFeWV5N2JYZDVwV1Y1NG8xTWc2djlwcW1aUVNzWTAtQXlVendUbDd1cVNVUEljUkEtVE1qa3lZS0xCUWlWX01ydTJLTFVvYW9FWnk0dzBCdnBCLUZsSzlMd0h6SThjN0RlWlJBUXdvQkNuRW0tak9ISVVUem5vdEFDS1ZKRGVNVG1MdURJdTBLMTY2aFNkUzdxWXZndDNLYlplX0Z4MjN6Vg",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Professional Jeweller",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0Tll4ZjBYLTNhVmRsc0ZnN2FVNnpZeF9vWmNVNHFJSDFXbl9sdnBiVzM4TWlmNWs0ZEZfd3dUQkw2YzBUMmpTeGhfbUNMZUp5WlBUZnhrNWJzZ0I3aUlib2o5cU5iYjM0WGc4c05ubVEyV19HejFtQjNsMGc?oc=5",
@@ -688,6 +826,29 @@
       }
     ],
     "fetchedAt": "2026-12-18T13:12:35.931Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "IndyStar",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEcxSzBDX2xCWGFMWWUyNDlXZWpoSzJ0Z0l4ck5jWlhheFpZQnE5YXhEWFRkSFVjTmxLTlJhX2FfcTlGWHQ1MHk3a19LaFRPdFpvc0sxTHhKSG5ua3RqT3NuLThnTm1fY0tqVWhtVGVkTlg1LVNQbDZQYndjeW1pbXdEOFliNDIzemxZeXYwNUR3djBnMlV6OEZfZkZ1bDdkank2T3R1dXg5c3RLaUM0Umh6bGN2RWp5am9SRG9WMWtxRTJOM1JjSVktNi1qSEQwb3pEZ1ZjQ1Bra0s2T3c?oc=5",
+    "urlSlug": null,
+    "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T14:39:15.000Z",
+    "categories": [],
+    "guid": "CBMi3gFBVV95cUxQOEcxSzBDX2xCWGFMWWUyNDlXZWpoSzJ0Z0l4ck5jWlhheFpZQnE5YXhEWFRkSFVjTmxLTlJhX2FfcTlGWHQ1MHk3a19LaFRPdFpvc0sxTHhKSG5ua3RqT3NuLThnTm1fY0tqVWhtVGVkTlg1LVNQbDZQYndjeW1pbXdEOFliNDIzemxZeXYwNUR3djBnMlV6OEZfZkZ1bDdkank2T3R1dXg5c3RLaUM0Umh6bGN2RWp5am9SRG9WMWtxRTJOM1JjSVktNi1qSEQwb3pEZ1ZjQ1Bra0s2T3c",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
   },
   {
     "outletId": "google-news",
@@ -1999,6 +2160,29 @@
       }
     ],
     "fetchedAt": "2026-12-22T14:30:34.207Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "BW Hotelier",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2hGNVRITXc4NjFCZko2akx1Zl95WVNDWnNDa3JSY1QzaFd4MW5Nalk3MHprM1lVeHJjUFR3UXlZY1Y4TnVNQzlBNkJSdEpqbmdnQTlTcjhxTjlCMGRnZFU1TEk3ZlFveVhMMzdSNGdZRmxfcm1QbTBnSjFwUkI0a2RScDZxN2RIcmotMU9jb2pYM0VENW1TWDZoSVlOU1BZd0FuTXJ4aTNpRFZMRG9ET21Pbw?oc=5",
+    "urlSlug": null,
+    "title": "Radisson Blu Hotel & Suites GRT Chennai earns LEED Platinum certification",
+    "summary": "",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiswFBVV95cUxOV2hGNVRITXc4NjFCZko2akx1Zl95WVNDWnNDa3JSY1QzaFd4MW5Nalk3MHprM1lVeHJjUFR3UXlZY1Y4TnVNQzlBNkJSdEpqbmdnQTlTcjhxTjlCMGRnZFU1TEk3ZlFveVhMMzdSNGdZRmxfcm1QbTBnSjFwUkI0a2RScDZxN2RIcmotMU9jb2pYM0VENW1TWDZoSVlOU1BZd0FuTXJ4aTNpRFZMRG9ET21Pbw",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-23T14:14:05.325Z"
   },
   {
     "outletId": "google-news",
@@ -9138,189 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Bdaily",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWhZZ3Y3dTNNTUlMQ21KWGhNNi1CeEZUTnNOUkFpZ2doYzRIcnM2VWM3WGh4SDRVS20tTFZDWUUzdEJSdmh4UDROV0J3OWZOZDJOSXIyS1pKcGFHUWhjVWx3Nzd3QXZITGVOOGh5NWc1MjBPT2NuaFFtSmtKc0RGdEt0YjNEYTZkYWl1LTc1bmR4SVpLTEh3?oc=5",
-    "urlSlug": null,
-    "title": "Construction group celebrates double B Corp success",
-    "summary": "",
-    "publishedAt": "2026-11-09T15:02:52.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxQcWhZZ3Y3dTNNTUlMQ21KWGhNNi1CeEZUTnNOUkFpZ2doYzRIcnM2VWM3WGh4SDRVS20tTFZDWUUzdEJSdmh4UDROV0J3OWZOZDJOSXIyS1pKcGFHUWhjVWx3Nzd3QXZITGVOOGh5NWc1MjBPT2NuaFFtSmtKc0RGdEt0YjNEYTZkYWl1LTc1bmR4SVpLTEh3",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Fishing News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW5OSkthcHZ6ZGVuZlhXNkFZc2M4ZHNyNGdlbUdEZ0NJd2FmZGJiU3pLRm40UW5XNHhwUTB2Y0IzcDdkdG9JdjdIeUQ5SmF3NUlueWZHTUJ6VlVvaTY4ZnpwUm03dnR6T0ZjSUtEekxZUmZhVEJoR09MR0o0UWRQZzY1bDhNMEctQkNIby1jRmhzbGV5ZWFfZ2laajNCUE1mcDFLTA?oc=5",
-    "urlSlug": null,
-    "title": "Cornish sardines and Shetland shellfish take top honours at MSC Awards",
-    "summary": "",
-    "publishedAt": "2026-11-09T15:02:02.000Z",
-    "categories": [],
-    "guid": "CBMipAFBVV95cUxNcW5OSkthcHZ6ZGVuZlhXNkFZc2M4ZHNyNGdlbUdEZ0NJd2FmZGJiU3pLRm40UW5XNHhwUTB2Y0IzcDdkdG9JdjdIeUQ5SmF3NUlueWZHTUJ6VlVvaTY4ZnpwUm03dnR6T0ZjSUtEekxZUmZhVEJoR09MR0o0UWRQZzY1bDhNMEctQkNIby1jRmhzbGV5ZWFfZ2laajNCUE1mcDFLTA",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Times",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcDF0Unp6SE5ibzFVU01QZ0dOMGh5ZGNOVlUwYUx3di1TQzk3N19OYmk2TVI2S0JmX3JMeVcwN1VjRDdDVVJxZjJwdGg3MUhlTGIwb1NjSW1KQkI5R2R3QmVLd1lUWm5RamhZdDUzazcwa2daSl9QVG4zbFRwVjVEcWVzTkVDYjQ?oc=5",
-    "urlSlug": null,
-    "title": "British salmon stripped of Soil Association organic status",
-    "summary": "",
-    "publishedAt": "2026-11-09T14:14:35.000Z",
-    "categories": [],
-    "guid": "CBMihwFBVV95cUxQcDF0Unp6SE5ibzFVU01QZ0dOMGh5ZGNOVlUwYUx3di1TQzk3N19OYmk2TVI2S0JmX3JMeVcwN1VjRDdDVVJxZjJwdGg3MUhlTGIwb1NjSW1KQkI5R2R3QmVLd1lUWm5RamhZdDUzazcwa2daSl9QVG4zbFRwVjVEcWVzTkVDYjQ",
-    "searchedLabel": "soil-association-organic",
-    "matches": [
-      {
-        "labelId": "soil-association-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Soil Association Organic"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "IndexBox",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjdTbWlLZXpHdi1URWw4Znk5VDRTMjhsb1ZBNzNUeXkyaGxvNURxakduckh0YW8zSmpNbGdnUXNuLW10WUpmeS1rQkhTU25YenFNMVQtSnV5NWRfZ2t6OEtjZWNqZDdsT1JaM1kycklxZmlRZlNiZGFGSmg4TW1vS1Y4a00zWlY2NDF0dlJTVzZWNW5iYThjZnpxMlQ?oc=5",
-    "urlSlug": null,
-    "title": "USDA Organic Poultry and Egg Report — November 9, 2026 - News and Statistics",
-    "summary": "",
-    "publishedAt": "2026-11-09T13:40:27.000Z",
-    "categories": [],
-    "guid": "CBMinAFBVV95cUxQUjdTbWlLZXpHdi1URWw4Znk5VDRTMjhsb1ZBNzNUeXkyaGxvNURxakduckh0YW8zSmpNbGdnUXNuLW10WUpmeS1rQkhTU25YenFNMVQtSnV5NWRfZ2t6OEtjZWNqZDdsT1JaM1kycklxZmlRZlNiZGFGSmg4TW1vS1Y4a00zWlY2NDF0dlJTVzZWNW5iYThjZnpxMlQ",
-    "searchedLabel": "usda-organic",
-    "matches": [
-      {
-        "labelId": "usda-organic",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "USDA Organic"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "sustainablebrands",
-    "outletName": "Sustainable Brands",
-    "url": "https://sustainablebrands.com/read/after-the-offsets-building-healing-that-outlasts-its-champion",
-    "urlSlug": "after-the-offsets-building-healing-that-outlasts-its-champion",
-    "title": "After the Offsets: Building Healing That Outlasts Its Champion",
-    "summary": "Since September 27, 2026, companies selling to consumers in the European Union have been barred from claiming that a product has a neutral, reduced or positive climate impact on the strength of carbon offsets. The same rules bar sustainability labels that rest on neither a certification scheme nor a public authority. A brand can still claim the improvements it has built into a product, provided it can prove them. Interface, the carpet-tile company, got there more than two years early. On April 30, 2024, it retired its Carbon Neutral Floors program , a label that had rested on a familiar arrangement: cut emissions where possible, then buy offsets, from forest projects in places like Kenya and Cambodia, to cover the rest. From 2025, the company said, that money would go into cutting emissions directly and storing carbon in its own operations and supply chain, toward a goal of becoming carbon negative \"without offsets\" by 2040. Trellis put the offset budget at roughly $2 million a year. Ray Anderson, the founder who turned Interface toward eliminating its environmental harm in 1994, died in 2011. The decision to leave offsets behind came thirteen years after his death, from people who had inherited his commitment and chose to take it further. Most sustainability commitments fare worse when their champions leave. They tend to be attachments: an offset contract, a reduction target, a grant budget, a chapter in the annual report. Each makes a company somewhat less harmful, and the next person in charge can detach any of them with a memo. Healing asks more of a business. It means leaving soil, water, workers and towns healthier for the company's presence, and it holds only when the healing is part of how the company earns its money. Every change of owner or chief executive brings a renovation. Commitments come through it when they hold up the building. Four questions show whether yours do. Where the healing lives A commitment written into a report or a budget can be ended by whoever writes the next one. Write it into the product specification and the supplier contracts, and ending it means redesigning the product, which takes years and shows up on the shelf. Interface's exit from offsets moved its climate work from the first kind of document to the second. The business model has to work, too. The company's 1990s experiment with leasing carpet ran into trouble with the tax rules for leases, as Gregory Unruh recounted here in 2019 . Find the document a successor would have to rewrite to end each of your commitments, and make sure it is one that runs the operation. What pays for it Patagonia's giving comes from two sources, and they behave differently. By late 2025, Fast Company reported , Patagonia had given about $180 million to the Holdfast Collective, the nonprofit that holds its nonvoting stock, since changing its ownership in 2022. It also still gives $10 million to $15 million a year through 1% for the Planet. The 1% is a share of sales, so it arrives in a thin year as reliably as a fat one. The Holdfast money is a share of profit, as much as 98 percent of it after the company sets aside what the business needs to reinvest, and a bad year shrinks it as it would any dividend. Commitments paid from whatever is left at year's end compete with everything else for the remainder. Tie yours to units sold, or build them into the cost of goods as a per-unit premium to regenerative suppliers, and they are paid before that argument starts. Who can change it The Body Shop earned B Corp certification in 2019, while Natura owned it. In late 2023 Natura sold it to a private equity firm, and in February 2024 its UK business went into administration; B Lab opened a review of its certification soon after. A certificate describes a company as it stands on the day of the audit, and it has no say over who owns the company next. Map who has the authority to amend each commitment that matters, and raise the price of amending it. Benefit corporation status, where the law allows it, writes a purpose into the charter, and a required board vote with public disclosure slows any change to it. Patagonia went furthest and placed its voting shares in a purpose trust. Each step raises the cost of reversal and drags it into public view, which is often protection enough. Who can enforce it When Unilever bought Ben & Jerry's in 2000, the deal left an independent board in charge of the brand's social mission. On August 21, 2026, a federal judge in New York dismissed most of the lawsuit the independent directors had brought against the brand's owners. The board's powers, the court held, \" do not include the right to sue on behalf of Ben & Jerry's .\" By then Magnum, the Unilever spin-off that now owns the brand, had removed the three independent directors under new eligibility rules, which the former directors are still challenging, and three new independent directors have since joined the board. Through all of it, Ben & Jerry's has remained a certified B Corp . The board held responsibility for the mission without the power to defend it in court, and a promise nobody can take to court is closer to a preference. Put the commitments you care about into contracts with parties who can hold you to them: a multiyear supplier agreement, say, or the covenants of a sustainability-linked loan. Then publish results against a baseline, so that customers and employees can see when a promise slips. None of this makes a commitment permanent. A future owner of Interface could still decide that storing carbon in its products costs too much. Acting on that would mean redesigning products its customers already buy, and new owners rarely take a sledgehammer to a load-bearing wall. Build the healing into the structure, and it will still be standing after everyone who championed it, you included, has moved on.",
-    "publishedAt": "2026-11-09T13:00:00.000Z",
-    "categories": [],
-    "guid": "https://sustainablebrands.com/read/after-the-offsets-building-healing-that-outlasts-its-champion",
-    "sourceName": "Organizational Governance at Sustainable Brands",
-    "sourceUrl": "https://sustainablebrands.com/rss",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "summary",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "AvBrief.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81U3c0WmhsWlVtcDVkSWt0SUZwRmRTRl9KWXhLcXdkb3lyOWlsQllhbEZGY1V0N3NJdDk1bWx0R1M0VU9qTlFmSXgzWW8tRE1CSVhKcWhlVndXak1wb1kxT25CVkFOYnl4?oc=5",
-    "urlSlug": null,
-    "title": "Blue Angel Dropped Before Final Show",
-    "summary": "",
-    "publishedAt": "2026-11-09T05:45:08.000Z",
-    "categories": [],
-    "guid": "CBMiaEFVX3lxTE81U3c0WmhsWlVtcDVkSWt0SUZwRmRTRl9KWXhLcXdkb3lyOWlsQllhbEZGY1V0N3NJdDk1bWx0R1M0VU9qTlFmSXgzWW8tRE1CSVhKcWhlVndXak1wb1kxT25CVkFOYnl4",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "WV News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3hudHowa0xDRm5la2pTblp4SjdDcmJaeFRla2ZoNndvcGlJZ09fYTQ5UDNPR1lWUzI4ZmdGSXBxeHppTGpnaDV1Zkt2Z3N3S1d4Unp3aDFpOV9qTGxwc0kzWlAtbi10NjBjcVpwRnQ4TVN3OUVnT2c5dXlwLXRYcGJ2dGFCekhkQ3k0N0hHVXdDQQ?oc=5",
-    "urlSlug": null,
-    "title": "Blue Angel trophy",
-    "summary": "",
-    "publishedAt": "2026-11-08T18:00:00.000Z",
-    "categories": [],
-    "guid": "CBMikgFBVV95cUxOb3hudHowa0xDRm5la2pTblp4SjdDcmJaeFRla2ZoNndvcGlJZ09fYTQ5UDNPR1lWUzI4ZmdGSXBxeHppTGpnaDV1Zkt2Z3N3S1d4Unp3aDFpOV9qTGxwc0kzWlAtbi10NjBjcVpwRnQ4TVN3OUVnT2c5dXlwLXRYcGJ2dGFCekhkQ3k0N0hHVXdDQQ",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Pensacola News Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS24zOWs1WVh3c3JSSWZKQklRdmMwTU1LdHBkOTZJdmJvbDlwaHVVdjBqaVdaWDNfQWNjc1hHR2ozOEdjRVVzWDhvdlRpWTQ5V1ZXVkZQRkc4b25QY21pNUFtVzdzM1Z4SGlXR2VFN2g1eVdPNGMxVWgwUFJTaWdXclExNjZPUlZMM1QwZ2RraXNNcU91N1A1T3pvQTBhZkdEMmd4QUo0OHlSdVViTlRtbFdTV1lGY3Z3Z2lJTTJBVjRFUUpXeVRCXzhrcEt5M3lHRkJkSFdlRGdQLUhsMFE?oc=5",
-    "urlSlug": null,
-    "title": "Hear Blue Angel No. 4 explain what comes after Homecoming Air Show",
-    "summary": "",
-    "publishedAt": "2026-11-08T10:14:04.000Z",
-    "categories": [],
-    "guid": "CBMi3gFBVV95cUxOS24zOWs1WVh3c3JSSWZKQklRdmMwTU1LdHBkOTZJdmJvbDlwaHVVdjBqaVdaWDNfQWNjc1hHR2ozOEdjRVVzWDhvdlRpWTQ5V1ZXVkZQRkc4b25QY21pNUFtVzdzM1Z4SGlXR2VFN2g1eVdPNGMxVWgwUFJTaWdXclExNjZPUlZMM1QwZ2RraXNNcU91N1A1T3pvQTBhZkdEMmd4QUo0OHlSdVViTlRtbFdTV1lGY3Z3Z2lJTTJBVjRFUUpXeVRCXzhrcEt5M3lHRkJkSFdlRGdQLUhsMFE",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-09T16:45:56.917Z"
   }
 ]
