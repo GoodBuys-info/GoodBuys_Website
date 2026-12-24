@@ -1,6 +1,29 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "EIN News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbWJKU3pkN2ZkT0pjRG1GX2VuODYxelhrQnNTRGg3ODhmQlBOUm5pbkNqMThrQzhwX2hqal9iaFY4R1UzNEMxR3dSMllKMVgwOFFCVkhNYlJiTnZoYWFEYm92QmRPajFGWVgzZjlMRUJoQnl1QjlhLWxKal9uRzlfdU5jdjRZNzVFcE1HZkhpb0U0U2FkVzVQQUE3Z2NuVGdSX3BXZW9rblhqOTRyc2M1SjBpYlJVeXRRSG1JUGFxMW9neFAzYkE0Wg?oc=5",
+    "urlSlug": null,
+    "title": "Green Globe Gold Certification Awarded to Amsterdam Conference Centre Beurs van Berlage",
+    "summary": "",
+    "publishedAt": "2026-12-24T14:00:00.000Z",
+    "categories": [],
+    "guid": "CBMiyAFBVV95cUxNbWJKU3pkN2ZkT0pjRG1GX2VuODYxelhrQnNTRGg3ODhmQlBOUm5pbkNqMThrQzhwX2hqal9iaFY4R1UzNEMxR3dSMllKMVgwOFFCVkhNYlJiTnZoYWFEYm92QmRPajFGWVgzZjlMRUJoQnl1QjlhLWxKal9uRzlfdU5jdjRZNzVFcE1HZkhpb0U0U2FkVzVQQUE3Z2NuVGdSX3BXZW9rblhqOTRyc2M1SjBpYlJVeXRRSG1JUGFxMW9neFAzYkE0Wg",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-24T14:15:10.828Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Seafoodnews",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzFZc2x3T3BISzhkMFZyYVQ0NWhCMUt5RnFDenMxQmN3REQ5VkU2VlF6bkdrRUM0WDZ4YXMycXBCNjJpRjV3eVlBWjBpU1VmQ0JFLXp2MWoxRGZRUERqTi1IZHlrZU1BSnB2WmU0Z0NhZE5NTXJ5UTdVUm5QN3ZOcnNWeUVyOXJpLU05RWtHTWtZZjJKZzVUVEo4ODliN3BlWG5yRkt6cw?oc=5",
@@ -113,6 +136,29 @@
       }
     ],
     "fetchedAt": "2026-12-23T14:14:05.325Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Top Class Actions",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2JOZDB1QlYxeWF1VWozcmxydGdjNTJJSkpadFFSX1JiNklUdmpVSGxvOEVEdE01MEdEZWRfbDlRVi13S0F1S3FVMUlDSXFDT1Rqbzlka1JrUERUX3VwZkNSUWVPbmlGLXB6anBXZlVtOW53Zml6NV9GX1pSSUxCR0tKWXlmN2NSRExhVE5IbFhUVnQ2T1kxTG1ocTVvLUtPR29vWGduRHA5dmpLOTkyR2hPYVROb3V0V1NIeV8zS2NyamM?oc=5",
+    "urlSlug": null,
+    "title": "Tuna Class Actions Lodged Over Fishy ‘Dolphin Safe’ Labeling",
+    "summary": "",
+    "publishedAt": "2026-12-22T18:06:22.000Z",
+    "categories": [],
+    "guid": "CBMiwwFBVV95cUxOa2JOZDB1QlYxeWF1VWozcmxydGdjNTJJSkpadFFSX1JiNklUdmpVSGxvOEVEdE01MEdEZWRfbDlRVi13S0F1S3FVMUlDSXFDT1Rqbzlka1JrUERUX3VwZkNSUWVPbmlGLXB6anBXZlVtOW53Zml6NV9GX1pSSUxCR0tKWXlmN2NSRExhVE5IbFhUVnQ2T1kxTG1ocTVvLUtPR29vWGduRHA5dmpLOTkyR2hPYVROb3V0V1NIeV8zS2NyamM",
+    "searchedLabel": "dolphin-safe",
+    "matches": [
+      {
+        "labelId": "dolphin-safe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Dolphin Safe"
+      }
+    ],
+    "fetchedAt": "2026-12-24T14:15:10.828Z"
   },
   {
     "outletId": "google-news",
@@ -297,6 +343,29 @@
       }
     ],
     "fetchedAt": "2026-12-21T15:58:20.347Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Construction Review",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYlJmMnR2N3NqdVFlQnFFLXNYZzNVVy1QbXRlMjIwbTlmbHcxbzZzc2FrQ1hKRXVfNDg1TTVuLXc0WkFzTmo3RUItSXVqOE1VUWlTTEtrdEN2eG8zSFpsLVJvMzdXSlYtdXBiN1dsVjBTNFJ4bG5wRFV1ZkxsUmZOUWlWcUZuNzl0NUhjYzM0ZC01UnZIMzVoQjJQUVBSbFpGUFhUWmlCaUxwMEp3SkV0OHBsblhxVVJTVWhBTk1yaUpSak13YWNSdk9sYUI?oc=5",
+    "urlSlug": null,
+    "title": "Aramco Stadium LEED Platinum: $1bn World Cup Project Sets New Asian Green Construction Benchmark",
+    "summary": "",
+    "publishedAt": "2026-12-21T11:46:06.000Z",
+    "categories": [],
+    "guid": "CBMizAFBVV95cUxPYlJmMnR2N3NqdVFlQnFFLXNYZzNVVy1QbXRlMjIwbTlmbHcxbzZzc2FrQ1hKRXVfNDg1TTVuLXc0WkFzTmo3RUItSXVqOE1VUWlTTEtrdEN2eG8zSFpsLVJvMzdXSlYtdXBiN1dsVjBTNFJ4bG5wRFV1ZkxsUmZOUWlWcUZuNzl0NUhjYzM0ZC01UnZIMzVoQjJQUVBSbFpGUFhUWmlCaUxwMEp3SkV0OHBsblhxVVJTVWhBTk1yaUpSak13YWNSdk9sYUI",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-24T14:15:10.828Z"
   },
   {
     "outletId": "google-news",
@@ -898,6 +967,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "The Miami Laker",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3ZxQWRVYUtnRzhoUXBnVHduMk9vQnJvVnY5RVBHLS1ZX0E4dWNWYzJSUWVIN2dYQWp6SXM0ck9tUDViWG1rZmhDRmZURzhPNXNyZkhZRldrMG1TMHVabnVyVkJZdWhJOFlVZzNsbGc3V3RZMzFXRHRqSS1maUhCckR1RlBKZUhiR2lxNk9HY3BycEFlLU14TEpxTENmQQ?oc=5",
+    "urlSlug": null,
+    "title": "Government Center nominated for LEED honor",
+    "summary": "",
+    "publishedAt": "2026-12-17T08:00:00.000Z",
+    "categories": [],
+    "guid": "CBMingFBVV95cUxNM3ZxQWRVYUtnRzhoUXBnVHduMk9vQnJvVnY5RVBHLS1ZX0E4dWNWYzJSUWVIN2dYQWp6SXM0ck9tUDViWG1rZmhDRmZURzhPNXNyZkhZRldrMG1TMHVabnVyVkJZdWhJOFlVZzNsbGc3V3RZMzFXRHRqSS1maUhCckR1RlBKZUhiR2lxNk9HY3BycEFlLU14TEpxTENmQQ",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-24T14:15:10.828Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Bio Eco Actual",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdERvSUdGZXlFNDNPVW5senBndHhsQlNJSzZJaldmcXFGVDdGMjJuNzU4NTcteEJBM2ZGeVhqODN3ekttMUNjcjN6Z19rUkkzWWhNRVVlQ2Y0RTBiZm1oMDM3WGRKRTRYN2NraDNKaUJBbEJDOXg0S3dKQ1pSM3h4cg?oc=5",
@@ -1217,6 +1309,29 @@
       }
     ],
     "fetchedAt": "2026-12-15T02:27:49.153Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Golf Wire",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnNGRFpFWVFFd2lnQS00VWttVml3NG82b19hX0FkMGlrTVhRYUNXazJmWnJRVkdaY05xOHhJdU4yRkVQejBMZU5aSVByb0VOQXFRc0k1NFpld0hycHlydVllM21oTlJGaFBvWS1ndU9udVJrY1ExM2FNR0hXQWdWdGY2cklLZw?oc=5",
+    "urlSlug": null,
+    "title": "Audubon International Celebrates 2026 Milestones, Looks Ahead to 40th Anniversary in 2027",
+    "summary": "",
+    "publishedAt": "2026-12-14T18:50:57.000Z",
+    "categories": [],
+    "guid": "CBMihgFBVV95cUxPTnNGRFpFWVFFd2lnQS00VWttVml3NG82b19hX0FkMGlrTVhRYUNXazJmWnJRVkdaY05xOHhJdU4yRkVQejBMZU5aSVByb0VOQXFRc0k1NFpld0hycHlydVllM21oTlJGaFBvWS1ndU9udVJrY1ExM2FNR0hXQWdWdGY2cklLZw",
+    "searchedLabel": "audubon-international",
+    "matches": [
+      {
+        "labelId": "audubon-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Audubon International"
+      }
+    ],
+    "fetchedAt": "2026-12-24T14:15:10.828Z"
   },
   {
     "outletId": "google-news",
@@ -1861,6 +1976,29 @@
       }
     ],
     "fetchedAt": "2026-12-10T23:20:24.917Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Destin Log",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV3J6Y1oyeVIwd0JlMVc0V0lNdTBnYUpLY3lNUFpkSHNORnJBZkxaM0p2SDdyVXMwenNHYTJCc3FlYmVWWmlFVUtSNGFBYlBSMmNKMUZxU09qY0M2UTZrV3Y3b2lPMlRQTDVGVTAtaktZRHoxemp0TktvNmphb1drU25XX1N5bGhCUEk0QnVJc0NCQ3QwZGFUbnUwSmRGdFJfaTVNWkNYTmVkVW1TdUg3ZE5TTXZRTk1nZEs1a0N3ckZCTU5hdXZyRVc4T01TcGF3eEE?oc=5",
+    "urlSlug": null,
+    "title": "Mövenpick Hotel Jumeirah Beach Awarded Green Globe Certification for 13th Year",
+    "summary": "",
+    "publishedAt": "2026-12-10T17:45:12.000Z",
+    "categories": [],
+    "guid": "CBMi0gFBVV95cUxQV3J6Y1oyeVIwd0JlMVc0V0lNdTBnYUpLY3lNUFpkSHNORnJBZkxaM0p2SDdyVXMwenNHYTJCc3FlYmVWWmlFVUtSNGFBYlBSMmNKMUZxU09qY0M2UTZrV3Y3b2lPMlRQTDVGVTAtaktZRHoxemp0TktvNmphb1drU25XX1N5bGhCUEk0QnVJc0NCQ3QwZGFUbnUwSmRGdFJfaTVNWkNYTmVkVW1TdUg3ZE5TTXZRTk1nZEs1a0N3ckZCTU5hdXZyRVc4T01TcGF3eEE",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-24T14:15:10.828Z"
   },
   {
     "outletId": "google-news",
@@ -9181,144 +9319,6 @@
         "tier": "text-canonical",
         "where": "title",
         "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Aero-News Network",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdElJWWVhWFFwMkRPb0xPbmMxZ1lwZ1p3WnE2czBiRXVlVHJaZGxVSW9ER1huVTBMRGV4ZGxkeGIwNUZ5SlBlRlhQQzJ1Ui1PQlhubEdSdEdNZUxQR0gzMk10c04wMEFaNTZSWl8yaXhqbndyZ0RhUGl3a2w0T3EwMm5YUGRNVDN2X2F6b2pkazhoUlUwUFFr?oc=5",
-    "urlSlug": null,
-    "title": "Airborne 11.09.26: Blue Angel Busted, Bolen Retires, Starship Flight 15",
-    "summary": "",
-    "publishedAt": "2026-11-09T23:56:51.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxNdElJWWVhWFFwMkRPb0xPbmMxZ1lwZ1p3WnE2czBiRXVlVHJaZGxVSW9ER1huVTBMRGV4ZGxkeGIwNUZ5SlBlRlhQQzJ1Ui1PQlhubEdSdEdNZUxQR0gzMk10c04wMEFaNTZSWl8yaXhqbndyZ0RhUGl3a2w0T3EwMm5YUGRNVDN2X2F6b2pkazhoUlUwUFFr",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Comunicaffe International",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMzBEWWlNZVlEcmY0N1hjbkFZU3lZRUtpaDRSSldKU2Q0RlZNX0VPdjJic3U0TjZQNWRHQndHT2dIQjdqV2dsSGc2bFgzeHpYZVZWY2hnT2RDNERzVERTV3Atd2oyZVVEaTJFYnlhZVBHSERaT0lyX0ZYeTRkdmVBYV92MXNBZ0t0UE9NN3l0Y2tmTFQwNWZFLUNpLXdkX0RNX2FraVQwWUx4c1ViYThsR0xORUtiX2ItY0JkeEt2dzZUZ2Q0VlRVSmFHcExlTmM?oc=5",
-    "urlSlug": null,
-    "title": "Time names Rainforest Alliance CEO Santiago Gowland among the World’s 100 Most Influential Climate Leaders",
-    "summary": "",
-    "publishedAt": "2026-11-09T23:05:11.000Z",
-    "categories": [],
-    "guid": "CBMizwFBVV95cUxPMzBEWWlNZVlEcmY0N1hjbkFZU3lZRUtpaDRSSldKU2Q0RlZNX0VPdjJic3U0TjZQNWRHQndHT2dIQjdqV2dsSGc2bFgzeHpYZVZWY2hnT2RDNERzVERTV3Atd2oyZVVEaTJFYnlhZVBHSERaT0lyX0ZYeTRkdmVBYV92MXNBZ0t0UE9NN3l0Y2tmTFQwNWZFLUNpLXdkX0RNX2FraVQwWUx4c1ViYThsR0xORUtiX2ItY0JkeEt2dzZUZ2Q0VlRVSmFHcExlTmM",
-    "searchedLabel": "rainforest-alliance",
-    "matches": [
-      {
-        "labelId": "rainforest-alliance",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Rainforest Alliance"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Outdoor Sportswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVpYWjlxc2FOTXc4Z1FuQUZSVjdkUElLa3VnZmJJYXQybFhueWVIYlNrS1h3S2p6RXpsTG0wVGV1UjlxYlBPMkNSRnBfVXpGLXl4SnNnN0FhMWdNUEtnYWdUdmNMSmlhbmJBOEZiTld1UjRqNHBuYU5kalRid3ZOQ2tWSmlYQVFsMUJNTlhabDFjZw?oc=5",
-    "urlSlug": null,
-    "title": "Recertified: Obōz and all of us are better with B Corp",
-    "summary": "",
-    "publishedAt": "2026-11-09T20:18:46.000Z",
-    "categories": [],
-    "guid": "CBMikgFBVV95cUxPNVpYWjlxc2FOTXc4Z1FuQUZSVjdkUElLa3VnZmJJYXQybFhueWVIYlNrS1h3S2p6RXpsTG0wVGV1UjlxYlBPMkNSRnBfVXpGLXl4SnNnN0FhMWdNUEtnYWdUdmNMSmlhbmJBOEZiTld1UjRqNHBuYU5kalRid3ZOQ2tWSmlYQVFsMUJNTlhabDFjZw",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Medianet News Hub",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQM0dQdUdtTjVFWnRjVnA3U2JxYnVLMXR5WUtCTWdnclFMRVVFSnhETjVYRkxKWExIelRSdjliZU1MVng2bHhDdXNzVU9CaXF2Ynh6aDZJRkJRWWwyWmUzbU9uZU1lX0JsclNPNkEta0NZQkhmQWRHRWRnSVo3bEhMcndiWnY5YzIzRmRpQm8tTUk3ZVZCLUxlM2lRT29tM1U5M2NiWWdXc05nek9EVVNCemRPOGtXNW82VVpXMWlPbERFcmcwWm1RTUk0SWFTaEhuRkZOUk1Renp4Q0xBMTFidWpXczhvNHd4cnBydG1nOEl0em5idnpKTVAtTWZqM2M?oc=5",
-    "urlSlug": null,
-    "title": "Reflections Holidays lifts revenue to $97.3M and becomes first holiday park group in Australia to gain B Corp certification – News Hub",
-    "summary": "",
-    "publishedAt": "2026-11-09T19:01:13.000Z",
-    "categories": [],
-    "guid": "CBMi_wFBVV95cUxQM0dQdUdtTjVFWnRjVnA3U2JxYnVLMXR5WUtCTWdnclFMRVVFSnhETjVYRkxKWExIelRSdjliZU1MVng2bHhDdXNzVU9CaXF2Ynh6aDZJRkJRWWwyWmUzbU9uZU1lX0JsclNPNkEta0NZQkhmQWRHRWRnSVo3bEhMcndiWnY5YzIzRmRpQm8tTUk3ZVZCLUxlM2lRT29tM1U5M2NiWWdXc05nek9EVVNCemRPOGtXNW82VVpXMWlPbERFcmcwWm1RTUk0SWFTaEhuRkZOUk1Renp4Q0xBMTFidWpXczhvNHd4cnBydG1nOEl0em5idnpKTVAtTWZqM2M",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "PR Newswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWlA2bXV1dnhHNHRKdE1XUlEtX3UtZkcxQjU2c3VkdG5tVkpBNnlDelhGTjIzZlN6NFpTaWstTXVOS0RuQkZZVmtZVmMtQTlJZmpKNkNtRzNEY2gtazU2YVFWSWM4N1duelJkbjZtbWNMREY3ZHRsUFFNMlNGRV9FWFp1c2JPMEREUEpwd2JTU211emRZMXBJZW1KOFVjcVVNQk9xOXp6NW0xbXpLWTNleGN0Q2JqM05uWWlBOXZnVTUtcURLR0ZrTTJnanpPeUVla2ppbEJQWEcwNDlELTE3aA?oc=5",
-    "urlSlug": null,
-    "title": "Tarkett earns Cradle to Cradle Certified® Silver Version 5.0 for ethos® carpet tile portfolio",
-    "summary": "",
-    "publishedAt": "2026-11-09T18:23:00.000Z",
-    "categories": [],
-    "guid": "CBMi4AFBVV95cUxPWlA2bXV1dnhHNHRKdE1XUlEtX3UtZkcxQjU2c3VkdG5tVkpBNnlDelhGTjIzZlN6NFpTaWstTXVOS0RuQkZZVmtZVmMtQTlJZmpKNkNtRzNEY2gtazU2YVFWSWM4N1duelJkbjZtbWNMREY3ZHRsUFFNMlNGRV9FWFp1c2JPMEREUEpwd2JTU211emRZMXBJZW1KOFVjcVVNQk9xOXp6NW0xbXpLWTNleGN0Q2JqM05uWWlBOXZnVTUtcURLR0ZrTTJnanpPeUVla2ppbEJQWEcwNDlELTE3aA",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Inventory",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck1Wdm40clZjcUQ5a21sUThIMGIwV3RST3RRVW1oQzY4OXhCREZLVl9XLUFNZl90YXhPejc1bVdlbTBkNmpsa3htek9saTRUY0x0NUprTTJPcW5sQm1sR0RmckxqbG8zN1ItbndFejhDQ3M3a000NDgxY253VzFYb0ZNYkwxeTB0dk55UG13R1VVVzdKaXNEQXI5aFMxdVVGLW1WdEhQX3lxVUZ4TEpJRmpJT1U?oc=5",
-    "urlSlug": null,
-    "title": "OEKO-TEX Certified Babelio Crib Mattress $30 Off on Amazon",
-    "summary": "",
-    "publishedAt": "2026-11-09T18:03:16.000Z",
-    "categories": [],
-    "guid": "CBMitAFBVV95cUxQck1Wdm40clZjcUQ5a21sUThIMGIwV3RST3RRVW1oQzY4OXhCREZLVl9XLUFNZl90YXhPejc1bVdlbTBkNmpsa3htek9saTRUY0x0NUprTTJPcW5sQm1sR0RmckxqbG8zN1ItbndFejhDQ3M3a000NDgxY253VzFYb0ZNYkwxeTB0dk55UG13R1VVVzdKaXNEQXI5aFMxdVVGLW1WdEhQX3lxVUZ4TEpJRmpJT1U",
-    "searchedLabel": "oeko-tex",
-    "matches": [
-      {
-        "labelId": "oeko-tex",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Oeko-Tex"
       }
     ],
     "fetchedAt": "2026-11-10T15:09:16.587Z"
