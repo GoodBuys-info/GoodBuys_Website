@@ -1,6 +1,52 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "la Repubblica",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjBabHVjTW13YklJeFBsc3pnZFR6TE9hSC1WT1AyczhNZ3ZZRDlVWUk3ZVBNYmtiWDAtbV9CanJwaTJDX21uMEpZNEhhWkl1ZVJ4dC1wMkUtWGpQSkhnemlidXBnNUYyajdWbXB5NVBhVXgxeEctbmFSRzhGZkhRc01FV1pVY3p4MlktTGNWTVQxUjlCN1g3NTg2eF9kbVJDTWs5ajlZLWJ2V2JyWXBiWkMtUTFwcS1KTE13X3VSVjRiZmFiUTZ6Y19IRVk?oc=5",
+    "urlSlug": null,
+    "title": "Organic farming and biodiversity: Aboca regains B Corp certification",
+    "summary": "",
+    "publishedAt": "2026-12-25T06:00:00.000Z",
+    "categories": [],
+    "guid": "CBMizAFBVV95cUxPVjBabHVjTW13YklJeFBsc3pnZFR6TE9hSC1WT1AyczhNZ3ZZRDlVWUk3ZVBNYmtiWDAtbV9CanJwaTJDX21uMEpZNEhhWkl1ZVJ4dC1wMkUtWGpQSkhnemlidXBnNUYyajdWbXB5NVBhVXgxeEctbmFSRzhGZkhRc01FV1pVY3p4MlktTGNWTVQxUjlCN1g3NTg2eF9kbVJDTWs5ajlZLWJ2V2JyWXBiWkMtUTFwcS1KTE13X3VSVjRiZmFiUTZ6Y19IRVk",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp Certification"
+      }
+    ],
+    "fetchedAt": "2026-12-25T14:12:30.758Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Columbus Dispatch",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWW9OTktWME0xLTV5QXhpSENVVTc2RXZISXhtQ1ZfbGZFUV9ZWUJNS2dlVG1RTGdzZ1RaSTVBVU9zWktSdzB0RGF0TUNjUklTa3VUQUVJY1ZyRmpyOHpsc2FRbG1Dc1lNUFBST09mYXZyaVRpWnZwQ2VNeUZkXzFWRENlOHJKQjZsTzI5NDdZVmJjaDdtU2psS1dCNE53SjAyaTUwYWxWM0dPb2dlWVlwOTNGNlB4RjhSUXRGVjZCODRlajJVZHlxZzBjYnlmeGliUUlsaHRYVQ?oc=5",
+    "urlSlug": null,
+    "title": "Green Globe Gold Certification Awarded to Amsterdam Conference Centre Beurs van Berlage",
+    "summary": "",
+    "publishedAt": "2026-12-24T14:43:06.000Z",
+    "categories": [],
+    "guid": "CBMi1wFBVV95cUxQWW9OTktWME0xLTV5QXhpSENVVTc2RXZISXhtQ1ZfbGZFUV9ZWUJNS2dlVG1RTGdzZ1RaSTVBVU9zWktSdzB0RGF0TUNjUklTa3VUQUVJY1ZyRmpyOHpsc2FRbG1Dc1lNUFBST09mYXZyaVRpWnZwQ2VNeUZkXzFWRENlOHJKQjZsTzI5NDdZVmJjaDdtU2psS1dCNE53SjAyaTUwYWxWM0dPb2dlWVlwOTNGNlB4RjhSUXRGVjZCODRlajJVZHlxZzBjYnlmeGliUUlsaHRYVQ",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-25T14:12:30.758Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "EIN News",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbWJKU3pkN2ZkT0pjRG1GX2VuODYxelhrQnNTRGg3ODhmQlBOUm5pbkNqMThrQzhwX2hqal9iaFY4R1UzNEMxR3dSMllKMVgwOFFCVkhNYlJiTnZoYWFEYm92QmRPajFGWVgzZjlMRUJoQnl1QjlhLWxKal9uRzlfdU5jdjRZNzVFcE1HZkhpb0U0U2FkVzVQQUE3Z2NuVGdSX3BXZW9rblhqOTRyc2M1SjBpYlJVeXRRSG1JUGFxMW9neFAzYkE0Wg?oc=5",
@@ -159,6 +205,29 @@
       }
     ],
     "fetchedAt": "2026-12-24T14:15:10.828Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Cecil Daily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR1hiQ2VmaVcwV05nZHN5NE5CTFZBQXFnMkEzVDRlRWN6N2xOYXR4aGxEVGZfS2Y3UG9ZR1NJTFdXOTljX1dtNDc4VkdmbXlBQ0dPRE5YWEJiTnNQTm9vRm51NTBFQ1IzejFwTVZYTzJVeV9kOV9iU0QzdXV3aWFpdXl0b3ZxcmJBREZlMS13OVNuSkFRYmlGT1pDZFR4TGwtSzlfX29SM1dxZDFwWTVZR2h5NTFia015Y3dFVndEMmc1VjdnSDNJa1g4bDZjYjl0M1pJTA?oc=5",
+    "urlSlug": null,
+    "title": "Delaware Energy House gets LEED certification",
+    "summary": "",
+    "publishedAt": "2026-12-22T17:11:55.000Z",
+    "categories": [],
+    "guid": "CBMi1AFBVV95cUxPR1hiQ2VmaVcwV05nZHN5NE5CTFZBQXFnMkEzVDRlRWN6N2xOYXR4aGxEVGZfS2Y3UG9ZR1NJTFdXOTljX1dtNDc4VkdmbXlBQ0dPRE5YWEJiTnNQTm9vRm51NTBFQ1IzejFwTVZYTzJVeV9kOV9iU0QzdXV3aWFpdXl0b3ZxcmJBREZlMS13OVNuSkFRYmlGT1pDZFR4TGwtSzlfX29SM1dxZDFwWTVZR2h5NTFia015Y3dFVndEMmc1VjdnSDNJa1g4bDZjYjl0M1pJTA",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-25T14:12:30.758Z"
   },
   {
     "outletId": "google-news",
@@ -875,6 +944,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "The Courier-Journal",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeC1wbExjbG5mQVozX2tLVlhIazNvZFBKNWRBaHhvb1YzbEs4V3FHNjdaZDV6c19Gd1FBR0xvdEJ2WjViS1FZNEJKclJPSXVRVDdlbnltTlgyVkplMEY2U3EwVm5zTEdwb1pwRXNIeEw2UWZxZklpdUFuRzZfUEJPcklBNXRESXRBbXo0bjhRWjY2SWJpSldkOGdrRDMzb0kwU2p3ZXFGcmE5R0d1NUxBYjdnUEpwQUw2c3l3eTNuVTlRWEllRmd0VUxtMmlpaHpoUy1Yb2x6aC04VjFkTy1raTQ1Z0UtR1k?oc=5",
+    "urlSlug": null,
+    "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T14:53:51.000Z",
+    "categories": [],
+    "guid": "CBMi5wFBVV95cUxPeC1wbExjbG5mQVozX2tLVlhIazNvZFBKNWRBaHhvb1YzbEs4V3FHNjdaZDV6c19Gd1FBR0xvdEJ2WjViS1FZNEJKclJPSXVRVDdlbnltTlgyVkplMEY2U3EwVm5zTEdwb1pwRXNIeEw2UWZxZklpdUFuRzZfUEJPcklBNXRESXRBbXo0bjhRWjY2SWJpSldkOGdrRDMzb0kwU2p3ZXFGcmE5R0d1NUxBYjdnUEpwQUw2c3l3eTNuVTlRWEllRmd0VUxtMmlpaHpoUy1Yb2x6aC04VjFkTy1raTQ1Z0UtR1k",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-25T14:12:30.758Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Milwaukee Journal Sentinel",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3QxdWxBQ09oYU5qeV9KbDhQNHFFaUoteXlGd09TOHNRVHo5MWl6ZElCZnM1Q2hFV1NiZWxEMmcxb0dQZFhRVHZCYlRNX3c3cFBKbFc0N0hMTXh5VnFXc25fUDJST2dnVTNpbklwcFViMG85U2xTazhUSGt3NEV2NUMxcG0yN1pIcnJsSTljeFZxTFo5STNVdU9lckJaOEZzdnEtNlNhQnkzU0pzdVF6SEItNVpRUkYzWWVjcWFBMGp3dUhrUnBwZ3dGc2piV05WZEpNcGR2bnhOSEowb2c?oc=5",
@@ -1102,6 +1194,29 @@
       }
     ],
     "fetchedAt": "2026-12-16T17:30:01.332Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Formula 1",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1VtZEN1R3hGNmZfSnRCZGhmdEh1Q3E5aVFRSHh5bklmRU5qV0RSOWhFSUxCSlRzaHczM3V1NVZHRGhqV19QSnRIcGFIRG9SeVFCS0lTSzVteHQ1VkVRUjY4Mjdid2Z4TEdlZmRoYnJsME1SdU1hUlpFY0VGNThOLTQ3TVBhZ2s1RGYybDVWckdhSHI2MkdyV1ZOYUZNblNDWkdHeXAtLUhwd3RGV3BtOHp5LXMzSkVINkRoZXNBcWt0ZldpUGRYYUwyQkZTdXdrd1I3RGNQRVF4UQ?oc=5",
+    "urlSlug": null,
+    "title": "Formula 1 becomes first motorsport competition to use Pirelli FSC-certified tyres",
+    "summary": "",
+    "publishedAt": "2026-12-16T14:34:25.000Z",
+    "categories": [],
+    "guid": "CBMi2gFBVV95cUxQR1VtZEN1R3hGNmZfSnRCZGhmdEh1Q3E5aVFRSHh5bklmRU5qV0RSOWhFSUxCSlRzaHczM3V1NVZHRGhqV19QSnRIcGFIRG9SeVFCS0lTSzVteHQ1VkVRUjY4Mjdid2Z4TEdlZmRoYnJsME1SdU1hUlpFY0VGNThOLTQ3TVBhZ2s1RGYybDVWckdhSHI2MkdyV1ZOYUZNblNDWkdHeXAtLUhwd3RGV3BtOHp5LXMzSkVINkRoZXNBcWt0ZldpUGRYYUwyQkZTdXdrd1I3RGNQRVF4UQ",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-25T14:12:30.758Z"
   },
   {
     "outletId": "google-news",
@@ -1746,6 +1861,29 @@
       }
     ],
     "fetchedAt": "2026-12-11T23:50:53.646Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Week",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVTFWVS14RUtqcTFESGRicGRsQzVTd0wzT1N4bkRrSWhLdFRSdlF4UFF2TXVRWVZZTEZRV3JpbXRlLUxlZ2ZLeGFEaW01cHdCcGdMQTR1NWpHOW56TTRmY3d1ajFhSUs4eHVZa3hKNUZKa295TGdSWE9ONGg5TURKZjVaQzRPcHd3Rm9XRkkxOFVJQUdnU3VCaGdZblU5VnZYQ1V5WEpucXltSzJ1cTZpZ3hCWVhIbzBRNzhtWGRMYUNfXzNaNlHSAcsBQVVfeXFMTzd0M1pJWkdmWHduZndKdFF2VkdSWkVpbXV2VGMwT1I3cl94VUNSX0ZpRHNlM1pOMWszZW5NcFZielluamQ5bmxtUmJnczdCdkdCRGt6YVluNFN4SEpPVngxWDhoWUY4Sm9SQ1BlVnFMeVVkVHl6QTdJTmdtU0ptYUw3OVIxUTlOc0tpbWt5WW5QRVdqX0tWMURaYTNtNzNmWWhaNERlLWlnYVJLaWpPZXFjZUc2MlNDaU4wZ1lSMUtCX1ItTDRIOG5NRk0?oc=5",
+    "urlSlug": null,
+    "title": "Odisha Three-day 'Marathon Fest' kicks off at Puri's Blue Flag Beach",
+    "summary": "",
+    "publishedAt": "2026-12-11T15:00:11.000Z",
+    "categories": [],
+    "guid": "CBMixgFBVV95cUxOVTFWVS14RUtqcTFESGRicGRsQzVTd0wzT1N4bkRrSWhLdFRSdlF4UFF2TXVRWVZZTEZRV3JpbXRlLUxlZ2ZLeGFEaW01cHdCcGdMQTR1NWpHOW56TTRmY3d1ajFhSUs4eHVZa3hKNUZKa295TGdSWE9ONGg5TURKZjVaQzRPcHd3Rm9XRkkxOFVJQUdnU3VCaGdZblU5VnZYQ1V5WEpucXltSzJ1cTZpZ3hCWVhIbzBRNzhtWGRMYUNfXzNaNlHSAcsBQVVfeXFMTzd0M1pJWkdmWHduZndKdFF2VkdSWkVpbXV2VGMwT1I3cl94VUNSX0ZpRHNlM1pOMWszZW5NcFZielluamQ5bmxtUmJnczdCdkdCRGt6YVluNFN4SEpPVngxWDhoWUY4Sm9SQ1BlVnFMeVVkVHl6QTdJTmdtU0ptYUw3OVIxUTlOc0tpbWt5WW5QRVdqX0tWMURaYTNtNzNmWWhaNERlLWlnYVJLaWpPZXFjZUc2MlNDaU4wZ1lSMUtCX1ItTDRIOG5NRk0",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-25T14:12:30.758Z"
   },
   {
     "outletId": "google-news",
@@ -9184,143 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Manila Times",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcGhsclFoaFhzRDhzMVRvNXdISVhPVHVwMDRTX0U1ZFJSNldINW5MeHlTMENFaUlFQ2JhZVFtUmxqREhNbHY0VDYzR3BRVUpzeWNTV1RMaVVNanlPSTllaGZpY0ZlRGhVbVc2c1RRQy1VeTFxclctNHJIWXJFdldPWUFseUNwQXdWZzRxa2dfTmZOVENZYzhkaGl1SDRRTWNPTjdzSEx1UWxySU1DWjRjNkRKSlBCSjl6VjFoUVFYRF9SQzd3Q3VjYmctSmtpUWVXRG5XT3ptMWxsVlpHc3I1blFubnN4OHPSAecBQVVfeXFMTnBobHJRaGhYc0Q4czFUbzV3SElYT1R1cDA0U19FNWRSUjZXSDVuTHh5UzBDRWlJRUNiYWVRbVJsakRITWx2NFQ2M0dwUVVKc3ljU1dUTGlVTWp5T0k5ZWhmaWNGZURoVW1XNnNUUUMtVXkxcXJXLTRySFlyRXZXT1lBbHlDcEF3Vmc0cWtnX05mTlRDWWM4ZGhpdUg0UU1jT043c0hMdVFscklNQ1o0YzZESkpQQko5elYxaFFRWERfUkM3d0N1Y2JnLUpraVFlV0RuV096bTFsbFZaR3NyNW5Rbm5zeDhz?oc=5",
-    "urlSlug": null,
-    "title": "Porsche Design Tower Bangkok Achieves LEED® Gold Precertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T03:44:12.000Z",
-    "categories": [],
-    "guid": "CBMi5wFBVV95cUxOcGhsclFoaFhzRDhzMVRvNXdISVhPVHVwMDRTX0U1ZFJSNldINW5MeHlTMENFaUlFQ2JhZVFtUmxqREhNbHY0VDYzR3BRVUpzeWNTV1RMaVVNanlPSTllaGZpY0ZlRGhVbVc2c1RRQy1VeTFxclctNHJIWXJFdldPWUFseUNwQXdWZzRxa2dfTmZOVENZYzhkaGl1SDRRTWNPTjdzSEx1UWxySU1DWjRjNkRKSlBCSjl6VjFoUVFYRF9SQzd3Q3VjYmctSmtpUWVXRG5XT3ptMWxsVlpHc3I1blFubnN4OHPSAecBQVVfeXFMTnBobHJRaGhYc0Q4czFUbzV3SElYT1R1cDA0U19FNWRSUjZXSDVuTHh5UzBDRWlJRUNiYWVRbVJsakRITWx2NFQ2M0dwUVVKc3ljU1dUTGlVTWp5T0k5ZWhmaWNGZURoVW1XNnNUUUMtVXkxcXJXLTRySFlyRXZXT1lBbHlDcEF3Vmc0cWtnX05mTlRDWWM4ZGhpdUg0UU1jT043c0hMdVFscklNQ1o0YzZESkpQQko5elYxaFFRWERfUkM3d0N1Y2JnLUpraVFlV0RuV096bTFsbFZaR3NyNW5Rbm5zeDhz",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "SME & Entrepreneurship Magazine",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFVJWmRaT3lEbElBWld1VUFWQ3ZQOEluQlc0YlUtT21WdGN3Y1JjQmV3aTcwLWxMd0luYkpGMFk3TnF2cjBhNktaNmhrcFg4eFlCUmJqR0M3MlkwMHdJeUVLUDRscWJHVDlkSXJSUWl4QVJEQy1wZGQ3eHl1Y3VNMzE0eUxvVkx0RXc?oc=5",
-    "urlSlug": null,
-    "title": "Porsche Design Tower Bangkok Achieves LEED® Gold Precertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T03:40:00.000Z",
-    "categories": [],
-    "guid": "CBMiigFBVV95cUxPNFVJWmRaT3lEbElBWld1VUFWQ3ZQOEluQlc0YlUtT21WdGN3Y1JjQmV3aTcwLWxMd0luYkpGMFk3TnF2cjBhNktaNmhrcFg4eFlCUmJqR0M3MlkwMHdJeUVLUDRscWJHVDlkSXJSUWl4QVJEQy1wZGQ3eHl1Y3VNMzE0eUxvVkx0RXc",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-14T13:45:33.144Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "vietnamnews.vn",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXNCaWlvTUQzRlE2TjV2RE9UNVNnWDhWSFFVTXVuSUZFeDVqWXNLdmRwNWVzVEY1SmFfNWFoRmt4Z0F6QzExU2RZT0FZLTV1YWJtUXpFRjFGWTRFakFBMHNqdzhKUmZZUjFMRnY1VTNPbEVuWFB2YkJ6TzR2RWVxdi1LVHo1T2FqUDcwYUpDdElvakpjVFdLa0hoSjFmaUIwSlVUbEJRNU1hTE1aVEJ4b3R6OTVHQQ?oc=5",
-    "urlSlug": null,
-    "title": "Porsche Design Tower Bangkok Achieves LEED® Gold Precertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T03:40:00.000Z",
-    "categories": [],
-    "guid": "CBMitgFBVV95cUxPOXNCaWlvTUQzRlE2TjV2RE9UNVNnWDhWSFFVTXVuSUZFeDVqWXNLdmRwNWVzVEY1SmFfNWFoRmt4Z0F6QzExU2RZT0FZLTV1YWJtUXpFRjFGWTRFakFBMHNqdzhKUmZZUjFMRnY1VTNPbEVuWFB2YkJ6TzR2RWVxdi1LVHo1T2FqUDcwYUpDdElvakpjVFdLa0hoSjFmaUIwSlVUbEJRNU1hTE1aVEJ4b3R6OTVHQQ",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-15T14:14:02.984Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Media OutReach Newswire",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0FfeGlNelVFUkxwcnJoMWsxc1B0OEdobGRwMTVGUlV0WlFuRWstRzgxcjdoN3NQVUNlN0tIWWRnbElpRXJPcjM0d2l1V3RtY3hoYWp1UjZac3d4SFFwc09yNU5mbFktNWtUcEJoMU5zd3E2VXNKc0ZlZnczSGpuNlp4eFBseE5STFAySlpBZVQ2ZlMyVTRmMENmSnBxcEhpSE1wMnJJRXQxUDFncy1DN01peTJaa3ZFNlJvS29Rb2ZwenFESjY0?oc=5",
-    "urlSlug": null,
-    "title": "Porsche Design Tower Bangkok Achieves LEED® Gold Precertification #PorscheDesignTowerBangkok",
-    "summary": "",
-    "publishedAt": "2026-11-10T03:40:00.000Z",
-    "categories": [],
-    "guid": "CBMixwFBVV95cUxNR0FfeGlNelVFUkxwcnJoMWsxc1B0OEdobGRwMTVGUlV0WlFuRWstRzgxcjdoN3NQVUNlN0tIWWRnbElpRXJPcjM0d2l1V3RtY3hoYWp1UjZac3d4SFFwc09yNU5mbFktNWtUcEJoMU5zd3E2VXNKc0ZlZnczSGpuNlp4eFBseE5STFAySlpBZVQ2ZlMyVTRmMENmSnBxcEhpSE1wMnJJRXQxUDFncy1DN01peTJaa3ZFNlJvS29Rb2ZwenFESjY0",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-17T16:23:21.665Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "wahanariau.com",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVhRLVZOblZObWlWZXBRUzBIUi1FY1hKR1R6QW1rbklIZE4ydmR4M0hqeVhjaHJ2SW1CeGJmamhPaTB5eFBZRENzRUpDWkMzeUZhUk0yQnNfcU92UXRfZFFYVFRqS0lYQ2o4aGhZZVFOMnA5bE1lbW1PQ0hIQmg1WFBkLWZsQzBKSDZnRkhwMURwQ09pRk1nT2FzcjhpY1Z6Q0JDTTFB0gGmAUFVX3lxTE1ZWFEtVk5uVk5taVZlcFFTMEhSLUVjWEpHVHpBbWtuSUhkTjJ2ZHgzSGp5WGNocnZJbUJ4YmZqaE9pMHl4UFlEQ3NFSkNaQzN5RmFSTTJCc19xT3ZRdF9kUVhUVGpLSVhDajhoaFllUU4ycDlsTWVtbU9DSEhCaDVYUGQtZmxDMEpINmdGSHAxRHBDT2lGTWdPYXNyOGljVnpDQkNNMUE?oc=5",
-    "urlSlug": null,
-    "title": "Porsche Design Tower Bangkok Achieves LEED® Gold Precertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T02:00:26.000Z",
-    "categories": [],
-    "guid": "CBMipgFBVV95cUxNWVhRLVZOblZObWlWZXBRUzBIUi1FY1hKR1R6QW1rbklIZE4ydmR4M0hqeVhjaHJ2SW1CeGJmamhPaTB5eFBZRENzRUpDWkMzeUZhUk0yQnNfcU92UXRfZFFYVFRqS0lYQ2o4aGhZZVFOMnA5bE1lbW1PQ0hIQmg1WFBkLWZsQzBKSDZnRkhwMURwQ09pRk1nT2FzcjhpY1Z6Q0JDTTFB0gGmAUFVX3lxTE1ZWFEtVk5uVk5taVZlcFFTMEhSLUVjWEpHVHpBbWtuSUhkTjJ2ZHgzSGp5WGNocnZJbUJ4YmZqaE9pMHl4UFlEQ3NFSkNaQzN5RmFSTTJCc19xT3ZRdF9kUVhUVGpLSVhDajhoaFllUU4ycDlsTWVtbU9DSEhCaDVYUGQtZmxDMEpINmdGSHAxRHBDT2lGTWdPYXNyOGljVnpDQkNNMUE",
-    "searchedLabel": "leed",
-    "matches": [
-      {
-        "labelId": "leed",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "LEED"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Aero-News Network",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1ZzNVh3ZHh4NmxSelFacWxWaGZRMEN5S18xb1puX19GOG1qQVQtdGtDRkNObUxrMmlsZ0ZRbDJER0c5eS0wWHlKck5zV3ZSU2dJMElkTEFNMTg2My1DSmotQ1N1RXlCYW82clJ3eFBDZjBSWG9QSld0UHMtSkowWVJPU25QbTBlNTAtUEJGaFJzWnd5MTlr?oc=5",
-    "urlSlug": null,
-    "title": "Airborne 11.09.26: Blue Angel Busted, Bolen Retires, Starship Flight 15",
-    "summary": "",
-    "publishedAt": "2026-11-09T23:56:51.000Z",
-    "categories": [],
-    "guid": "CBMilwFBVV95cUxOX1ZzNVh3ZHh4NmxSelFacWxWaGZRMEN5S18xb1puX19GOG1qQVQtdGtDRkNObUxrMmlsZ0ZRbDJER0c5eS0wWHlKck5zV3ZSU2dJMElkTEFNMTg2My1DSmotQ1N1RXlCYW82clJ3eFBDZjBSWG9QSld0UHMtSkowWVJPU25QbTBlNTAtUEJGaFJzWnd5MTlr",
-    "searchedLabel": "blue-angel",
-    "matches": [
-      {
-        "labelId": "blue-angel",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Angel"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
   }
 ]
