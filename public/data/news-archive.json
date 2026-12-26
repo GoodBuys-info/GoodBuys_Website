@@ -24,6 +24,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "Fish Farmer",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0ZwMFFEV2wxcVE1ems0Q1pmRjRSUHk1bmgzbHotRjZiWUpUaU1aVndSTGoweTl1c2FWaDloby13YmRUVmZOQnRnbFpnU2ZiZGJuTGY1MzNNc0trY2lVRkhiSHdUZTNpSEtTSndQYjlidWJfd3c1ZGtqZlNOM0ltaTV3SnMteUVWaDduag?oc=5",
+    "urlSlug": null,
+    "title": "Iceland Foods completes ASC prawn labelling rollout",
+    "summary": "",
+    "publishedAt": "2026-12-25T02:32:23.000Z",
+    "categories": [],
+    "guid": "CBMijAFBVV95cUxON0ZwMFFEV2wxcVE1ems0Q1pmRjRSUHk1bmgzbHotRjZiWUpUaU1aVndSTGoweTl1c2FWaDloby13YmRUVmZOQnRnbFpnU2ZiZGJuTGY1MzNNc0trY2lVRkhiSHdUZTNpSEtTSndQYjlidWJfd3c1ZGtqZlNOM0ltaTV3SnMteUVWaDduag",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-26T13:37:36.212Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "The Columbus Dispatch",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWW9OTktWME0xLTV5QXhpSENVVTc2RXZISXhtQ1ZfbGZFUV9ZWUJNS2dlVG1RTGdzZ1RaSTVBVU9zWktSdzB0RGF0TUNjUklTa3VUQUVJY1ZyRmpyOHpsc2FRbG1Dc1lNUFBST09mYXZyaVRpWnZwQ2VNeUZkXzFWRENlOHJKQjZsTzI5NDdZVmJjaDdtU2psS1dCNE53SjAyaTUwYWxWM0dPb2dlWVlwOTNGNlB4RjhSUXRGVjZCODRlajJVZHlxZzBjYnlmeGliUUlsaHRYVQ?oc=5",
@@ -67,6 +90,29 @@
       }
     ],
     "fetchedAt": "2026-12-24T14:15:10.828Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "NewsBreak: Local News & Alerts",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0FRVzBQU3JTRTBwU1NxeE5IMFlFcWdkNW82STZaT1UweXpJM29FNXZsYkhWYTZLbTVyYkdMMVRoQ3FreUJhSzRTWUo0QnI2Vy1MVVFwYjVtSzB6OFRIQXYxVG5OcE5pLVVHZFVOd1JIdHNZX1hESEh2blRnR2tNNFpNWnJZbndsMlU2aDlMNEUzZ2ZKbTU5dFFFMkJRdlctNU9vV0Jtc1FnYmU1V2llcXZIRTNXaEJwVHc?oc=5",
+    "urlSlug": null,
+    "title": "Amazing F/A-18 Super Hornet Blue Angel Stuns the Crowd",
+    "summary": "",
+    "publishedAt": "2026-12-24T03:43:45.000Z",
+    "categories": [],
+    "guid": "CBMiugFBVV95cUxNU0FRVzBQU3JTRTBwU1NxeE5IMFlFcWdkNW82STZaT1UweXpJM29FNXZsYkhWYTZLbTVyYkdMMVRoQ3FreUJhSzRTWUo0QnI2Vy1MVVFwYjVtSzB6OFRIQXYxVG5OcE5pLVVHZFVOd1JIdHNZX1hESEh2blRnR2tNNFpNWnJZbndsMlU2aDlMNEUzZ2ZKbTU5dFFFMkJRdlctNU9vV0Jtc1FnYmU1V2llcXZIRTNXaEJwVHc",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-26T13:37:36.212Z"
   },
   {
     "outletId": "google-news",
@@ -1125,6 +1171,29 @@
       }
     ],
     "fetchedAt": "2026-12-17T13:39:26.701Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Formula 1",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON2xqS004XzBaNHB4LTRteTNtTHM1M1ZEYm85VEQtdkFDLUFBT181TVR3UUhhR0VyeWRWWUxfZEJiWHFwWEhRSEFqMVVJRjB2Y0ZkNFRNZHRfaktvZjdLRDhPLTU5TDQ2aUNlMmMyR3ltdy1HaFJFTWx4XzA3cVo0bEFaYUFzZWJoZGN6cDdMcmhYbXlIMng4RXQ5Rko5SFZuOFRneVlDMGlfRElnSm1oNlFFal9jekcxOTRxMVZMdnQwQXVpZkRCMnRXTklNczRwSVd4OWtGSm0wdw?oc=5",
+    "urlSlug": null,
+    "title": "Formula 1 becomes first motorsport competition to use Pirelli FSC-certified tyres",
+    "summary": "",
+    "publishedAt": "2026-12-16T23:12:03.000Z",
+    "categories": [],
+    "guid": "CBMi2gFBVV95cUxON2xqS004XzBaNHB4LTRteTNtTHM1M1ZEYm85VEQtdkFDLUFBT181TVR3UUhhR0VyeWRWWUxfZEJiWHFwWEhRSEFqMVVJRjB2Y0ZkNFRNZHRfaktvZjdLRDhPLTU5TDQ2aUNlMmMyR3ltdy1HaFJFTWx4XzA3cVo0bEFaYUFzZWJoZGN6cDdMcmhYbXlIMng4RXQ5Rko5SFZuOFRneVlDMGlfRElnSm1oNlFFal9jekcxOTRxMVZMdnQwQXVpZkRCMnRXTklNczRwSVd4OWtGSm0wdw",
+    "searchedLabel": "fsc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      }
+    ],
+    "fetchedAt": "2026-12-26T13:37:36.212Z"
   },
   {
     "outletId": "google-news",
@@ -9253,74 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Courier-Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbmFPVUw2Zk01S08wN0hQcHlVNGVyRVZ4WWd1QjFUeVZBSlpyWlpPRkhMQjlqWVpUdzhBYk9idllUdnhXVG53bUI5M2dHZnFQZEc5U3ZIeFlTTDE1YkNsTjZneWJFa3dadjNGZThBQmlpNm9yTzZqTERSeGFCalp6VjV3TkUxc1Rpd19kU2xlaWlWcl9aMllIVHFMdERSNXVsM2VmMXc5RFNRM21vSjBsUnU5ODM2eXJlRGpHT3dxT2o1UWdyNmNQajFYV21fUlRKSzk2U2VHNl9mYm5QWTFZeGQ0TW43NU9HbHpaVzF6MWlLekJoNWpKdHcyYWRGX2Yz?oc=5",
-    "urlSlug": null,
-    "title": "Certified Production from Century Beauty, a Leading Global Custom Shapewear Supplier under OEKO-TEX STANDARD 100",
-    "summary": "",
-    "publishedAt": "2026-11-10T09:25:24.000Z",
-    "categories": [],
-    "guid": "CBMigAJBVV95cUxQbmFPVUw2Zk01S08wN0hQcHlVNGVyRVZ4WWd1QjFUeVZBSlpyWlpPRkhMQjlqWVpUdzhBYk9idllUdnhXVG53bUI5M2dHZnFQZEc5U3ZIeFlTTDE1YkNsTjZneWJFa3dadjNGZThBQmlpNm9yTzZqTERSeGFCalp6VjV3TkUxc1Rpd19kU2xlaWlWcl9aMllIVHFMdERSNXVsM2VmMXc5RFNRM21vSjBsUnU5ODM2eXJlRGpHT3dxT2o1UWdyNmNQajFYV21fUlRKSzk2U2VHNl9mYm5QWTFZeGQ0TW43NU9HbHpaVzF6MWlLekJoNWpKdHcyYWRGX2Yz",
-    "searchedLabel": "oeko-tex",
-    "matches": [
-      {
-        "labelId": "oeko-tex",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "OEKO-TEX Standard 100"
-      }
-    ],
-    "fetchedAt": "2026-11-14T13:45:33.144Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Lohud",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc3hNcVI4QUo3cUwxUDhvaEk1TGRqM0U1YnM1VTEzOVBDVS1KYkV3eFZ6QTcyMlhVZS1yQ3V4clQyS1ZMRHRwb1ZkRW1VR0J5QWNORmVHel9tSzdBQ014QjlIbFkydVBHU3hXeldRbFg2LWloREd0eXdvZ1dfSDlIcWhZenRSS0VFWDdzOW81LXF2LXRTdVQ0UVdiWHlTeDNHS2dxS3laUEU0R3VKNG5Wa01ncThOWFU1S1N2TGh3Z3BzZGNEZy1haVd6ZUNPcE5PRERrRk9VNEpHRHRUcUpUTXRJeDJNUG5pRFBDMjJveXMzV3M?oc=5",
-    "urlSlug": null,
-    "title": "Certified Production from Century Beauty, a Leading Global Custom Shapewear Supplier under OEKO-TEX STANDARD 100",
-    "summary": "",
-    "publishedAt": "2026-11-10T09:20:14.000Z",
-    "categories": [],
-    "guid": "CBMi8wFBVV95cUxPc3hNcVI4QUo3cUwxUDhvaEk1TGRqM0U1YnM1VTEzOVBDVS1KYkV3eFZ6QTcyMlhVZS1yQ3V4clQyS1ZMRHRwb1ZkRW1VR0J5QWNORmVHel9tSzdBQ014QjlIbFkydVBHU3hXeldRbFg2LWloREd0eXdvZ1dfSDlIcWhZenRSS0VFWDdzOW81LXF2LXRTdVQ0UVdiWHlTeDNHS2dxS3laUEU0R3VKNG5Wa01ncThOWFU1S1N2TGh3Z3BzZGNEZy1haVd6ZUNPcE5PRERrRk9VNEpHRHRUcUpUTXRJeDJNUG5pRFBDMjJveXMzV3M",
-    "searchedLabel": "oeko-tex",
-    "matches": [
-      {
-        "labelId": "oeko-tex",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "OEKO-TEX Standard 100"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Detroit Free Press",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZ243Yy1hUWg1bVN4bWpsb1U3XzFacUpwTnJaa21US2tUZ3RiaE93SDBkalRUOWllZGFLRzVYd2ZlbWdQQ2lLNlNWWVVzZDhDOFd1Z2hFbmZZM1RmZS1HNXYwQVNIVU1lazd2VlU2eVR5VG9tS2UwN0tvU2tMY1dFeXJtRkVWZjFVVEo1SG05dDI2NFc2cXRGWGZzOW1IUUJaaUxUUGQxZWl4SWVjMDBIRzhxa3ptb1hXLWN2RXI1Q2s5eHRtSTlucndPTE9DV0lKT0E4dlEyc2FscVFwaXRERThJY3ZoUXkzZS1jVUFka3BwTHc?oc=5",
-    "urlSlug": null,
-    "title": "Certified Production from Century Beauty, a Leading Global Custom Shapewear Supplier under OEKO-TEX STANDARD 100",
-    "summary": "",
-    "publishedAt": "2026-11-10T08:52:09.000Z",
-    "categories": [],
-    "guid": "CBMi8wFBVV95cUxOZ243Yy1hUWg1bVN4bWpsb1U3XzFacUpwTnJaa21US2tUZ3RiaE93SDBkalRUOWllZGFLRzVYd2ZlbWdQQ2lLNlNWWVVzZDhDOFd1Z2hFbmZZM1RmZS1HNXYwQVNIVU1lazd2VlU2eVR5VG9tS2UwN0tvU2tMY1dFeXJtRkVWZjFVVEo1SG05dDI2NFc2cXRGWGZzOW1IUUJaaUxUUGQxZWl4SWVjMDBIRzhxa3ptb1hXLWN2RXI1Q2s5eHRtSTlucndPTE9DV0lKT0E4dlEyc2FscVFwaXRERThJY3ZoUXkzZS1jVUFka3BwTHc",
-    "searchedLabel": "oeko-tex",
-    "matches": [
-      {
-        "labelId": "oeko-tex",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "OEKO-TEX Standard 100"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
   }
 ]
