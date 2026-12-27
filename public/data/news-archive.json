@@ -1,6 +1,52 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "ItsGoa",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtQmJHaVNWdllEUnQxYzYtTnY5YW56VjFERW9TaE84bnlLSnhYRVhKMmlsSUVrUXlYbk9IbU1Vdjk5dl96NGN1NWpialdyWFpIUVBmczJhQkI2MlRS?oc=5",
+    "urlSlug": null,
+    "title": "Blue Flag Beaches in Goa: Mandrem and Galgibaga",
+    "summary": "",
+    "publishedAt": "2026-12-27T03:47:06.000Z",
+    "categories": [],
+    "guid": "CBMiXEFVX3lxTFBtQmJHaVNWdllEUnQxYzYtTnY5YW56VjFERW9TaE84bnlLSnhYRVhKMmlsSUVrUXlYbk9IbU1Vdjk5dl96NGN1NWpialdyWFpIUVBmczJhQkI2MlRS",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-27T13:50:25.145Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "New Age BD",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1meGk3OG5sQ3pLRGVTZU1ySzBOMTl0RlRoZWJhX3NQaEw0V3Z6VUlJSnluWEV6UGFLbTdSbjVpUkRkZ3BuNENVd0JFXzkxdWpSYmNUck1oV0VHdnczYjBZQ0JPMHVkMjc4YVpzbG1jQQ?oc=5",
+    "urlSlug": null,
+    "title": "Another RMG factory obtains LEED certification",
+    "summary": "",
+    "publishedAt": "2026-12-27T01:43:44.000Z",
+    "categories": [],
+    "guid": "CBMib0FVX3lxTE1meGk3OG5sQ3pLRGVTZU1ySzBOMTl0RlRoZWJhX3NQaEw0V3Z6VUlJSnluWEV6UGFLbTdSbjVpUkRkZ3BuNENVd0JFXzkxdWpSYmNUck1oV0VHdnczYjBZQ0JPMHVkMjc4YVpzbG1jQQ",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-27T13:50:25.145Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "la Repubblica",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjBabHVjTW13YklJeFBsc3pnZFR6TE9hSC1WT1AyczhNZ3ZZRDlVWUk3ZVBNYmtiWDAtbV9CanJwaTJDX21uMEpZNEhhWkl1ZVJ4dC1wMkUtWGpQSkhnemlidXBnNUYyajdWbXB5NVBhVXgxeEctbmFSRzhGZkhRc01FV1pVY3p4MlktTGNWTVQxUjlCN1g3NTg2eF9kbVJDTWs5ajlZLWJ2V2JyWXBiWkMtUTFwcS1KTE13X3VSVjRiZmFiUTZ6Y19IRVk?oc=5",
@@ -9273,52 +9319,6 @@
         "tier": "text-substring",
         "where": "title",
         "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "SeafoodSource",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbmk0VDRXdFNhOUl4WkRsdE9FWGRkdGxjbkRMVnh1X1RLOV82N2tsVmw4LXVsS0loMXdOYXM2Wm9TOUtVSHNaeVk1LV8wNHkzdEJ4djhmQkVYNkpuMkFHcEsxV0Z4S3Jza1c4ZXZiMDV1MzRaZVBFWkJZeGJrSzZ4dGhLMjhQRy1lQkZ0dkdnZlZhUmN3VFNQUVQ5Y082VHhGUURUWUFINkNvQ3Q1S3EycWtIY3p2QmtTWGhELTJPaEVGcjVSMnBNMkc5bFV6TGlSZjhHZmFwUTU?oc=5",
-    "urlSlug": null,
-    "title": "Friend of the Sea launches initiative to address growing concerns around Italy’s invasive blue crab crisis",
-    "summary": "",
-    "publishedAt": "2026-11-10T10:45:00.000Z",
-    "categories": [],
-    "guid": "CBMi2AFBVV95cUxNbmk0VDRXdFNhOUl4WkRsdE9FWGRkdGxjbkRMVnh1X1RLOV82N2tsVmw4LXVsS0loMXdOYXM2Wm9TOUtVSHNaeVk1LV8wNHkzdEJ4djhmQkVYNkpuMkFHcEsxV0Z4S3Jza1c4ZXZiMDV1MzRaZVBFWkJZeGJrSzZ4dGhLMjhQRy1lQkZ0dkdnZlZhUmN3VFNQUVQ5Y082VHhGUURUWUFINkNvQ3Q1S3EycWtIY3p2QmtTWGhELTJPaEVGcjVSMnBNMkc5bFV6TGlSZjhHZmFwUTU",
-    "searchedLabel": "friend-of-the-sea",
-    "matches": [
-      {
-        "labelId": "friend-of-the-sea",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Friend of the Sea"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Perishable News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFF4aWVzbUI5RXdjZEhDYm82U29NUE8wTTNGeDlzY2hZUGJ5NFRZMUFHZk5QdlNhMWVhSGJUVFFoZGcyZmlTSF9rcEhXaGU1U1laMm5RSDJNbFB5ajBzcjdxaURHWjFPSnhDeTd4dTdZdmRSeGhXdFk4aE1ZcDFhcm5admFMSmpMeldEVXMtaEtNNkJmU01yWms4QkZEcUVOYm5uMGlrcXlGUQ?oc=5",
-    "urlSlug": null,
-    "title": "Crab Council Congratulates Sri Lankan FIP Partner on MSC Certification",
-    "summary": "",
-    "publishedAt": "2026-11-10T10:04:59.000Z",
-    "categories": [],
-    "guid": "CBMiqgFBVV95cUxQeFF4aWVzbUI5RXdjZEhDYm82U29NUE8wTTNGeDlzY2hZUGJ5NFRZMUFHZk5QdlNhMWVhSGJUVFFoZGcyZmlTSF9rcEhXaGU1U1laMm5RSDJNbFB5ajBzcjdxaURHWjFPSnhDeTd4dTdZdmRSeGhXdFk4aE1ZcDFhcm5admFMSmpMeldEVXMtaEtNNkJmU01yWms4QkZEcUVOYm5uMGlrcXlGUQ",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
       }
     ],
     "fetchedAt": "2026-11-10T15:09:16.587Z"
