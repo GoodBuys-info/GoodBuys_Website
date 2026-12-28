@@ -1,6 +1,52 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Daily Maverick",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbF9scEgtOG50VEwxNjZTTkUwUk1FVWJCR28wREFyc2hPXzFOajFlRjVIbExIZ0tqMzNjV2dsbmZoTmVNY0hmUlVIQzI3R2xqcTJoQUg3bDk4MlFRWDEtbW9UMnR0ZjFkVUE1OFJKSWZxUmpiMk1XZVU5dHhVUDBWVW5FRzd0YTRfR3UtUXEwRE5nc2pVOEw3RmxnNzU1WkFIWXN3YVQ0dzhXRG9JYmRIREwwai03SU9tcV8wbXdLb2dpS0E?oc=5",
+    "urlSlug": null,
+    "title": "Eastern Cape beaches — Blue Flag status offers hope amid pollution concerns",
+    "summary": "",
+    "publishedAt": "2026-12-28T10:51:37.000Z",
+    "categories": [],
+    "guid": "CBMiwwFBVV95cUxPbF9scEgtOG50VEwxNjZTTkUwUk1FVWJCR28wREFyc2hPXzFOajFlRjVIbExIZ0tqMzNjV2dsbmZoTmVNY0hmUlVIQzI3R2xqcTJoQUg3bDk4MlFRWDEtbW9UMnR0ZjFkVUE1OFJKSWZxUmpiMk1XZVU5dHhVUDBWVW5FRzd0YTRfR3UtUXEwRE5nc2pVOEw3RmxnNzU1WkFIWXN3YVQ0dzhXRG9JYmRIREwwai03SU9tcV8wbXdLb2dpS0E",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-28T17:07:14.912Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "AD HOC NEWS",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzBSQ0RSZlhFVnVPX0JybzE2NV9BZjVZam1kR1pNYXk1S2hqUVFwcHRkc05SNVpxTGJXeXdYajJiczRDQ05VZkF1U0kzQm9KZ05xMVlpOHJMYU1HQzl1RERnaVNPbDJSNUlzTlZxMk4xNVRnRWNKb3Q0a29rY0FhRl96RHdYU1dKVnZCa3pkY0RDY3hKUWlTMEF6UU1OQkx3d2tVdEU5NHF5X1dFaW9KeU9qaVVlSkFDVERORUlPS0Z4Ujc4bkE?oc=5",
+    "urlSlug": null,
+    "title": "BriQ Properties stock: AENORA earns LEED Platinum on December 22, 2026",
+    "summary": "",
+    "publishedAt": "2026-12-27T23:46:39.000Z",
+    "categories": [],
+    "guid": "CBMixgFBVV95cUxNdzBSQ0RSZlhFVnVPX0JybzE2NV9BZjVZam1kR1pNYXk1S2hqUVFwcHRkc05SNVpxTGJXeXdYajJiczRDQ05VZkF1U0kzQm9KZ05xMVlpOHJMYU1HQzl1RERnaVNPbDJSNUlzTlZxMk4xNVRnRWNKb3Q0a29rY0FhRl96RHdYU1dKVnZCa3pkY0RDY3hKUWlTMEF6UU1OQkx3d2tVdEU5NHF5X1dFaW9KeU9qaVVlSkFDVERORUlPS0Z4Ujc4bkE",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-28T17:07:14.912Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "ItsGoa",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtQmJHaVNWdllEUnQxYzYtTnY5YW56VjFERW9TaE84bnlLSnhYRVhKMmlsSUVrUXlYbk9IbU1Vdjk5dl96NGN1NWpialdyWFpIUVBmczJhQkI2MlRS?oc=5",
@@ -806,6 +852,29 @@
   },
   {
     "outletId": "google-news",
+    "outletName": "The Courier-Journal",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMG9lRjZYb2ktd0YyMnl1VFhpWnhvSmFrN1ZFM21QQVllX0wyWmxZQm1hTVVnRDZpanR2R0pMY1RtVTV3ODJaUXFGVURMLUItcXBkYXVIbFcxM0ZOZkl2VllfM1BFLXIwdjBZUlR5TWJ4QTBHZ0pZY3VNclhfRVFQOG43NGJveXJaUU9QU1VXNGswNEFNQy1lbGFJMnZhUnMwRWhFYmQyX1ZUOEpiNng4aEhseDBhT2M3ci16OVNxZUtqUUlHMDVOQlI3c3Q4aUF5RS1UNmVENDhYRzJIY2JDZlRET3JNbURVZDhj?oc=5",
+    "urlSlug": null,
+    "title": "Fairmont Hanoi Earns Green Globe Certification, Reaffirming Its Commitment to Responsible Luxury",
+    "summary": "",
+    "publishedAt": "2026-12-18T15:39:05.000Z",
+    "categories": [],
+    "guid": "CBMi6wFBVV95cUxOMG9lRjZYb2ktd0YyMnl1VFhpWnhvSmFrN1ZFM21QQVllX0wyWmxZQm1hTVVnRDZpanR2R0pMY1RtVTV3ODJaUXFGVURMLUItcXBkYXVIbFcxM0ZOZkl2VllfM1BFLXIwdjBZUlR5TWJ4QTBHZ0pZY3VNclhfRVFQOG43NGJveXJaUU9QU1VXNGswNEFNQy1lbGFJMnZhUnMwRWhFYmQyX1ZUOEpiNng4aEhseDBhT2M3ci16OVNxZUtqUUlHMDVOQlI3c3Q4aUF5RS1UNmVENDhYRzJIY2JDZlRET3JNbURVZDhj",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-28T17:07:14.912Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "The Journal News | lohud.com",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTJCbU5DaVpsVHdwTUwzMDQteXpVd1h5LWRPR3BMQ2R1aFhwUUpRb2ozTGJkMG9hd3IwdGUwOGNVSnJKeFlxV2h6OXZxV0xfODVPT1FsNnVGZm13MU5KSDB6MUtLQVVueGlKcC1wSmtNTjBWeWJKc3FGQ01UbmpLSWJlb1ROZ3Q5WTM3d2k2eXpSLWpNMlhQSkdLY2t2Sng2aW14VVVIVEoyWXJ6UkxzSzYxNGphOTNWX1VEOGZibHJqeEs3UDVDOVc3dXV0QjlTdFI0MUxLZWM3Zw?oc=5",
@@ -1056,6 +1125,29 @@
       }
     ],
     "fetchedAt": "2026-12-25T14:12:30.758Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Detroit News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVd6ODdrSXBkUEtMdzBMNUZfTnh4LURRLS00NmVJQ1o1RF9tU1RhenZNNjM4RXY3UnA4Nm02TTJURWZuN1Y4SEY3RXV0dG1zVXdOQnVmTXJ5M2pUSVJDMjVVb1BRTkxlSVBfTXgtSUczcndBekc5NXNxTjE5UVMzTUhSNkJRaWdCX0M0WWNwd2ZQZmwzMDNVNmFubDhULUo3SUlUZjlzMmhyeHdZLVduZzNSUnNnT19LLXE1LV9URjUyYTQ1ZlZyeS0yQnRGREVUajg0aFBxWVZtWG1DSVlVRkFR?oc=5",
+    "urlSlug": null,
+    "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
+    "summary": "",
+    "publishedAt": "2026-12-17T14:47:22.000Z",
+    "categories": [],
+    "guid": "CBMi4gFBVV95cUxQZVd6ODdrSXBkUEtMdzBMNUZfTnh4LURRLS00NmVJQ1o1RF9tU1RhenZNNjM4RXY3UnA4Nm02TTJURWZuN1Y4SEY3RXV0dG1zVXdOQnVmTXJ5M2pUSVJDMjVVb1BRTkxlSVBfTXgtSUczcndBekc5NXNxTjE5UVMzTUhSNkJRaWdCX0M0WWNwd2ZQZmwzMDNVNmFubDhULUo3SUlUZjlzMmhyeHdZLVduZzNSUnNnT19LLXE1LV9URjUyYTQ1ZlZyeS0yQnRGREVUajg0aFBxWVZtWG1DSVlVRkFR",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-28T17:07:14.912Z"
   },
   {
     "outletId": "google-news",
@@ -9230,97 +9322,5 @@
       }
     ],
     "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Seafoodnews",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODVFMlBLOTdJN3JWX3hPYUhEWW00bl9SSzdrTERVU3l2Um9OOWNFbkppaFNVVTVNNzJaelUtSFZKTmJZLWVTVE4wYmJXWTFDd0R3ZDF1N2xwTjBnUTlubFJjY2JsclJrdzNWYXpJLVY2QnAwOVRTYmkyVWNwX282MUw3MEc0ckFYNEpPd1kyRXg1VmJBdmlTNmdSYXA4V0VwV1BmcTdwZkxPRlkwdTA3Zg?oc=5",
-    "urlSlug": null,
-    "title": "The QRILL Company Antarctic Krill Fishery Set for MSC Recertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T15:08:05.000Z",
-    "categories": [],
-    "guid": "CBMisAFBVV95cUxNODVFMlBLOTdJN3JWX3hPYUhEWW00bl9SSzdrTERVU3l2Um9OOWNFbkppaFNVVTVNNzJaelUtSFZKTmJZLWVTVE4wYmJXWTFDd0R3ZDF1N2xwTjBnUTlubFJjY2JsclJrdzNWYXpJLVY2QnAwOVRTYmkyVWNwX282MUw3MEc0ckFYNEpPd1kyRXg1VmJBdmlTNmdSYXA4V0VwV1BmcTdwZkxPRlkwdTA3Zg",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-13T14:49:38.464Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Fishing Daily",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1F0cEVmSVlFVnpyMDRidWZvZWhJYjM1YVdOemZGVFA0UFBHZVRGc1NkWi1uM1VsNWdUWUdjU29va0ZJMEVLZHpBZzgzcUNIdXhrVnVhQTgtWWNkOE1TSndtRjFMdFNrRHdjVW1iZTRtTUpXWDhFdXdpQ2RWM2hfVnVfU2JTSExPN1M3UDB6ZVZvaWJkQmp1WlI2LW1mSm82bWpWTndtU243MFJ5N3VxYVUzOA?oc=5",
-    "urlSlug": null,
-    "title": "QRILL Antarctic Krill Fishery Set for MSC Recertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T14:40:24.000Z",
-    "categories": [],
-    "guid": "CBMiswFBVV95cUxOb1F0cEVmSVlFVnpyMDRidWZvZWhJYjM1YVdOemZGVFA0UFBHZVRGc1NkWi1uM1VsNWdUWUdjU29va0ZJMEVLZHpBZzgzcUNIdXhrVnVhQTgtWWNkOE1TSndtRjFMdFNrRHdjVW1iZTRtTUpXWDhFdXdpQ2RWM2hfVnVfU2JTSExPN1M3UDB6ZVZvaWJkQmp1WlI2LW1mSm82bWpWTndtU243MFJ5N3VxYVUzOA",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-17T16:23:21.665Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Ecotextile News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaEFhUTJtQTZKdURnVklnTlF2MHVONXZXaWFwNUlya0NXeGM2YTlOY05tdGJwNWQzR0hMNllNSTdBWjlsM25QeGZxdmJXeFJDMmI1a3ppdmlUaDA1SjVZek9vUmpJSE5OTmkzcHZHMENfRWNFUEsyOGE3U3JDUHpQaXU0Ym42STRnN05XYWRkcmMzQ055dUl4THlyWE5zZw?oc=5",
-    "urlSlug": null,
-    "title": "BCI targets US cotton paperwork burden",
-    "summary": "",
-    "publishedAt": "2026-11-10T12:40:20.000Z",
-    "categories": [],
-    "guid": "CBMingFBVV95cUxQaEFhUTJtQTZKdURnVklnTlF2MHVONXZXaWFwNUlya0NXeGM2YTlOY05tdGJwNWQzR0hMNllNSTdBWjlsM25QeGZxdmJXeFJDMmI1a3ppdmlUaDA1SjVZek9vUmpJSE5OTmkzcHZHMENfRWNFUEsyOGE3U3JDUHpQaXU0Ym42STRnN05XYWRkcmMzQ055dUl4THlyWE5zZw",
-    "searchedLabel": "better-cotton",
-    "matches": [
-      {
-        "labelId": "better-cotton",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BCI"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Timber Trades Journal",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wUDZDUUFuVlNSNF9lRGVBeC1EbzNpMmdsSkF1M2xSclBrd0s1M0tfemI2T0VQQ1JvVTZYNHBwVi1WdlJDZ3hBOHdEak1za1Y2WjJPVVdUS1ZOTmVQeW1kYWlsY015MHB3MFpseGtTVGltMWNKUllj?oc=5",
-    "urlSlug": null,
-    "title": "Accsys secures Cradle to Cradle Certified Gold for Accoya and Accoya Color",
-    "summary": "",
-    "publishedAt": "2026-11-10T12:12:18.000Z",
-    "categories": [],
-    "guid": "CBMid0FVX3lxTE4wUDZDUUFuVlNSNF9lRGVBeC1EbzNpMmdsSkF1M2xSclBrd0s1M0tfemI2T0VQQ1JvVTZYNHBwVi1WdlJDZ3hBOHdEak1za1Y2WjJPVVdUS1ZOTmVQeW1kYWlsY015MHB3MFpseGtTVGltMWNKUllj",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-10T15:09:16.587Z"
   }
 ]
