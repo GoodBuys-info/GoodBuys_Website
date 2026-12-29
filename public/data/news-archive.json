@@ -1,6 +1,174 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Odisha Bytes",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0NGNmdudGpSQThkUFctX3Rsd3lpQUlOUHoyN05CeGtQVXR3NU5VaTRhN2kybXBKNmFjVlJZUHZBZzI0RE1SckdnekVYUTV2ZXZhdklXUWN2aXBfNmVjZ2ZkU1FsTktIdDRBMllDM0ZXanotZ1gtdmFJOWx3bnRoLTJac1ZKcU1oemViM3FFZGNRbl9WR0p3WXJRSXJReGhDQk41ZndZVk9BZ0VrcEpNZGRn0gG3AUFVX3lxTE5EU3h0M25rdm9OenFFSkljUEdZbTJiMm9DM1hTNDVnai15Z28yTWF3dTRmNXV4Z0NNcHFnM05YSGx2Q29kOXlaMDFfQl9EcC1ZM25ZUlVLcjhWVllMUERRUGxQTTZCNW9MbzdwdUdUQ0NEaGtwdHd1QWpwUGZrc3JKdDlFTkNfb1FRbG10T0Y2bFpWNnpjNjU1TlZ1enJtd2sxU1NLSllGQ21rREQ2bl9hTG9ONXdsRQ?oc=5",
+    "urlSlug": null,
+    "title": "Thousands Of Seashells Charm Visitors At Puri’s Blue Flag, Niladri Beaches After One Year",
+    "summary": "",
+    "publishedAt": "2026-12-29T12:09:06.000Z",
+    "categories": [],
+    "guid": "CBMisgFBVV95cUxQc0NGNmdudGpSQThkUFctX3Rsd3lpQUlOUHoyN05CeGtQVXR3NU5VaTRhN2kybXBKNmFjVlJZUHZBZzI0RE1SckdnekVYUTV2ZXZhdklXUWN2aXBfNmVjZ2ZkU1FsTktIdDRBMllDM0ZXanotZ1gtdmFJOWx3bnRoLTJac1ZKcU1oemViM3FFZGNRbl9WR0p3WXJRSXJReGhDQk41ZndZVk9BZ0VrcEpNZGRn0gG3AUFVX3lxTE5EU3h0M25rdm9OenFFSkljUEdZbTJiMm9DM1hTNDVnai15Z28yTWF3dTRmNXV4Z0NNcHFnM05YSGx2Q29kOXlaMDFfQl9EcC1ZM25ZUlVLcjhWVllMUERRUGxQTTZCNW9MbzdwdUdUQ0NEaGtwdHd1QWpwUGZrc3JKdDlFTkNfb1FRbG10T0Y2bFpWNnpjNjU1TlZ1enJtd2sxU1NLSllGQ21rREQ2bl9hTG9ONXdsRQ",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "BM.GE",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSempXNWpOb2hxS2F1S2wzeEVRa2hrQUF1NGVrWFd6UlpSQnJmc2oyRzBmaE51dWtWQVA0T0xLaTJIb1g4U1FfeVNVY2syeE95ZVpHcTRqajI2RzZta3dwak9IU21XZnFuUHRDQ3RVUmdRckl4T2RsQi03TQ?oc=5",
+    "urlSlug": null,
+    "title": "The Telegraph Hotel Earns LEED Gold® Certification",
+    "summary": "",
+    "publishedAt": "2026-12-29T10:47:50.000Z",
+    "categories": [],
+    "guid": "CBMie0FVX3lxTFBSempXNWpOb2hxS2F1S2wzeEVRa2hrQUF1NGVrWFd6UlpSQnJmc2oyRzBmaE51dWtWQVA0T0xLaTJIb1g4U1FfeVNVY2syeE95ZVpHcTRqajI2RzZta3dwak9IU21XZnFuUHRDQ3RVUmdRckl4T2RsQi03TQ",
+    "searchedLabel": "leed",
+    "matches": [
+      {
+        "labelId": "leed",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "LEED"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Odisha TV",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMUxiMzZmN3hyQ1VtRVhyYi10N0tNdG1TeDgxMHVjSWk0bUk3S0ZqUGRmR3NTb0FIMlptQjJxODhNUlZmUWpkOGYyNmRZM3d3ZEY3SFdFSnZHcnFsZExwRWt4VGZPcGRyV0pJdUotQUhmUTlfX2hiN2RMNVNZN0JOMzNvME51UUNRUXdUQUdOcktwYXdHcHNoZ3VMZUlGY2hLWG80Qml1TUtKSUxHak5YMUlseVE2cTJx0gG-AUFVX3lxTE9ZMDJsRFZYZF9hZi0zRXZmelg2dWdjd0ppZkpIZEJ5R3A1SjZteFRVTHppQ3VRNUdfeDE3OU1rSEZ2bzZWX0p4cXl2R3NGOE9pV2x5ZjF4eng3YXlObEJ2NFdpc1NveEwwMVBiZ2NLdkNRQTFiY1JjakZ5cDZuOHlOcHhzSjIteDl4cmo2Y1hsWXFTbHlpaGMycVd5cThsYkh5MF9kS2lDSU9iU3VtR0Q4dzBkWVFxQ3YwdjBkQ0E?oc=5",
+    "urlSlug": null,
+    "title": "Thousands of seashells carpet Puri’s Blue Flag, Niladri beaches after year-long gap",
+    "summary": "",
+    "publishedAt": "2026-12-29T10:28:28.000Z",
+    "categories": [],
+    "guid": "CBMiuAFBVV95cUxOMUxiMzZmN3hyQ1VtRVhyYi10N0tNdG1TeDgxMHVjSWk0bUk3S0ZqUGRmR3NTb0FIMlptQjJxODhNUlZmUWpkOGYyNmRZM3d3ZEY3SFdFSnZHcnFsZExwRWt4VGZPcGRyV0pJdUotQUhmUTlfX2hiN2RMNVNZN0JOMzNvME51UUNRUXdUQUdOcktwYXdHcHNoZ3VMZUlGY2hLWG80Qml1TUtKSUxHak5YMUlseVE2cTJx0gG-AUFVX3lxTE9ZMDJsRFZYZF9hZi0zRXZmelg2dWdjd0ppZkpIZEJ5R3A1SjZteFRVTHppQ3VRNUdfeDE3OU1rSEZ2bzZWX0p4cXl2R3NGOE9pV2x5ZjF4eng3YXlObEJ2NFdpc1NveEwwMVBiZ2NLdkNRQTFiY1JjakZ5cDZuOHlOcHhzSjIteDl4cmo2Y1hsWXFTbHlpaGMycVd5cThsYkh5MF9kS2lDSU9iU3VtR0Q4dzBkWVFxQ3YwdjBkQ0E",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The National Law Review",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWdCUzdzOEZQU0I2Q0lYeS14Nld2OHNlbTN2LWNuT0FlMTJ6eTBzMHZ5aUxpR0pXV1R3QWRfWHprd1AxTEVobk5QSFFWdGExbkg1Z1hiSGFxTk1YTEFYclBZOGs3LTVLOV9sWFJKSWVzYVR6S28tUHllQkNTYnJMZTVWY2x5MzlQU3F3VHhQREJsS1lkSExnLTRheTdpNlBFclJ5UlNVNFhINTFZc01xRg?oc=5",
+    "urlSlug": null,
+    "title": "PEFC & FSC Traceable Sourcing: Inside JIKEWOOD, a Professional Okoume Plywood Factory for Lightweight RVs",
+    "summary": "",
+    "publishedAt": "2026-12-29T06:11:12.000Z",
+    "categories": [],
+    "guid": "CBMisAFBVV95cUxQaWdCUzdzOEZQU0I2Q0lYeS14Nld2OHNlbTN2LWNuT0FlMTJ6eTBzMHZ5aUxpR0pXV1R3QWRfWHprd1AxTEVobk5QSFFWdGExbkg1Z1hiSGFxTk1YTEFYclBZOGs3LTVLOV9sWFJKSWVzYVR6S28tUHllQkNTYnJMZTVWY2x5MzlQU3F3VHhQREJsS1lkSExnLTRheTdpNlBFclJ5UlNVNFhINTFZc01xRg",
+    "searchedLabel": "pefc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      },
+      {
+        "labelId": "pefc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "PEFC"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Golf Wire",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SlVCcWp1OGRjTHpQaWdQUjhCdlk3MHk5TzJTY1otc2pwNzM2UTdaUWg4LVJhLWVRS0dnT0paZ2RWNkNVdEhpT2dSLVFwRlpCYlFGckJqU1ZVMHlkTF9Vc1VfeV9Gb3M4?oc=5",
+    "urlSlug": null,
+    "title": "Audubon International’s Monarchs in the Rough Program Adds 75 Participants in 2026",
+    "summary": "",
+    "publishedAt": "2026-12-28T19:10:07.000Z",
+    "categories": [],
+    "guid": "CBMiaEFVX3lxTE02SlVCcWp1OGRjTHpQaWdQUjhCdlk3MHk5TzJTY1otc2pwNzM2UTdaUWg4LVJhLWVRS0dnT0paZ2RWNkNVdEhpT2dSLVFwRlpCYlFGckJqU1ZVMHlkTF9Vc1VfeV9Gb3M4",
+    "searchedLabel": "audubon-international",
+    "matches": [
+      {
+        "labelId": "audubon-international",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Audubon International"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Lufkin Daily News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb3hnZWNyWVJMT25mUW02N3p3T3ljS3FwQWxDa3UwR2dNWnUyeC1mb1RYYURaTmRGT0NTZnNfdXRsZmktaVVpdXJQYW02a0l2WGhTeDVQaDlmbHZBSVdhbEVSNGpyWjA2S0RCcENRbjN2a0Nxc2NTTnN2Y3hSc1p6MDZveW4yeWxGVUd0d2hTMVk0WlUtak1PcFFIOUxuVGZITVhZNnlhZTJUdHhkSDhoV3Z6NmMxNEZTZlRmeHFISzU1U2c1WUhLby1CalNkN3VMdVlIV3luOENTMHlsdWpzcnNPSlFNbVg3aTg5TVJZZk9kZlAyS19hak5PbkRoTVhHeGxzR2stMjUyaDZC?oc=5",
+    "urlSlug": null,
+    "title": "Bev Harrington, of Kemah, watches U.S. Navy Blue Angel aircrafts fly over Corpus Christi Bay during the Wings Over South Texas event on Saturday, May, 6, 2023, in Texas.",
+    "summary": "",
+    "publishedAt": "2026-12-28T16:49:26.000Z",
+    "categories": [],
+    "guid": "CBMijAJBVV95cUxNb3hnZWNyWVJMT25mUW02N3p3T3ljS3FwQWxDa3UwR2dNWnUyeC1mb1RYYURaTmRGT0NTZnNfdXRsZmktaVVpdXJQYW02a0l2WGhTeDVQaDlmbHZBSVdhbEVSNGpyWjA2S0RCcENRbjN2a0Nxc2NTTnN2Y3hSc1p6MDZveW4yeWxGVUd0d2hTMVk0WlUtak1PcFFIOUxuVGZITVhZNnlhZTJUdHhkSDhoV3Z6NmMxNEZTZlRmeHFISzU1U2c1WUhLby1CalNkN3VMdVlIV3luOENTMHlsdWpzcnNPSlFNbVg3aTg5TVJZZk9kZlAyS19hak5PbkRoTVhHeGxzR2stMjUyaDZC",
+    "searchedLabel": "blue-angel",
+    "matches": [
+      {
+        "labelId": "blue-angel",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Angel"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "IndexBox",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZzRRLVBmRmxWYXcyaS03NW9peHI4T0d3M3M4bTBIT0pHNmJYTlpyb0Zub19RQUg0ZEZTQzRoT0E2dU9HeDFlVUJ3cXVfOG1PZ19vTmVnMEZSYVE3T080YnJLT0dJaHp0aDVHS0RHNVRiMVNzWnZndTIxNnFHaGVaVHpaN29TY3hnaHc?oc=5",
+    "urlSlug": null,
+    "title": "USDA Organic Poultry and Egg Prices: December 28, 2026 - News and Statistics",
+    "summary": "",
+    "publishedAt": "2026-12-28T15:15:49.000Z",
+    "categories": [],
+    "guid": "CBMiigFBVV95cUxOZzRRLVBmRmxWYXcyaS03NW9peHI4T0d3M3M4bTBIT0pHNmJYTlpyb0Zub19RQUg0ZEZTQzRoT0E2dU9HeDFlVUJ3cXVfOG1PZ19vTmVnMEZSYVE3T080YnJLT0dJaHp0aDVHS0RHNVRiMVNzWnZndTIxNnFHaGVaVHpaN29TY3hnaHc",
+    "searchedLabel": "usda-organic",
+    "matches": [
+      {
+        "labelId": "usda-organic",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "USDA Organic"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Daily Maverick",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbF9scEgtOG50VEwxNjZTTkUwUk1FVWJCR28wREFyc2hPXzFOajFlRjVIbExIZ0tqMzNjV2dsbmZoTmVNY0hmUlVIQzI3R2xqcTJoQUg3bDk4MlFRWDEtbW9UMnR0ZjFkVUE1OFJKSWZxUmpiMk1XZVU5dHhVUDBWVW5FRzd0YTRfR3UtUXEwRE5nc2pVOEw3RmxnNzU1WkFIWXN3YVQ0dzhXRG9JYmRIREwwai03SU9tcV8wbXdLb2dpS0E?oc=5",
@@ -44,6 +212,29 @@
       }
     ],
     "fetchedAt": "2026-12-28T17:07:14.912Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "NewsBreak: Local News & Alerts",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGptUGdsSlZFTHRVcEZUdHJzeGI4MVFveWU2S0doNHRrSHNSaFhfTmVxNXJxNUdULTZ3akp2M1BSWmZMeTcyYXdMdWk4TjFPY0dPTk9aa0RpRjBEREpMX3pMc202b04tT19BSGlNTHlkRk9Za05Gd1ZVRTZCQ0d1V0JDTTh0bWVSN3V1dHJlX2RyRUd0WEFVR2hYdkMtOXVkVGt1RGE1djU1VGJ1VGJCS0U4N09WQUhzOV9TazVsTGw?oc=5",
+    "urlSlug": null,
+    "title": "5 ENERGY STAR Numbers About Appliance Running Costs",
+    "summary": "",
+    "publishedAt": "2026-12-27T20:53:48.000Z",
+    "categories": [],
+    "guid": "CBMiwAFBVV95cUxPZGptUGdsSlZFTHRVcEZUdHJzeGI4MVFveWU2S0doNHRrSHNSaFhfTmVxNXJxNUdULTZ3akp2M1BSWmZMeTcyYXdMdWk4TjFPY0dPTk9aa0RpRjBEREpMX3pMc202b04tT19BSGlNTHlkRk9Za05Gd1ZVRTZCQ0d1V0JDTTh0bWVSN3V1dHJlX2RyRUd0WEFVR2hYdkMtOXVkVGt1RGE1djU1VGJ1VGJCS0U4N09WQUhzOV9TazVsTGw",
+    "searchedLabel": "energy-star",
+    "matches": [
+      {
+        "labelId": "energy-star",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ENERGY STAR"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
   },
   {
     "outletId": "google-news",
@@ -941,6 +1132,29 @@
       }
     ],
     "fetchedAt": "2026-12-19T12:40:13.467Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Detroit News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbWZwZUZPSU82MW8wUGZabnR1V2VOVjd3UExJenpRdklTbEhsZkRvZWpNMm5QMFRGdUMzYXhnUzRHRU01NHhFQmZ0UHF5d1o4U2hSV0lTQ1A1TERiQWZUdnQxcU1ITi1MdktEUlhtSUJEZFMyWUJ4alFjLWNQOHFrUDhiU2JpNUg5c1o2Vk96cTRiYzZhU1VZSDU1T1Z3X0xLX0V1czFhcFgwZUQ2eUpabDVNWk54WjRMb0lLTldtLVpyU3ZCWUlTYTV5RGVldzJDVDBsSDl1YS1uc0dIZXF4anladGktUQ?oc=5",
+    "urlSlug": null,
+    "title": "Fairmont Hanoi Earns Green Globe Certification, Reaffirming Its Commitment to Responsible Luxury",
+    "summary": "",
+    "publishedAt": "2026-12-18T14:42:12.000Z",
+    "categories": [],
+    "guid": "CBMi5gFBVV95cUxNbWZwZUZPSU82MW8wUGZabnR1V2VOVjd3UExJenpRdklTbEhsZkRvZWpNMm5QMFRGdUMzYXhnUzRHRU01NHhFQmZ0UHF5d1o4U2hSV0lTQ1A1TERiQWZUdnQxcU1ITi1MdktEUlhtSUJEZFMyWUJ4alFjLWNQOHFrUDhiU2JpNUg5c1o2Vk96cTRiYzZhU1VZSDU1T1Z3X0xLX0V1czFhcFgwZUQ2eUpabDVNWk54WjRMb0lLTldtLVpyU3ZCWUlTYTV5RGVldzJDVDBsSDl1YS1uc0dIZXF4anladGktUQ",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-29T15:20:44.358Z"
   },
   {
     "outletId": "google-news",
@@ -9115,212 +9329,5 @@
       }
     ],
     "fetchedAt": "2026-11-21T14:53:32.492Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Urban Acres",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnA2Z1Nkd1JyNjFtNjRGOUNCZHBtcnlwV0c2X19rYVlkWFVwejhxYzhxNmg4MHhzZlZCMEdEamw2amFmN05TUkFLYUVrOXNScEVzYzItYl9fdVJuelJuY01TckoyWDh3MVZJdUQzc2FqQlplbWUwUnpxMGZUcVJlZTBScw?oc=5",
-    "urlSlug": null,
-    "title": "Maharashtra Blue Flag Beaches Win First Global Recognition",
-    "summary": "",
-    "publishedAt": "2026-11-11T16:01:07.000Z",
-    "categories": [],
-    "guid": "CBMigwFBVV95cUxNUnA2Z1Nkd1JyNjFtNjRGOUNCZHBtcnlwV0c2X19rYVlkWFVwejhxYzhxNmg4MHhzZlZCMEdEamw2amFmN05TUkFLYUVrOXNScEVzYzItYl9fdVJuelJuY01TckoyWDh3MVZJdUQzc2FqQlplbWUwUnpxMGZUcVJlZTBScw",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "HK Now",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXk3RHY2VFhMZm5rLXk5ZUlYMXVaUWtYX1JsSllUb2szelpPc29IbmNFMmtaNEgtekpJYnoyUXE1QWs0VVQwQlZJX01NV2RSbERIR2l3b3VCRnI5ZHpwdXVQaXhIRDVHekFlbi0yWVZjY05SSEx2em16SDBpZU9OSy13QjZkeVFzVmZfT3hhTWFsUQ?oc=5",
-    "urlSlug": null,
-    "title": "Haddam Teams Up with TerraCycle for Oral Care Collections",
-    "summary": "",
-    "publishedAt": "2026-11-11T12:59:11.000Z",
-    "categories": [],
-    "guid": "CBMikgFBVV95cUxPLXk3RHY2VFhMZm5rLXk5ZUlYMXVaUWtYX1JsSllUb2szelpPc29IbmNFMmtaNEgtekpJYnoyUXE1QWs0VVQwQlZJX01NV2RSbERIR2l3b3VCRnI5ZHpwdXVQaXhIRDVHekFlbi0yWVZjY05SSEx2em16SDBpZU9OSy13QjZkeVFzVmZfT3hhTWFsUQ",
-    "searchedLabel": "terracycle",
-    "matches": [
-      {
-        "labelId": "terracycle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "TerraCycle"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "kbbreview",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wNXU5MFFGWFlGdlRRb2lRNUhPZWtSMTFjSWxuM1NlQ3BwdWJYMGVEMjFMRm1CeDZQZEl0Yjk4YnlzcmNkTmk0ak5RVmtSV2RXNVNPMVRxX0VERGdueThOdTBqMmNPcm9xbXhhUVJnMjdaY0FrRmE1WW9DOUo?oc=5",
-    "urlSlug": null,
-    "title": "Florim renews B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-11-11T11:11:08.000Z",
-    "categories": [],
-    "guid": "CBMifEFVX3lxTE9wNXU5MFFGWFlGdlRRb2lRNUhPZWtSMTFjSWxuM1NlQ3BwdWJYMGVEMjFMRm1CeDZQZEl0Yjk4YnlzcmNkTmk0ak5RVmtSV2RXNVNPMVRxX0VERGdueThOdTBqMmNPcm9xbXhhUVJnMjdaY0FrRmE1WW9DOUo",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Global Agriculture",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNVFONFRDMW1HZm5UY3FLYmRaTDJaaHhqei1ocVlKWmxXMWswRnhTVFVMNkZYTmUzLWhyMFFPZktPMHB1bWZ0NlhOOGxudE81RzlqZUNKLU1XNWRVVnAzYXFhbVFmUElyRGo2LV90YXNlbENuZFB5cVBzTF9xcm9CLU1KNlk1V3hVWVlRS2dHNDl5dkFOdjlhaGstcFVVLU9UX3d0S0huQW05T3gxYkV6X2Y5NEt6bkdzVy04U2JHME1Gb2NGS2ZlODdyb3FJeVR0LVo3aVVtM0dvVUt3SmZJWXgtQjBwTkFwU1E?oc=5",
-    "urlSlug": null,
-    "title": "Better Cotton Initiative Partners with FarmRaise to Simplify Data Management for US Cotton Growers",
-    "summary": "",
-    "publishedAt": "2026-11-11T07:21:57.000Z",
-    "categories": [],
-    "guid": "CBMi6gFBVV95cUxNNVFONFRDMW1HZm5UY3FLYmRaTDJaaHhqei1ocVlKWmxXMWswRnhTVFVMNkZYTmUzLWhyMFFPZktPMHB1bWZ0NlhOOGxudE81RzlqZUNKLU1XNWRVVnAzYXFhbVFmUElyRGo2LV90YXNlbENuZFB5cVBzTF9xcm9CLU1KNlk1V3hVWVlRS2dHNDl5dkFOdjlhaGstcFVVLU9UX3d0S0huQW05T3gxYkV6X2Y5NEt6bkdzVy04U2JHME1Gb2NGS2ZlODdyb3FJeVR0LVo3aVVtM0dvVUt3SmZJWXgtQjBwTkFwU1E",
-    "searchedLabel": "better-cotton",
-    "matches": [
-      {
-        "labelId": "better-cotton",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Better Cotton"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Sydney Times",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORWpySDBGRWd6VkF0cFJMNXFqN21VMG4xNXBMQXJkOVBPTVBMUWVmeGhTd2gzcTZJNVlyUHlhTkY5LVIwYzhvQldLWHBVWURuM2JrN1VJcEktNkp2YXM4MHFMZ0F1NnlhVmJCSG42cFlHdzNTVExuaG5UT2VjT2JKSkMwWnRCd09uSW52bTc1NUN1cUJRMkpqWE5OZkhuYlB4X2dCVlBzT2ljaWhNRG9XYTZpOGR5YUpGWThQVmNlWmozQnhMUWlsSnBBUnBMWXFyU2kxcTlCcDV1bnBpMmNITWU2WkVGOG5aY1huZGpfTmZzbk0?oc=5",
-    "urlSlug": null,
-    "title": "Reflections Holidays lifts revenue to $97.3M and becomes first holiday park group in Australia to gain B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-11-11T03:56:49.000Z",
-    "categories": [],
-    "guid": "CBMi8wFBVV95cUxORWpySDBGRWd6VkF0cFJMNXFqN21VMG4xNXBMQXJkOVBPTVBMUWVmeGhTd2gzcTZJNVlyUHlhTkY5LVIwYzhvQldLWHBVWURuM2JrN1VJcEktNkp2YXM4MHFMZ0F1NnlhVmJCSG42cFlHdzNTVExuaG5UT2VjT2JKSkMwWnRCd09uSW52bTc1NUN1cUJRMkpqWE5OZkhuYlB4X2dCVlBzT2ljaWhNRG9XYTZpOGR5YUpGWThQVmNlWmozQnhMUWlsSnBBUnBMWXFyU2kxcTlCcDV1bnBpMmNITWU2WkVGOG5aY1huZGpfTmZzbk0",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Sydney Times",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPeWpXdlk0cFVHWEZxSXBLNUZWejRFMnhBZ3Rnc1ZlTlRGc0d2WktlZkhCV1hUd1pUbnBPTkZscHNidjl0VEQ0dFJVa05Rb0dDVG4weUgySDJybnJlOTJjVGhtelc0dkNHeEQ5NzNmenRJd1I0cnNnczNjX296dmxadU1DcGFFU3RkSUY0Z2JkdkZsbElxNWxHN0Y0QmpCaDZneXZfbmloRUJpNGxzWkFCNEpDSlBZOVRpcktYUVlwRV9tdGpJYXNiQ0I4Y3BzT1gyWXNMNklqd1p1MVBSTzMxR2NVT3pwa3RLaG9senpVaW04dXlUSE9KNndhZTYySDVXbnZwV0FobkQ1cFpfbnRBcERPbzhqcE10V1c1cnVMYlRWS0lZZl9fdll4SjNVQ3hKUVFoTHVwYl9TZndYZmRWNU5mc2ZtLUgwZmx3?oc=5",
-    "urlSlug": null,
-    "title": "Reflections Holidays lifts revenue to $97.3M and becomes first holiday park group in Australia to gain B Corp certification Reflections Holidays Key facts: Reflections Holidays, the biggest holiday park group in New South Wales, grew its trading revenue to $97.",
-    "summary": "",
-    "publishedAt": "2026-11-11T03:45:10.000Z",
-    "categories": [],
-    "guid": "CBMiywJBVV95cUxPeWpXdlk0cFVHWEZxSXBLNUZWejRFMnhBZ3Rnc1ZlTlRGc0d2WktlZkhCV1hUd1pUbnBPTkZscHNidjl0VEQ0dFJVa05Rb0dDVG4weUgySDJybnJlOTJjVGhtelc0dkNHeEQ5NzNmenRJd1I0cnNnczNjX296dmxadU1DcGFFU3RkSUY0Z2JkdkZsbElxNWxHN0Y0QmpCaDZneXZfbmloRUJpNGxzWkFCNEpDSlBZOVRpcktYUVlwRV9tdGpJYXNiQ0I4Y3BzT1gyWXNMNklqd1p1MVBSTzMxR2NVT3pwa3RLaG9senpVaW04dXlUSE9KNndhZTYySDVXbnZwV0FobkQ1cFpfbnRBcERPbzhqcE10V1c1cnVMYlRWS0lZZl9fdll4SjNVQ3hKUVFoTHVwYl9TZndYZmRWNU5mc2ZtLUgwZmx3",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Shop Eat Surf Outdoor",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnp3RVFJcU5BU0FuSWxjTWF6cVFhYVFvVHhVc3pXRDFfdlV1NFN2VEJ5YWV0Q1FObE03dXFSejFyUXhKWVlYX3N3dTNaWjB0TjZkQkNvT3I2VklYWUlqRVhRZGlPem5wYk5pVnAzeHVEN0pzaTAtem9ZUlVYdm8wdmhfbndWTXlCRThsZndCXzBFX2xEN0pYRHlFTFp6SF9G?oc=5",
-    "urlSlug": null,
-    "title": "Obōz Footwear Earns B Corp Recertification",
-    "summary": "",
-    "publishedAt": "2026-11-11T00:30:36.000Z",
-    "categories": [],
-    "guid": "CBMioAFBVV95cUxOdnp3RVFJcU5BU0FuSWxjTWF6cVFhYVFvVHhVc3pXRDFfdlV1NFN2VEJ5YWV0Q1FObE03dXFSejFyUXhKWVlYX3N3dTNaWjB0TjZkQkNvT3I2VklYWUlqRVhRZGlPem5wYk5pVnAzeHVEN0pzaTAtem9ZUlVYdm8wdmhfbndWTXlCRThsZndCXzBFX2xEN0pYRHlFTFp6SF9G",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Floor Covering News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYndDMzIwLWtfUHBiRTY0eXhac09Nb2pSMmFYcS1JNEJsRm5DSjBHOVZyU3RtLUhZUmFDak1FZmE4ZUdobEw4Nk04UzRiWFlsMnhqbkU1SjZlQXoxMFF1LUlCdGdjYkJzTk0yRVZfeHlKV0p6RTZqM2tUVExQdmlGR2l4d2ttUmM0WTNN?oc=5",
-    "urlSlug": null,
-    "title": "Tarkett earns Cradle to Cradle Silver certification",
-    "summary": "",
-    "publishedAt": "2026-11-10T20:05:39.000Z",
-    "categories": [],
-    "guid": "CBMiiwFBVV95cUxNYndDMzIwLWtfUHBiRTY0eXhac09Nb2pSMmFYcS1JNEJsRm5DSjBHOVZyU3RtLUhZUmFDak1FZmE4ZUdobEw4Nk04UzRiWFlsMnhqbkU1SjZlQXoxMFF1LUlCdGdjYkJzTk0yRVZfeHlKV0p6RTZqM2tUVExQdmlGR2l4d2ttUmM0WTNN",
-    "searchedLabel": "cradle-to-cradle",
-    "matches": [
-      {
-        "labelId": "cradle-to-cradle",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Cradle to Cradle"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Floor Covering News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5M2FzbTR2YjVrYmViMnIzRm1uOXA4eEt6dm5TakoxR0RrN3dyeEY1YmRFNjRqaWVGdWVpRnFSRk5MZEVzLVVmcXFfWm10NVdBdk9aSVhvdTRHNms2SkhKZ1BEdW9zREtOUVoxaGFvbnlycXZQa1pXY0dyaw?oc=5",
-    "urlSlug": null,
-    "title": "Florim USA earns B Corp recertification",
-    "summary": "",
-    "publishedAt": "2026-11-10T20:01:56.000Z",
-    "categories": [],
-    "guid": "CBMie0FVX3lxTFA5M2FzbTR2YjVrYmViMnIzRm1uOXA4eEt6dm5TakoxR0RrN3dyeEY1YmRFNjRqaWVGdWVpRnFSRk5MZEVzLVVmcXFfWm10NVdBdk9aSVhvdTRHNms2SkhKZ1BEdW9zREtOUVoxaGFvbnlycXZQa1pXY0dyaw",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp"
-      }
-    ],
-    "fetchedAt": "2026-11-11T14:40:28.412Z"
   }
 ]
