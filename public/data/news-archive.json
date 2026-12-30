@@ -1,6 +1,59 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Fish Farmer",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KYzdQRHBMUTVUX2Y4a0J6cjB4QWUyVHpNazl0ckh4c0c2TzVvRjB2MUItYTl6N09LTEtfWXJGRl90ZlNyMjl5akF4cmRpTTFVVldVRDdsa19ZcXJVSnNqMkFybmg0MzM2VFdTMUpLSF9VV3RwWEpwNFdn?oc=5",
+    "urlSlug": null,
+    "title": "News - Norcod secures first ASC certification for farmed cod",
+    "summary": "",
+    "publishedAt": "2026-12-30T08:56:46.000Z",
+    "categories": [],
+    "guid": "CBMiekFVX3lxTE9KYzdQRHBMUTVUX2Y4a0J6cjB4QWUyVHpNazl0ckh4c0c2TzVvRjB2MUItYTl6N09LTEtfWXJGRl90ZlNyMjl5akF4cmRpTTFVVldVRDdsa19ZcXJVSnNqMkFybmg0MzM2VFdTMUpLSF9VV3RwWEpwNFdn",
+    "searchedLabel": "asc",
+    "matches": [
+      {
+        "labelId": "asc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "ASC"
+      }
+    ],
+    "fetchedAt": "2026-12-30T14:39:31.191Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "openPR.com",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmpIVDlOYnU2YkxfbklHYVJIaEl4R0d1bmhfR2w0NUVLbV9IR1BWcHVYc0NFeTJ4ajNKQ3BUM0ZpZE1GRXl3dV9qWkh6dlFnYWxOcUJId3V3clBXLVREMFlvaXZ1dzBuU0JabVJJeEpVNGM2MWRiRVhRV3BLZVl5U0xPaTVYaXZRZ09jTjhMUy01dVlKd1dGdzBB?oc=5",
+    "urlSlug": null,
+    "title": "PEFC & FSC Traceable Sourcing: Inside JIKEWOOD, a Professional Okoume Plywood Factory for Lightweight RVs",
+    "summary": "",
+    "publishedAt": "2026-12-30T02:14:04.000Z",
+    "categories": [],
+    "guid": "CBMimgFBVV95cUxNNmpIVDlOYnU2YkxfbklHYVJIaEl4R0d1bmhfR2w0NUVLbV9IR1BWcHVYc0NFeTJ4ajNKQ3BUM0ZpZE1GRXl3dV9qWkh6dlFnYWxOcUJId3V3clBXLVREMFlvaXZ1dzBuU0JabVJJeEpVNGM2MWRiRVhRV3BLZVl5U0xPaTVYaXZRZ09jTjhMUy01dVlKd1dGdzBB",
+    "searchedLabel": "pefc",
+    "matches": [
+      {
+        "labelId": "fsc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "FSC"
+      },
+      {
+        "labelId": "pefc",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "PEFC"
+      }
+    ],
+    "fetchedAt": "2026-12-30T14:39:31.191Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Odisha Bytes",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0NGNmdudGpSQThkUFctX3Rsd3lpQUlOUHoyN05CeGtQVXR3NU5VaTRhN2kybXBKNmFjVlJZUHZBZzI0RE1SckdnekVYUTV2ZXZhdklXUWN2aXBfNmVjZ2ZkU1FsTktIdDRBMllDM0ZXanotZ1gtdmFJOWx3bnRoLTJac1ZKcU1oemViM3FFZGNRbl9WR0p3WXJRSXJReGhDQk41ZndZVk9BZ0VrcEpNZGRn0gG3AUFVX3lxTE5EU3h0M25rdm9OenFFSkljUEdZbTJiMm9DM1hTNDVnai15Z28yTWF3dTRmNXV4Z0NNcHFnM05YSGx2Q29kOXlaMDFfQl9EcC1ZM25ZUlVLcjhWVllMUERRUGxQTTZCNW9MbzdwdUdUQ0NEaGtwdHd1QWpwUGZrc3JKdDlFTkNfb1FRbG10T0Y2bFpWNnpjNjU1TlZ1enJtd2sxU1NLSllGQ21rREQ2bl9hTG9ONXdsRQ?oc=5",
@@ -67,6 +120,29 @@
       }
     ],
     "fetchedAt": "2026-12-29T15:20:44.358Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "EIN News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRk02MU9yd2dlZXZPQjIyT3NCdjAxYzlZYzB1dHhRUnVHTERqSS1MYjZ0YTI3YXVPLUh4ejdhM0RxajN0NklNVkpaaE5BRXNXempGc3h4ZGJLSDJZb0ZfM3Vld1FwUGF6aDQ0YjhKckFibGVNVzhvUGNhWHdoWk96TVNaNll0a2xSaGJGbFpBTll5dzduNjBmUDdiVlg4YmYxd0pRNnUxRXV6WEl5WEFaQWFCTlg1dGYxaTFpV0IzZVNYRFBK?oc=5",
+    "urlSlug": null,
+    "title": "How to Source OEKO-TEX Compliant Faux Fur Fabric from China: A Complete Buyer’s Guide",
+    "summary": "",
+    "publishedAt": "2026-12-29T09:06:00.000Z",
+    "categories": [],
+    "guid": "CBMixAFBVV95cUxPRk02MU9yd2dlZXZPQjIyT3NCdjAxYzlZYzB1dHhRUnVHTERqSS1MYjZ0YTI3YXVPLUh4ejdhM0RxajN0NklNVkpaaE5BRXNXempGc3h4ZGJLSDJZb0ZfM3Vld1FwUGF6aDQ0YjhKckFibGVNVzhvUGNhWHdoWk96TVNaNll0a2xSaGJGbFpBTll5dzduNjBmUDdiVlg4YmYxd0pRNnUxRXV6WEl5WEFaQWFCTlg1dGYxaTFpV0IzZVNYRFBK",
+    "searchedLabel": "oeko-tex",
+    "matches": [
+      {
+        "labelId": "oeko-tex",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Oeko-Tex"
+      }
+    ],
+    "fetchedAt": "2026-12-30T14:39:31.191Z"
   },
   {
     "outletId": "google-news",
@@ -350,6 +426,29 @@
       }
     ],
     "fetchedAt": "2026-12-25T14:12:30.758Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Democrat and Chronicle",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQllpMmNPNExtVVY4UFVJT1FTdTF2NXRrXzRobDVvVEQxN2NLRXV6WjdxMEY4TWpEWGlVTTEtZEVVVlBQRkVocEZ6SVhpRG4wWUxXVlZBNXBYcDJPMjFURTNoZERIcmJaNW02cklJSmYtYkl0N0ZEM0N6Z093aUp3ZTd6VXBoOTE4N1dhME91UXYtTVFCZXpxaXl1VHpXbW9lZGQ5c2FkOGJBRDlWSEpiMHhZYkxFT0YzYXZiZ3BCUHZsb3JoZGlBNGx6V1pGWVpUcld1cFVBZmpCRXpFSEw4akZaeEt4M1k?oc=5",
+    "urlSlug": null,
+    "title": "Green Globe Gold Certification Awarded to Amsterdam Conference Centre Beurs van Berlage",
+    "summary": "",
+    "publishedAt": "2026-12-24T14:39:15.000Z",
+    "categories": [],
+    "guid": "CBMi5wFBVV95cUxOQllpMmNPNExtVVY4UFVJT1FTdTF2NXRrXzRobDVvVEQxN2NLRXV6WjdxMEY4TWpEWGlVTTEtZEVVVlBQRkVocEZ6SVhpRG4wWUxXVlZBNXBYcDJPMjFURTNoZERIcmJaNW02cklJSmYtYkl0N0ZEM0N6Z093aUp3ZTd6VXBoOTE4N1dhME91UXYtTVFCZXpxaXl1VHpXbW9lZGQ5c2FkOGJBRDlWSEpiMHhZYkxFT0YzYXZiZ3BCUHZsb3JoZGlBNGx6V1pGWVpUcld1cFVBZmpCRXpFSEw4akZaeEt4M1k",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-30T14:39:31.191Z"
   },
   {
     "outletId": "google-news",
@@ -9237,97 +9336,5 @@
       }
     ],
     "fetchedAt": "2026-11-22T14:49:32.802Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "DD News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDlHcXNweTV0NHYzV0FoQ0dXRFkxWGM5UHR5QlV6VGxoZ3hacno0NmpwV0gtZmtma2VINWx4b0JfX1NPU3pzMm5CWVJIZVY3VTExekdUTWFMYXJHS0FJQTY0eW9jVWt6MUJTampUVUdPUkUtSFQyTU8yODJsbFR4VVdXdlkxLWxlQ19lUzhmTWh6SW1pb29mNk1WY2hSQzJZZzg4Sjhjcw?oc=5",
-    "urlSlug": null,
-    "title": "Maharashtra’s Shrivardhan beach gets ‘Blue Flag’ tag after 2-year effort: Minister",
-    "summary": "",
-    "publishedAt": "2026-11-12T06:14:32.000Z",
-    "categories": [],
-    "guid": "CBMipwFBVV95cUxOeDlHcXNweTV0NHYzV0FoQ0dXRFkxWGM5UHR5QlV6VGxoZ3hacno0NmpwV0gtZmtma2VINWx4b0JfX1NPU3pzMm5CWVJIZVY3VTExekdUTWFMYXJHS0FJQTY0eW9jVWt6MUJTampUVUdPUkUtSFQyTU8yODJsbFR4VVdXdlkxLWxlQ19lUzhmTWh6SW1pb29mNk1WY2hSQzJZZzg4Sjhjcw",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "The Jerusalem Post",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSGNqbXZsdGNpeW9JTDU1VExZbEhySlpQYjUydmpJSmNyLTUzTW84WnFfVmMxTDJxS2xMVzBpOHlaUnpFYklvNkpVUGExekRWbXR0YnJQSDNMMUN5cGZSLUp1ZG1LTUp6MEdNemlLa0ZrZC1nWEE?oc=5",
-    "urlSlug": null,
-    "title": "Ritz-Carlton Herzliya earns Green Key certification for 2027",
-    "summary": "",
-    "publishedAt": "2026-11-12T04:30:55.000Z",
-    "categories": [],
-    "guid": "CBMidkFVX3lxTE9FSGNqbXZsdGNpeW9JTDU1VExZbEhySlpQYjUydmpJSmNyLTUzTW84WnFfVmMxTDJxS2xMVzBpOHlaUnpFYklvNkpVUGExekRWbXR0YnJQSDNMMUN5cGZSLUp1ZG1LTUp6MEdNemlLa0ZrZC1nWEE",
-    "searchedLabel": "green-key",
-    "matches": [
-      {
-        "labelId": "green-key",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Key"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "RGE (Royal Golden Eagle) Group",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFRCTVlYaU96UU9OczlMWTlwR2twRjBsVFRwY3VuQUdUUEd4ZFZZUVZZanVVWHpldkQyc0d5NWhwUkNYc3NEWG9GR3ZVTWxweXhHTnFKNnRVNF9XMW15ZmNla21fYWYwOTU3aDNIZFY5LUJUQ3VGdWRQLVUzdWZRM1dFcG9YNFVVd3pQTHRaeVhVOEZINzNZTVhrbXlEaFkyeVJBNjV1QVk?oc=5",
-    "urlSlug": null,
-    "title": "APRIL Group achieves PEFC Sustainable Forest Management Certification",
-    "summary": "",
-    "publishedAt": "2026-11-11T18:42:57.000Z",
-    "categories": [],
-    "guid": "CBMiqAFBVV95cUxQdFRCTVlYaU96UU9OczlMWTlwR2twRjBsVFRwY3VuQUdUUEd4ZFZZUVZZanVVWHpldkQyc0d5NWhwUkNYc3NEWG9GR3ZVTWxweXhHTnFKNnRVNF9XMW15ZmNla21fYWYwOTU3aDNIZFY5LUJUQ3VGdWRQLVUzdWZRM1dFcG9YNFVVd3pQTHRaeVhVOEZINzNZTVhrbXlEaFkyeVJBNjV1QVk",
-    "searchedLabel": "pefc",
-    "matches": [
-      {
-        "labelId": "pefc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "PEFC"
-      }
-    ],
-    "fetchedAt": "2026-11-22T14:49:32.802Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "RGE (Royal Golden Eagle) Group",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmZYeHhMMnpsY3htdXRQLUhNUGtpTFVRQ1VJODRlQWItNTF3SGJHSVd4UnNaa0FkcHFjVENJQm9ESnpXd0hTSTVPT09URTE2TzNac1JudDNSVDZmN3pqOUt1M2VJQ3RmaVNKZjVOYloyLXd0bGYtQmgyMVNqdjFrR0ZpVVhCZmE4SFFXdXdULWhaNGQwckxVQ0FlcklTcjlkeDhiOTFSRzBmRGp3RVRvTjlGZk94R0RWcU5RRQ?oc=5",
-    "urlSlug": null,
-    "title": "Asia Symbol’s PaperOne copy paper gets world’s first CFCC and PEFC certification logos",
-    "summary": "",
-    "publishedAt": "2026-11-11T16:23:48.000Z",
-    "categories": [],
-    "guid": "CBMivAFBVV95cUxNMmZYeHhMMnpsY3htdXRQLUhNUGtpTFVRQ1VJODRlQWItNTF3SGJHSVd4UnNaa0FkcHFjVENJQm9ESnpXd0hTSTVPT09URTE2TzNac1JudDNSVDZmN3pqOUt1M2VJQ3RmaVNKZjVOYloyLXd0bGYtQmgyMVNqdjFrR0ZpVVhCZmE4SFFXdXdULWhaNGQwckxVQ0FlcklTcjlkeDhiOTFSRzBmRGp3RVRvTjlGZk94R0RWcU5RRQ",
-    "searchedLabel": "pefc",
-    "matches": [
-      {
-        "labelId": "pefc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "PEFC"
-      }
-    ],
-    "fetchedAt": "2026-11-21T14:53:32.492Z"
   }
 ]
