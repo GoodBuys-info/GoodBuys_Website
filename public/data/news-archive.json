@@ -1,6 +1,128 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "Apparel Resources",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVg0ai11SzBSeDc1SXhSUDNOYnozZkFsbHd5amNtVmJoV3loanFEdHJKeFQ5cFlDVHFxdkJyNHVuTDdqTmNial9NMmgxaFpVNTI0ZUpXZ2V6VDQyYkh4VnlIQk9Ocjh4X0FVR0dzTGpMeUFleGNyMWdqc25ULUU1TnRCdmsza3RYRlI4MzBGM1o0N0pYUkhUWkN0ZG5NUTFoOEZqaXR1ZWxRLWVqQ0tnakpNcDB0eDZybHo0OXAxdWpSSTFuX1Q2Wmt6Z2lEMmJfV2dOdG5qR05rdDk0?oc=5",
+    "urlSlug": null,
+    "title": "Textile Exchange’s Materials Matter Standard to Replace GRS, RCS, RWS, RMS and RAS Certifications",
+    "summary": "",
+    "publishedAt": "2026-12-31T14:18:34.000Z",
+    "categories": [],
+    "guid": "CBMi3AFBVV95cUxORVg0ai11SzBSeDc1SXhSUDNOYnozZkFsbHd5amNtVmJoV3loanFEdHJKeFQ5cFlDVHFxdkJyNHVuTDdqTmNial9NMmgxaFpVNTI0ZUpXZ2V6VDQyYkh4VnlIQk9Ocjh4X0FVR0dzTGpMeUFleGNyMWdqc25ULUU1TnRCdmsza3RYRlI4MzBGM1o0N0pYUkhUWkN0ZG5NUTFoOEZqaXR1ZWxRLWVqQ0tnakpNcDB0eDZybHo0OXAxdWpSSTFuX1Q2Wmt6Z2lEMmJfV2dOdG5qR05rdDk0",
+    "searchedLabel": "rws",
+    "matches": [
+      {
+        "labelId": "rws",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "RWS"
+      },
+      {
+        "labelId": "global-recycled-standard",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "GRS"
+      }
+    ],
+    "fetchedAt": "2026-12-31T14:50:10.979Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Caribbean Today",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3BhM01KdjNRcEdka3hIcjZJRTJSUE9uNVJPTFFZVXltelM2ZE5MbEQ4TzI3dGt6UmljZ3BxeDJzNFV2dV9MdHRVQ0VfVWxGS3UweGkwSjFSQlppUUlIY090LWtHN01vUkVrOUFJMzczUTkwTTFCUXRHVkxhZVpZZXNsdk1RbVRDUDFQcGhjZy1lclpORVkzMnRYalM1Y1E3eVBsRUZGWjF0Zms4V0E?oc=5",
+    "urlSlug": null,
+    "title": "Spice Island Beach Resort Achieves Green Globe Platinum Status",
+    "summary": "",
+    "publishedAt": "2026-12-31T12:51:01.000Z",
+    "categories": [],
+    "guid": "CBMirgFBVV95cUxQb3BhM01KdjNRcEdka3hIcjZJRTJSUE9uNVJPTFFZVXltelM2ZE5MbEQ4TzI3dGt6UmljZ3BxeDJzNFV2dV9MdHRVQ0VfVWxGS3UweGkwSjFSQlppUUlIY090LWtHN01vUkVrOUFJMzczUTkwTTFCUXRHVkxhZVpZZXNsdk1RbVRDUDFQcGhjZy1lclpORVkzMnRYalM1Y1E3eVBsRUZGWjF0Zms4V0E",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2026-12-31T14:50:10.979Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Vietnam.vn",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ05QZVl3b0ZUb3Y4Ql9uV2xZM1hFeTFhSU1QbGQyZjdKejVXeGw4QUFEY0VVaWdMMWVkNVF2am1fZUlkdkNuVllMdlVwMWVCcndsYWpUQk43QXlXa1piUGtTenJvWXNuR08wbXptNkNzTzVXU2lIU1ZsSHdxNmgtU2ZsLUxfNmNlQlljbDU0WTFydGhPVzZpeF9mWHh5UkJXZ091alVNcnFjUWZNNWlzaWppRGJ3Y0c5UUpVX2M5VDE?oc=5",
+    "urlSlug": null,
+    "title": "Simexco Daklak receives Rainforest Alliance Certification – the first regenerative agriculture certification in Vietnam.",
+    "summary": "",
+    "publishedAt": "2026-12-31T10:59:36.000Z",
+    "categories": [],
+    "guid": "CBMiwAFBVV95cUxPZ05QZVl3b0ZUb3Y4Ql9uV2xZM1hFeTFhSU1QbGQyZjdKejVXeGw4QUFEY0VVaWdMMWVkNVF2am1fZUlkdkNuVllMdlVwMWVCcndsYWpUQk43QXlXa1piUGtTenJvWXNuR08wbXptNkNzTzVXU2lIU1ZsSHdxNmgtU2ZsLUxfNmNlQlljbDU0WTFydGhPVzZpeF9mWHh5UkJXZ091alVNcnFjUWZNNWlzaWppRGJ3Y0c5UUpVX2M5VDE",
+    "searchedLabel": "rainforest-alliance",
+    "matches": [
+      {
+        "labelId": "rainforest-alliance",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Rainforest Alliance"
+      }
+    ],
+    "fetchedAt": "2026-12-31T14:50:10.979Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "yespress.io",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CZ1B5cG5OcTRteTl5aWl3azkyaDZYR2dMN2htOENINl93TnlINHJPRDlTZEhxWnQ4UUh2elluQm1FQkdfejBqbUFtQnI?oc=5",
+    "urlSlug": null,
+    "title": "Giorgio De Nardi - Founder and CEO, Aton B Corp",
+    "summary": "",
+    "publishedAt": "2026-12-31T09:06:22.000Z",
+    "categories": [],
+    "guid": "CBMiTEFVX3lxTE5CZ1B5cG5OcTRteTl5aWl3azkyaDZYR2dMN2htOENINl93TnlINHJPRDlTZEhxWnQ4UUh2elluQm1FQkdfejBqbUFtQnI",
+    "searchedLabel": "b-corp",
+    "matches": [
+      {
+        "labelId": "b-corp",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "B Corp"
+      }
+    ],
+    "fetchedAt": "2026-12-31T14:50:10.979Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "NewsBreak: Local News & Alerts",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMWFEajRxT0V1M1hXUHprdmxLVHFvTnpaQkt2eDUzaGg3VFdfeWE5dS1pWXllbE1seWhtTlpkN3ZyenluTFFkdUExLXR3b290UkdaVzBtM2pPNXNuTzB5THdfOVBDTE94MXNzclNHSUVjYkEzbmlpMGxiczRyZ1JiTXJMR3g5TGV3czBaNTQ1RVVnbzFCRzVwbzlKRi1TYWF1eldkeFV2TklfVVFvQ3RDd0k5cU9zQml0Q3VfRGRMS3hUNlJ4LXNQaDFrQWtnM1R4SjV5RkU1WmQ?oc=5",
+    "urlSlug": null,
+    "title": "8 Numbers From EPA WaterSense That Explain Where Your Water Bill Goes",
+    "summary": "",
+    "publishedAt": "2026-12-30T23:00:10.000Z",
+    "categories": [],
+    "guid": "CBMi2AFBVV95cUxQMWFEajRxT0V1M1hXUHprdmxLVHFvTnpaQkt2eDUzaGg3VFdfeWE5dS1pWXllbE1seWhtTlpkN3ZyenluTFFkdUExLXR3b290UkdaVzBtM2pPNXNuTzB5THdfOVBDTE94MXNzclNHSUVjYkEzbmlpMGxiczRyZ1JiTXJMR3g5TGV3czBaNTQ1RVVnbzFCRzVwbzlKRi1TYWF1eldkeFV2TklfVVFvQ3RDd0k5cU9zQml0Q3VfRGRMS3hUNlJ4LXNQaDFrQWtnM1R4SjV5RkU1WmQ",
+    "searchedLabel": "watersense",
+    "matches": [
+      {
+        "labelId": "watersense",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "WaterSense"
+      }
+    ],
+    "fetchedAt": "2026-12-31T14:50:10.979Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Fish Farmer",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KYzdQRHBMUTVUX2Y4a0J6cjB4QWUyVHpNazl0ckh4c0c2TzVvRjB2MUItYTl6N09LTEtfWXJGRl90ZlNyMjl5akF4cmRpTTFVVldVRDdsa19ZcXJVSnNqMkFybmg0MzM2VFdTMUpLSF9VV3RwWEpwNFdn?oc=5",
@@ -21,6 +143,29 @@
       }
     ],
     "fetchedAt": "2026-12-30T14:39:31.191Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "www.stonex.com",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQemxRUnl6UlpNVHRKZ3M4QkQtSzhRTlNSX2dSdlF6TXphNlJxQnN0ZzkyRHdHZG0xVzRtMWVfbElBM29EVGNpZVAyT21FNjdrc0phZktSSi1Xc0RGRDAtUlZxU1U4dkNMTVVPdGZFeHhQS0hxaU5JMHpEVDUzc0FnQU02ZFNmYjFBaTVlV1lJdGwtMVhDRGJ4clBvTVF1Y18tSU9LUlBPVmpuMkZWVGRJT1ZXZXBhZlZLeUxtUW4xMGI4WDM1UmI4Z1hPazV4UWk1U3NmRnVaNHVCUjVjUGtJ?oc=5",
+    "urlSlug": null,
+    "title": "Kirin Holdings Initiates Supporting Coffee Plantations in Vietnam to Gain Rainforest Alliance Certification",
+    "summary": "",
+    "publishedAt": "2026-12-30T08:34:36.000Z",
+    "categories": [],
+    "guid": "CBMi3wFBVV95cUxQemxRUnl6UlpNVHRKZ3M4QkQtSzhRTlNSX2dSdlF6TXphNlJxQnN0ZzkyRHdHZG0xVzRtMWVfbElBM29EVGNpZVAyT21FNjdrc0phZktSSi1Xc0RGRDAtUlZxU1U4dkNMTVVPdGZFeHhQS0hxaU5JMHpEVDUzc0FnQU02ZFNmYjFBaTVlV1lJdGwtMVhDRGJ4clBvTVF1Y18tSU9LUlBPVmpuMkZWVGRJT1ZXZXBhZlZLeUxtUW4xMGI4WDM1UmI4Z1hPazV4UWk1U3NmRnVaNHVCUjVjUGtJ",
+    "searchedLabel": "rainforest-alliance",
+    "matches": [
+      {
+        "labelId": "rainforest-alliance",
+        "bucket": "SAFE",
+        "tier": "text-substring",
+        "where": "title",
+        "matchedText": "Rainforest Alliance"
+      }
+    ],
+    "fetchedAt": "2026-12-31T14:50:10.979Z"
   },
   {
     "outletId": "google-news",
@@ -9198,143 +9343,5 @@
       }
     ],
     "fetchedAt": "2026-11-15T14:14:02.984Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Liverpool Chamber of Commerce",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY1diZll0SlhWOExmZVRtMnh6dEtUWk5XcDBMTWJLZk1YeEtaQTBBRzlqNDNGdnY4dzRMd1pOWTlIamNLY1hlMXRnNWcyVWppUDUzcUd6U0hRcEtOUVFyUFBzSF80Ukh2elc3WlBvR2c3VVpBcXFGUVp6eTZxTGFsNzJMcHdVZW5FaGx1NnFIeVJuYkJUQ0Q2aXhhazlYcmxETTlLZWlyMGt6ZlRHMVh3Ql9YVVFLODByandNQ3Q0SEc4S0s2TER0eHNoUVV1MXdQTGJpTGExU1I?oc=5",
-    "urlSlug": null,
-    "title": "Wirral-based Aaron & Partners joins exclusive group of UK law firms with B Corp certification",
-    "summary": "",
-    "publishedAt": "2026-11-12T08:58:05.000Z",
-    "categories": [],
-    "guid": "CBMi2AFBVV95cUxOY1diZll0SlhWOExmZVRtMnh6dEtUWk5XcDBMTWJLZk1YeEtaQTBBRzlqNDNGdnY4dzRMd1pOWTlIamNLY1hlMXRnNWcyVWppUDUzcUd6U0hRcEtOUVFyUFBzSF80Ukh2elc3WlBvR2c3VVpBcXFGUVp6eTZxTGFsNzJMcHdVZW5FaGx1NnFIeVJuYkJUQ0Q2aXhhazlYcmxETTlLZWlyMGt6ZlRHMVh3Ql9YVVFLODByandNQ3Q0SEc4S0s2TER0eHNoUVV1MXdQTGJpTGExU1I",
-    "searchedLabel": "b-corp",
-    "matches": [
-      {
-        "labelId": "b-corp",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "B Corp Certification"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Curly Tales",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVHRXODFGdm1ybUxFdElwQmFVa0Z3WE5FT21iUFBJS1d3cmJiQzRKQVUtMHprRTJFcWpzUGh0UzZkem5ZU0xFYXFGbElMcDN5NlU2dVFWZzJBR0JNOTNvYjRRVmtNY0E0ZlRWQnliZzJVNDVXTWN1RjdUaXE4WUR5MnFYcElMb1ZtUjUzZUtkSzJFUk9MZnA3RUhVUDhaSVJzUVI4VjNIbFZGcVdETnRaNFNGWDYtT0o3X3JJelpHMEdtMUhKQnfSAcsBQVVfeXFMT2xqREsyeGxMeUFPWmNTcmxUY0hoSkFEZFd1Qi1BQ1FXTGd0d3hidXM0Ty03WERyRUJNajJuZXlBeFI4MnNDaXBjbTIwNjFDVm1mTkN5YzRHRkFVSnNZMjBuY3g1UjVkbDdDNHp0cjI1dC1uY3V3QlJRTnZGZDY1SW9rclFPX29QTWMzcmE5SHhjZldCVWxEUGNQeUV5MHo4dTVaMlBZYnplRS0yQzA2aEQ5UHE0bVlqeXhXMVQ0cllRT0tfLXpIbVd1RGM?oc=5",
-    "urlSlug": null,
-    "title": "Maharashtra Gets 1st Blue Flag Beach Recognition; THESE 3 Konkan Beaches Earn Global Status",
-    "summary": "",
-    "publishedAt": "2026-11-12T08:53:45.000Z",
-    "categories": [],
-    "guid": "CBMixgFBVV95cUxOVHRXODFGdm1ybUxFdElwQmFVa0Z3WE5FT21iUFBJS1d3cmJiQzRKQVUtMHprRTJFcWpzUGh0UzZkem5ZU0xFYXFGbElMcDN5NlU2dVFWZzJBR0JNOTNvYjRRVmtNY0E0ZlRWQnliZzJVNDVXTWN1RjdUaXE4WUR5MnFYcElMb1ZtUjUzZUtkSzJFUk9MZnA3RUhVUDhaSVJzUVI4VjNIbFZGcVdETnRaNFNGWDYtT0o3X3JJelpHMEdtMUhKQnfSAcsBQVVfeXFMT2xqREsyeGxMeUFPWmNTcmxUY0hoSkFEZFd1Qi1BQ1FXTGd0d3hidXM0Ty03WERyRUJNajJuZXlBeFI4MnNDaXBjbTIwNjFDVm1mTkN5YzRHRkFVSnNZMjBuY3g1UjVkbDdDNHp0cjI1dC1uY3V3QlJRTnZGZDY1SW9rclFPX29QTWMzcmE5SHhjZldCVWxEUGNQeUV5MHo4dTVaMlBZYnplRS0yQzA2aEQ5UHE0bVlqeXhXMVQ0cllRT0tfLXpIbVd1RGM",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "ASSETPHYSICS",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemh2STd5bTdlY19JVnR6bUhMSjlwV2F2NGllV1oyY3F3eE1icXZoaEYzZ19kVG40UUE3OVBSRW9wRUdpd0VidEdBbmRsNm1NOUY4NmhVOTZSRkVRYU5IalI2OTVfTHJuVmxFTE1yZ0duSGFkVkFhenVqSjgxUGgyZHQzT01JZk1faXExcFpldFlfLVY5MmFDZ0hYRmhvY3ZkWFZncHR1T2FzU1hVX0NIUA?oc=5",
-    "urlSlug": null,
-    "title": "Goldbeck supports the BREEAM certification of a revitalised logistics site for Scantum",
-    "summary": "",
-    "publishedAt": "2026-11-12T08:26:08.000Z",
-    "categories": [],
-    "guid": "CBMisAFBVV95cUxPemh2STd5bTdlY19JVnR6bUhMSjlwV2F2NGllV1oyY3F3eE1icXZoaEYzZ19kVG40UUE3OVBSRW9wRUdpd0VidEdBbmRsNm1NOUY4NmhVOTZSRkVRYU5IalI2OTVfTHJuVmxFTE1yZ0duSGFkVkFhenVqSjgxUGgyZHQzT01JZk1faXExcFpldFlfLVY5MmFDZ0hYRmhvY3ZkWFZncHR1T2FzU1hVX0NIUA",
-    "searchedLabel": "breeam",
-    "matches": [
-      {
-        "labelId": "breeam",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "BREEAM"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forest Stewardship Council (FSC)",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHp3LU8wMDc0dUpkUHJ0V2dIR0I2ZzE1eFlMUVpEMGd1LW9lbWhrQ3plam1Ic3VxZC1VeDF5M0VpTG8wTjdTZENiakRUNWhscUVtaTZLck8xeFZYQ2QyNF9WTW9iNnBsdGRQY0FoOEFYZEZDWWNFanNwX20xVDFMb3puMjR1ajNlZEV6TmU3NkVDX19hV0hpSnJ5b0lWZlVoT0JNUUF5YkNGMExOUzd6ZnNRcnM5YWc?oc=5",
-    "urlSlug": null,
-    "title": "Public consultation: Revision of the FSC Ecosystem Services Procedure guided by Motion 53/2021",
-    "summary": "",
-    "publishedAt": "2026-11-12T08:00:00.000Z",
-    "categories": [],
-    "guid": "CBMitwFBVV95cUxORHp3LU8wMDc0dUpkUHJ0V2dIR0I2ZzE1eFlMUVpEMGd1LW9lbWhrQ3plam1Ic3VxZC1VeDF5M0VpTG8wTjdTZENiakRUNWhscUVtaTZLck8xeFZYQ2QyNF9WTW9iNnBsdGRQY0FoOEFYZEZDWWNFanNwX20xVDFMb3puMjR1ajNlZEV6TmU3NkVDX19hV0hpSnJ5b0lWZlVoT0JNUUF5YkNGMExOUzd6ZnNRcnM5YWc",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-14T13:45:33.144Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Forest Stewardship Council (FSC)",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkJyLU5rX3duVDVqS2VYTU9KcE5od0JEUEszNVhlNmpQSTczcHoyOTdpQlZHXzJtcDVLdE5qVWFudWdFbGRpYW9oSm50QmFmbzV0aC1wSTBZeEgtazR5OTVuY05uZmVUSHRxNFJ3eXplcndHMzFuT1NOeUJOTzZWZFVxeEVpNGRaUnkxR2Y4bm10ejdLTVFIdjVDeEI0QUdvamU0OG5tSnFlZDdEUVVlYjdpcWhac1k?oc=5",
-    "urlSlug": null,
-    "title": "Public consultation: Revision of the FSC Ecosystem Services Procedure guided by Motion 53/2021",
-    "summary": "",
-    "publishedAt": "2026-11-12T08:00:00.000Z",
-    "categories": [],
-    "guid": "CBMitwFBVV95cUxOZkJyLU5rX3duVDVqS2VYTU9KcE5od0JEUEszNVhlNmpQSTczcHoyOTdpQlZHXzJtcDVLdE5qVWFudWdFbGRpYW9oSm50QmFmbzV0aC1wSTBZeEgtazR5OTVuY05uZmVUSHRxNFJ3eXplcndHMzFuT1NOeUJOTzZWZFVxeEVpNGRaUnkxR2Y4bm10ejdLTVFIdjVDeEI0QUdvamU0OG5tSnFlZDdEUVVlYjdpcWhac1k",
-    "searchedLabel": "fsc",
-    "matches": [
-      {
-        "labelId": "fsc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "FSC"
-      }
-    ],
-    "fetchedAt": "2026-11-15T14:14:02.984Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "CropGPT",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlUtX3pvQWFlUEpNVzVPMHVaZl9UdU0yb01OWHRlVXFvaXgxZ1dTeEZ0eXotRGpacjFNYlphZjlyRXpaRXBxR2xhcTMxd0dQVmx5ckNOYzd4d09mUDczX2lLaEd3NDQtbkVVNzBGRzVUcXItX1podFhhMEtab2JJWDJPZEsyZ2dmZHpvejhmN2YtSmJmQ00teEpRYmVJWk9Vb2I5cF91MA?oc=5",
-    "urlSlug": null,
-    "title": "Rainforest Alliance Urges Ghanaian Cocoa Farmers to Plant Trees Against El Niño Risks",
-    "summary": "",
-    "publishedAt": "2026-11-12T08:00:00.000Z",
-    "categories": [],
-    "guid": "CBMipwFBVV95cUxPNlUtX3pvQWFlUEpNVzVPMHVaZl9UdU0yb01OWHRlVXFvaXgxZ1dTeEZ0eXotRGpacjFNYlphZjlyRXpaRXBxR2xhcTMxd0dQVmx5ckNOYzd4d09mUDczX2lLaEd3NDQtbkVVNzBGRzVUcXItX1podFhhMEtab2JJWDJPZEsyZ2dmZHpvejhmN2YtSmJmQ00teEpRYmVJWk9Vb2I5cF91MA",
-    "searchedLabel": "rainforest-alliance",
-    "matches": [
-      {
-        "labelId": "rainforest-alliance",
-        "bucket": "SAFE",
-        "tier": "text-substring",
-        "where": "title",
-        "matchedText": "Rainforest Alliance"
-      }
-    ],
-    "fetchedAt": "2026-11-22T14:49:32.802Z"
   }
 ]
