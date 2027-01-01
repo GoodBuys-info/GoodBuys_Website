@@ -1,6 +1,29 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "The Hans India",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREFsS3U3RGFoRDA0Z2g1Nk1QTy01OGxrcU8wMXF3RUhKaC1IZjBkSnpzRzNONmk4THRxV093VWpUQU5WVjB5YnZaVk4wckx1Q0xDa1FKUm83dlhPQjdQTmZoT0p1VXBad0NCam5pUnhzeFNFTHVNck9tbG1CbkVtQjVlYWw1SWwxZXdTTlFnaDliNEZNMXo4U0xDc0owNGk5NGtlRllZbUdmNGcyVkYtY01xTXRTamVJMkhYRzZHMHFNWGxyT3hKQUVCMmtoYmIz0gHWAUFVX3lxTE0wLUhMeWVnQ2ZlMUtrY2d2bFVpVWliY2swZjBVQkJ0MzdXYnJJU2xJYXJSR1dSNFB0WmZYeDc1Z3BfWk9rcUtlQ1JRUkI4SVAyS3Y2ZUw0MmhadDRVRWtRcnNxZHpFU2h2OXBqYko1V1E5LWtvSFM3V3pFRUZabVdMZFpBajZfUVMwZGxpeHRuUmpaWkFSVWtoREVVY2Q2eW5uVzBDVDF0RmxEMUdHWHF3WVpmMVA0TE5SNEU1MHRNZkpNanRFT2Ezd3NET3RpdUlPcDdyeFE?oc=5",
+    "urlSlug": null,
+    "title": "Gujarat’s only Blue Flag beach gets Rs 102 crore makeover with new tourist facilities",
+    "summary": "",
+    "publishedAt": "2026-12-31T22:52:26.000Z",
+    "categories": [],
+    "guid": "CBMi0AFBVV95cUxNREFsS3U3RGFoRDA0Z2g1Nk1QTy01OGxrcU8wMXF3RUhKaC1IZjBkSnpzRzNONmk4THRxV093VWpUQU5WVjB5YnZaVk4wckx1Q0xDa1FKUm83dlhPQjdQTmZoT0p1VXBad0NCam5pUnhzeFNFTHVNck9tbG1CbkVtQjVlYWw1SWwxZXdTTlFnaDliNEZNMXo4U0xDc0owNGk5NGtlRllZbUdmNGcyVkYtY01xTXRTamVJMkhYRzZHMHFNWGxyT3hKQUVCMmtoYmIz0gHWAUFVX3lxTE0wLUhMeWVnQ2ZlMUtrY2d2bFVpVWliY2swZjBVQkJ0MzdXYnJJU2xJYXJSR1dSNFB0WmZYeDc1Z3BfWk9rcUtlQ1JRUkI4SVAyS3Y2ZUw0MmhadDRVRWtRcnNxZHpFU2h2OXBqYko1V1E5LWtvSFM3V3pFRUZabVdMZFpBajZfUVMwZGxpeHRuUmpaWkFSVWtoREVVY2Q2eW5uVzBDVDF0RmxEMUdHWHF3WVpmMVA0TE5SNEU1MHRNZkpNanRFT2Ezd3NET3RpdUlPcDdyeFE",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2027-01-01T15:16:27.018Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "Apparel Resources",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVg0ai11SzBSeDc1SXhSUDNOYnozZkFsbHd5amNtVmJoV3loanFEdHJKeFQ5cFlDVHFxdkJyNHVuTDdqTmNial9NMmgxaFpVNTI0ZUpXZ2V6VDQyYkh4VnlIQk9Ocjh4X0FVR0dzTGpMeUFleGNyMWdqc25ULUU1TnRCdmsza3RYRlI4MzBGM1o0N0pYUkhUWkN0ZG5NUTFoOEZqaXR1ZWxRLWVqQ0tnakpNcDB0eDZybHo0OXAxdWpSSTFuX1Q2Wmt6Z2lEMmJfV2dOdG5qR05rdDk0?oc=5",
@@ -28,6 +51,29 @@
       }
     ],
     "fetchedAt": "2026-12-31T14:50:10.979Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Vallarta Daily",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GbjhvMHVaWjJqa2taMWR6QXBZa0ZTbHFpcF9uYWk3UWpWaHRTSWhMRlYzcG1ER29xUTltMmZHNzU4VFJTcWRfMmpDanpxM3pmMk5PM0tST0NNQm8zLXV0cl9QenZWY0FHSnEzc3pUTWZvcmlLeEIwVg?oc=5",
+    "urlSlug": null,
+    "title": "What Puerto Vallarta’s Blue Flag Beach Certifications Mean for Residents in 2027",
+    "summary": "",
+    "publishedAt": "2026-12-31T13:42:59.000Z",
+    "categories": [],
+    "guid": "CBMieEFVX3lxTE9GbjhvMHVaWjJqa2taMWR6QXBZa0ZTbHFpcF9uYWk3UWpWaHRTSWhMRlYzcG1ER29xUTltMmZHNzU4VFJTcWRfMmpDanpxM3pmMk5PM0tST0NNQm8zLXV0cl9QenZWY0FHSnEzc3pUTWZvcmlLeEIwVg",
+    "searchedLabel": "blue-flag",
+    "matches": [
+      {
+        "labelId": "blue-flag",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Blue Flag"
+      }
+    ],
+    "fetchedAt": "2027-01-01T15:16:27.018Z"
   },
   {
     "outletId": "google-news",
@@ -9297,51 +9343,5 @@
       }
     ],
     "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Daily Mail",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzRiMXFRUUh2alZxUmpIb2NXWVA4RWNYdVQybW4wY3NEblhXQWxlczdSQTV1OU95ZzhCQXl4VDJORFNIQWpOV1djWko3YXVJaDF6T09DQTJXWXFuQkdvZndfMllmMHRHejJPYXo0aUNOZjk3bjc0NXM3SjNhZG8tTW9GaVRSd2V6M25CTGtyTXM4MjFwcjZUUUt2YXZ4ZDRGLWxuV29B?oc=5",
-    "urlSlug": null,
-    "title": "There are 45 beaches in Malaga with 'Blue Flag' status - these are the perfect ones for early winter sun",
-    "summary": "",
-    "publishedAt": "2026-11-12T11:37:26.000Z",
-    "categories": [],
-    "guid": "CBMipgFBVV95cUxOUzRiMXFRUUh2alZxUmpIb2NXWVA4RWNYdVQybW4wY3NEblhXQWxlczdSQTV1OU95ZzhCQXl4VDJORFNIQWpOV1djWko3YXVJaDF6T09DQTJXWXFuQkdvZndfMllmMHRHejJPYXo0aUNOZjk3bjc0NXM3SjNhZG8tTW9GaVRSd2V6M25CTGtyTXM4MjFwcjZUUUt2YXZ4ZDRGLWxuV29B",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-11-20T15:42:33.449Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Companion Life",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXJzODNhbEpWNjFSLUlaM3dlM2JOVTM0OHREZTh0RVF4OUlHZEJqeHhzRUU1bmZMT3phcW9TT19PUFl1TjhYVVkzRGUzNU5ScW4zZE1SNFFORldueHhIWFJ1Qi1MdjZMVU16SGRDUTRVYWVOR0xnNjVqeFhHdkRRM21qNlVaaTREbS11MXNqWVFxZw?oc=5",
-    "urlSlug": null,
-    "title": "Nestlé Purina PetCare Europe wins MSC UK Newcomer Award",
-    "summary": "",
-    "publishedAt": "2026-11-12T11:29:58.000Z",
-    "categories": [],
-    "guid": "CBMikgFBVV95cUxOcXJzODNhbEpWNjFSLUlaM3dlM2JOVTM0OHREZTh0RVF4OUlHZEJqeHhzRUU1bmZMT3phcW9TT19PUFl1TjhYVVkzRGUzNU5ScW4zZE1SNFFORldueHhIWFJ1Qi1MdjZMVU16SGRDUTRVYWVOR0xnNjVqeFhHdkRRM21qNlVaaTREbS11MXNqWVFxZw",
-    "searchedLabel": "msc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      }
-    ],
-    "fetchedAt": "2026-11-15T14:14:02.984Z"
   }
 ]
