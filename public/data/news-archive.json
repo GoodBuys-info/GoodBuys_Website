@@ -1,6 +1,29 @@
 [
   {
     "outletId": "google-news",
+    "outletName": "SolarQuarter",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOamgwVGRaWjEwSmRGY0NQX2FTUnJZT0pGM1VkdGViRFZwZ0thOTN2VXlWNC1yVlVRMDI2bUJXb2ZpWEJDR1FVMXAxX2JvMlhtSWlCSEE3elJsR2FLZFg2YlJiaDYyNk1OUG8zc3JWNWZzaWNNc2oxczNmeDZsdFNOZHIwT25uVkptaC1qMDdqNXQyWnNnbnJ6LXI3OTBpU1dzeHc?oc=5",
+    "urlSlug": null,
+    "title": "Gokin Solar Achieves SA8000 Social Accountability Certification",
+    "summary": "",
+    "publishedAt": "2027-01-02T06:58:55.000Z",
+    "categories": [],
+    "guid": "CBMiogFBVV95cUxOamgwVGRaWjEwSmRGY0NQX2FTUnJZT0pGM1VkdGViRFZwZ0thOTN2VXlWNC1yVlVRMDI2bUJXb2ZpWEJDR1FVMXAxX2JvMlhtSWlCSEE3elJsR2FLZFg2YlJiaDYyNk1OUG8zc3JWNWZzaWNNc2oxczNmeDZsdFNOZHIwT25uVkptaC1qMDdqNXQyWnNnbnJ6LXI3OTBpU1dzeHc",
+    "searchedLabel": "sa8000",
+    "matches": [
+      {
+        "labelId": "sa8000",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "SA8000"
+      }
+    ],
+    "fetchedAt": "2027-01-02T13:59:55.285Z"
+  },
+  {
+    "outletId": "google-news",
     "outletName": "The Hans India",
     "aggregator": "Google News",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREFsS3U3RGFoRDA0Z2g1Nk1QTy01OGxrcU8wMXF3RUhKaC1IZjBkSnpzRzNONmk4THRxV093VWpUQU5WVjB5YnZaVk4wckx1Q0xDa1FKUm83dlhPQjdQTmZoT0p1VXBad0NCam5pUnhzeFNFTHVNck9tbG1CbkVtQjVlYWw1SWwxZXdTTlFnaDliNEZNMXo4U0xDc0owNGk5NGtlRllZbUdmNGcyVkYtY01xTXRTamVJMkhYRzZHMHFNWGxyT3hKQUVCMmtoYmIz0gHWAUFVX3lxTE0wLUhMeWVnQ2ZlMUtrY2d2bFVpVWliY2swZjBVQkJ0MzdXYnJJU2xJYXJSR1dSNFB0WmZYeDc1Z3BfWk9rcUtlQ1JRUkI4SVAyS3Y2ZUw0MmhadDRVRWtRcnNxZHpFU2h2OXBqYko1V1E5LWtvSFM3V3pFRUZabVdMZFpBajZfUVMwZGxpeHRuUmpaWkFSVWtoREVVY2Q2eW5uVzBDVDF0RmxEMUdHWHF3WVpmMVA0TE5SNEU1MHRNZkpNanRFT2Ezd3NET3RpdUlPcDdyeFE?oc=5",
@@ -21,6 +44,36 @@
       }
     ],
     "fetchedAt": "2027-01-01T15:16:27.018Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "Apparel Resources",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaG04NXptWFJqVEJFYXNWVVo4T3dva0xjVDFRbHdFamNNWFl5SkE3TU1fX1BLM21LQnB2TFJlS1ZpSzVlYlRkRHdLeks1VUZmZ0xaT1FhbVRDcnpVQlY4TFlJaTQ4THF0dTFEbWljdXlzT1BYWWU3cnBGZUczSmJaUmRGZk1EQ0RrUWxPOXg3OHZoR1h0Rk01MlFlRFEwaVQxZFo0RjByZFhzeDRBd2VQTzBHV1ZZd3UtRUdndzY4M2doVy1VeXJKWk91OExuckd2T1V2emxoZ3hRcnBVR3V5NA?oc=5",
+    "urlSlug": null,
+    "title": "Textile Exchange’s Materials Matter Standard to Replace GRS, RCS, RWS, RMS and RAS Certifications",
+    "summary": "",
+    "publishedAt": "2026-12-31T14:30:33.000Z",
+    "categories": [],
+    "guid": "CBMi4AFBVV95cUxPaG04NXptWFJqVEJFYXNWVVo4T3dva0xjVDFRbHdFamNNWFl5SkE3TU1fX1BLM21LQnB2TFJlS1ZpSzVlYlRkRHdLeks1VUZmZ0xaT1FhbVRDcnpVQlY4TFlJaTQ4THF0dTFEbWljdXlzT1BYWWU3cnBGZUczSmJaUmRGZk1EQ0RrUWxPOXg3OHZoR1h0Rk01MlFlRFEwaVQxZFo0RjByZFhzeDRBd2VQTzBHV1ZZd3UtRUdndzY4M2doVy1VeXJKWk91OExuckd2T1V2emxoZ3hRcnBVR3V5NA",
+    "searchedLabel": "rws",
+    "matches": [
+      {
+        "labelId": "rws",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "RWS"
+      },
+      {
+        "labelId": "global-recycled-standard",
+        "bucket": "ACRONYM",
+        "tier": "text-acronym",
+        "where": "title",
+        "matchedText": "GRS"
+      }
+    ],
+    "fetchedAt": "2027-01-02T13:59:55.285Z"
   },
   {
     "outletId": "google-news",
@@ -594,6 +647,29 @@
       }
     ],
     "fetchedAt": "2026-12-26T13:37:36.212Z"
+  },
+  {
+    "outletId": "google-news",
+    "outletName": "The Detroit News",
+    "aggregator": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHhXRExhZDgycG52dHh0LUhVREs2ejdkUlV2TkV0TkxnazRrc1VxWkJtLW5Tc09UNzY5SWMzUTc0NDJYRnBpVXJoa3hwLXFkb0tNMW42U2VETW1BR0plR2c0Sno2cUJZRmVCb3RaTlBWYWZhRUFVOUJhTVJLT2hEU3NlUnA1VmxnV0pqblBVQUFsbnllOEgwbEg5NkJyWkVVLXZXaERpMkFDR2dSV3NBQ1ZnWWF1VVpHRkRBU2Myd001ZmFSVkxZalFBMWxSLWRxV3NOeTIxWS1OUjQ?oc=5",
+    "urlSlug": null,
+    "title": "Green Globe Gold Certification Awarded to Amsterdam Conference Centre Beurs van Berlage",
+    "summary": "",
+    "publishedAt": "2026-12-24T14:52:04.000Z",
+    "categories": [],
+    "guid": "CBMi2wFBVV95cUxNeHhXRExhZDgycG52dHh0LUhVREs2ejdkUlV2TkV0TkxnazRrc1VxWkJtLW5Tc09UNzY5SWMzUTc0NDJYRnBpVXJoa3hwLXFkb0tNMW42U2VETW1BR0plR2c0Sno2cUJZRmVCb3RaTlBWYWZhRUFVOUJhTVJLT2hEU3NlUnA1VmxnV0pqblBVQUFsbnllOEgwbEg5NkJyWkVVLXZXaERpMkFDR2dSV3NBQ1ZnWWF1VVpHRkRBU2Myd001ZmFSVkxZalFBMWxSLWRxV3NOeTIxWS1OUjQ",
+    "searchedLabel": "green-globe",
+    "matches": [
+      {
+        "labelId": "green-globe",
+        "bucket": "AMBIGUOUS",
+        "tier": "text-canonical",
+        "where": "title",
+        "matchedText": "Green Globe"
+      }
+    ],
+    "fetchedAt": "2027-01-02T13:59:55.285Z"
   },
   {
     "outletId": "google-news",
@@ -9267,81 +9343,5 @@
       }
     ],
     "fetchedAt": "2026-11-13T14:49:38.464Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "EIN News",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNTRvV1ZwN2xlZTRDaFZnZ19fbXY0TU5mM3NKNHZiU3NqQmsyaTBwUWNWOXZXRXhiclBuRzNpOHR1YS04Wkd0WGQ2MzdsUG01MzF2dk8wbnQ4R0ZMYjVhbjcwQmk4LTQtUnpOdTBSNXQ1Nm14eFBFbnhtX3lxa0Nva0lqUXJTVHBBUUlKSmR5Y204SlFYTmVSQlRLbG8wZjRaNV95TENEZEtuOVYtR0VrLUZtUHdjb21JaDhieUpGX2JVTlk?oc=5",
-    "urlSlug": null,
-    "title": "Mövenpick Hotel Tallinn: First Hotel in Estonia To Achieve Green Globe Certification",
-    "summary": "",
-    "publishedAt": "2026-11-12T14:00:00.000Z",
-    "categories": [],
-    "guid": "CBMiwwFBVV95cUxQNTRvV1ZwN2xlZTRDaFZnZ19fbXY0TU5mM3NKNHZiU3NqQmsyaTBwUWNWOXZXRXhiclBuRzNpOHR1YS04Wkd0WGQ2MzdsUG01MzF2dk8wbnQ4R0ZMYjVhbjcwQmk4LTQtUnpOdTBSNXQ1Nm14eFBFbnhtX3lxa0Nva0lqUXJTVHBBUUlKSmR5Y204SlFYTmVSQlRLbG8wZjRaNV95TENEZEtuOVYtR0VrLUZtUHdjb21JaDhieUpGX2JVTlk",
-    "searchedLabel": "green-globe",
-    "matches": [
-      {
-        "labelId": "green-globe",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Green Globe"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "IndexBox",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVlzVVQxTDZERlREcFBmaVJyQW5jb1RvN2hiS1ZMbnQxYkZ4TzNWWHJPU1RpRG5VbVlBb2dsTTVtM3B0UkVTUGRCYWdOSFFGMGJhbTdpZzM1eWtNckhScGZ3RGM5aHFmQ1JTZ19TWmVpTVgwY2hQcnZHazlRVnNZc2FfeDB4OEo0bktCckMxOU1jaXpPNlh5dU1LSTlCSFloUG5SNHVoZmY?oc=5",
-    "urlSlug": null,
-    "title": "World's First ASC-MSC Seaweed Certification for Mozuku Awarded to Okinawa Producers - News and Statistics",
-    "summary": "",
-    "publishedAt": "2026-11-12T11:54:07.000Z",
-    "categories": [],
-    "guid": "CBMiqAFBVV95cUxNSVlzVVQxTDZERlREcFBmaVJyQW5jb1RvN2hiS1ZMbnQxYkZ4TzNWWHJPU1RpRG5VbVlBb2dsTTVtM3B0UkVTUGRCYWdOSFFGMGJhbTdpZzM1eWtNckhScGZ3RGM5aHFmQ1JTZ19TWmVpTVgwY2hQcnZHazlRVnNZc2FfeDB4OEo0bktCckMxOU1jaXpPNlh5dU1LSTlCSFloUG5SNHVoZmY",
-    "searchedLabel": "asc",
-    "matches": [
-      {
-        "labelId": "msc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "MSC"
-      },
-      {
-        "labelId": "asc",
-        "bucket": "ACRONYM",
-        "tier": "text-acronym",
-        "where": "title",
-        "matchedText": "ASC"
-      }
-    ],
-    "fetchedAt": "2026-11-13T14:49:38.464Z"
-  },
-  {
-    "outletId": "google-news",
-    "outletName": "Daily Mail",
-    "aggregator": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzRiMXFRUUh2alZxUmpIb2NXWVA4RWNYdVQybW4wY3NEblhXQWxlczdSQTV1OU95ZzhCQXl4VDJORFNIQWpOV1djWko3YXVJaDF6T09DQTJXWXFuQkdvZndfMllmMHRHejJPYXo0aUNOZjk3bjc0NXM3SjNhZG8tTW9GaVRSd2V6M25CTGtyTXM4MjFwcjZUUUt2YXZ4ZDRGLWxuV29B0gGrAUFVX3lxTFBXVjZJSzZlalc3b01vQl96TFdfcWRFQ0c1YWRLTk80anJhVDNjRkcwZEtjNHJBeTRTVWFOVkZVU1JYNUl2MWRSdURDR2FBcHk2MmFLSXN3cmUyTGZwb1Z0NS1PUVJFODlHS0VkYVFVRmEyWDduVkFHNjJDVEttOGM3WlhCWXJxLVVmTHlFaXNRUWFPLWRkSXc3Y2R0UmVZSzltdzhiN0MzSDhCMA?oc=5",
-    "urlSlug": null,
-    "title": "There are 45 beaches in Malaga with 'Blue Flag' status - these are the perfect ones for early winter sun",
-    "summary": "",
-    "publishedAt": "2026-11-12T11:37:26.000Z",
-    "categories": [],
-    "guid": "CBMipgFBVV95cUxOUzRiMXFRUUh2alZxUmpIb2NXWVA4RWNYdVQybW4wY3NEblhXQWxlczdSQTV1OU95ZzhCQXl4VDJORFNIQWpOV1djWko3YXVJaDF6T09DQTJXWXFuQkdvZndfMllmMHRHejJPYXo0aUNOZjk3bjc0NXM3SjNhZG8tTW9GaVRSd2V6M25CTGtyTXM4MjFwcjZUUUt2YXZ4ZDRGLWxuV29B0gGrAUFVX3lxTFBXVjZJSzZlalc3b01vQl96TFdfcWRFQ0c1YWRLTk80anJhVDNjRkcwZEtjNHJBeTRTVWFOVkZVU1JYNUl2MWRSdURDR2FBcHk2MmFLSXN3cmUyTGZwb1Z0NS1PUVJFODlHS0VkYVFVRmEyWDduVkFHNjJDVEttOGM3WlhCWXJxLVVmTHlFaXNRUWFPLWRkSXc3Y2R0UmVZSzltdzhiN0MzSDhCMA",
-    "searchedLabel": "blue-flag",
-    "matches": [
-      {
-        "labelId": "blue-flag",
-        "bucket": "AMBIGUOUS",
-        "tier": "text-canonical",
-        "where": "title",
-        "matchedText": "Blue Flag"
-      }
-    ],
-    "fetchedAt": "2026-11-12T15:31:41.510Z"
   }
 ]
